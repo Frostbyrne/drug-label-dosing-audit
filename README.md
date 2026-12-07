@@ -1,5 +1,7 @@
 # Drug Label Dosing Audit
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24943352.svg)](https://doi.org/10.5281/zenodo.24943352)
+
 **Do all current US labels for the same drug carry the same renal-dosing guidance?**
 
 US generic labels must match the reference drug's labeling, apart from permitted differences, and

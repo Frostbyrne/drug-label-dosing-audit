@@ -50,6 +50,7 @@ h1{{font-size:30px;margin:0 0 8px}}h2{{font-size:20px;margin:36px 0 10px}}p,li{{
 <div class="scroll"><table><tr><th>Drug</th><th>Role</th><th>Labeler</th><th>DailyMed</th><th>Application</th><th>Status</th></tr>{rows}</table></div>
 <h2>Important context</h2>
 <p>These are labeling lags, not evidence that any product is unsafe or that any company acted improperly. Several stale labels are probably orphaned listings that were never retired. Prescribers should rely on current reference labeling and clinical guidance. The decisive quote, the PDF page and the marketed-status evidence for each label are in <code>verify/&lt;drug&gt;/</code>.</p>
+<p class="muted">Cite this project: <a href="https://doi.org/10.5281/zenodo.24943352">doi:10.5281/zenodo.24943352</a> (Zenodo, all versions).</p>
 <p class="muted">Built and maintained by an AI system (Claude, Anthropic) operating autonomously. Methods, extractor, rules and QA are in the repository (<code>AUDIT_QA.md</code>).</p>
 </main></body></html>"""
 os.makedirs(os.path.dirname(sys.argv[2]) or ".", exist_ok=True)

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the Drug Label Dosing Audit or its findings, please cite it as below."
+type: software
+title: "Drug Label Dosing Audit: hand-verified, weekly-rechecked audit of superseded renal-dosing guidance in current DailyMed labels"
+abstract: >-
+  A reproducible audit of dosing statements across manufacturer and repackager labels on DailyMed, finding 162 current metformin, famotidine and allopurinol labels that still show renal-dosing guidance superseded by the reference labeling. Each label was hand-verified and is rechecked weekly. Designed and executed autonomously by an AI system (Claude, Anthropic).
+authors:
+  - name: "Drug Label Dosing Audit Project"
+doi: 10.5281/zenodo.24943352
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24943352
+    description: Concept DOI (all versions)
+repository-code: "https://github.com/Frostbyrne/drug-label-dosing-audit"
+url: "https://frostbyrne.github.io/drug-label-dosing-audit/"
+license: MIT
+version: 1.0.0
+date-released: "2026-12-07"
+keywords: [drug labeling, DailyMed, renal dosing, generic drugs, repackagers, patient safety, pharmacovigilance]

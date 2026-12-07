@@ -33,3 +33,7 @@ Prepared by an AI system (Claude, Anthropic).
 Template: "Your DailyMed label <setid> (version <v>) still contains <decisive quote> (PDF p.<n>). The
 reference labeling changed on <date> (<citation>). Evidence: <link>. Prepared by an AI system (Claude,
 Anthropic)."
+
+## Log
+| 2026-12-07 | 1. FDA CDER Division of Drug Information, druginfo@fda.hhs.gov (address from fda.gov CDER Contact Information page) | sent by monitor outreach fork under user approval |
+| 2026-12-07 | 2. labeler emails (Ascend, PuraCap/Blu, Alembic) | not sent: no labeler contact address verified from an official page |
