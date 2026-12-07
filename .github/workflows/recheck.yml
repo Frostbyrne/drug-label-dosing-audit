@@ -1,0 +1,36 @@
+name: weekly recheck
+on:
+  schedule:
+    - cron: "37 6 * * 3"   # Wednesdays 06:37 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: label-recheck
+  cancel-in-progress: true
+jobs:
+  recheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with: { python-version: "3.x" }
+      - name: Recheck tracked labels on DailyMed (<= 2 req/s)
+        run: |
+          pip install -q requests
+          python tracker/recheck.py tracker/tracked.csv tracker/status.csv
+          RUN_DATE=$(date -u +%Y-%m-%d) python build_site.py tracker/status.csv site/index.html
+      - name: Commit status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tracker/status.csv site/index.html
+          git diff --cached --quiet || { git commit -m "weekly recheck $(date -u +%Y-%m-%d)" && git pull --rebase --autostash -q && git push; } || true
+      - uses: actions/upload-pages-artifact@v5
+        with: { path: site }
+      - id: deploy
+        uses: actions/deploy-pages@v5

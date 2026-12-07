@@ -1,0 +1,551 @@
+{
+ "T01": {
+  "ingredient": "GABAPENTIN",
+  "df_route": "CAPSULE;ORAL",
+  "rld": [
+   "N020235"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T02": {
+  "ingredient": "PREGABALIN",
+  "df_route": "CAPSULE;ORAL",
+  "rld": [
+   "N021446"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T03": {
+  "ingredient": "LEVETIRACETAM",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N021035"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T04": {
+  "ingredient": "METFORMIN HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N020357"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T05": {
+  "ingredient": "ENOXAPARIN SODIUM",
+  "df_route": "INJECTABLE;SUBCUTANEOUS",
+  "rld": [
+   "N020164"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T06": {
+  "ingredient": "FAMOTIDINE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N019462"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T07": {
+  "ingredient": "ACYCLOVIR",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N020089"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T08": {
+  "ingredient": "VALACYCLOVIR HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N020487"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T09": {
+  "ingredient": "CIPROFLOXACIN HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N019537"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T10": {
+  "ingredient": "LEVOFLOXACIN",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N020634"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T11": {
+  "ingredient": "ALLOPURINOL",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N016084"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T12": {
+  "ingredient": "TRAMADOL HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N020281"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T13": {
+  "ingredient": "DIGOXIN",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N020405"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T14": {
+  "ingredient": "LITHIUM CARBONATE",
+  "df_route": "CAPSULE;ORAL",
+  "rld": [
+   "N017812"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T15": {
+  "ingredient": "VANCOMYCIN HYDROCHLORIDE",
+  "df_route": "INJECTABLE;INJECTION",
+  "rld": [],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T16": {
+  "ingredient": "CEFEPIME HYDROCHLORIDE",
+  "df_route": "INJECTABLE;INJECTION",
+  "rld": [
+   "N050679"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T17": {
+  "ingredient": "MEROPENEM",
+  "df_route": "INJECTABLE;INJECTION",
+  "rld": [
+   "N050706"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T18": {
+  "ingredient": "COLCHICINE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N022352"
+  ],
+  "use_codes": {
+   "U-1007": {
+    "latest_expiry": "2029-02-17",
+    "text": "METHOD OF TREATING GOUT FLARES"
+   },
+   "U-1116": {
+    "latest_expiry": "2029-02-17",
+    "text": "METHOD OF ADMINISTERING COLCHICINE TO FAMILIAL MEDITERRANEAN FEVER PATIENTS"
+   },
+   "U-1166": {
+    "latest_expiry": "2028-10-06",
+    "text": "A METHOD FOR TREATMENT OF GOUT FLARES DURING PROPHYLAXIS"
+   },
+   "U-1161": {
+    "latest_expiry": "2028-10-06",
+    "text": "TREATMENT AND PROPHYLAXIS OF GOUT FLARES & TREATMENT OF FMF"
+   },
+   "U-1020": {
+    "latest_expiry": "2029-02-17",
+    "text": "METHOD OF USING COLCHICINE FOR THE PROPHYLAXIS OF GOUT FLARES"
+   }
+  },
+  "exclusivities": []
+ },
+ "T19": {
+  "ingredient": "DABIGATRAN ETEXILATE MESYLATE",
+  "df_route": "CAPSULE;ORAL",
+  "rld": [
+   "N022512"
+  ],
+  "use_codes": {
+   "U-1759": {
+    "latest_expiry": "2031-07-20",
+    "text": "METHOD OF REVERSING ANTICOAGULANT EFFECT OF DABIGATRAN USING IDARUCIZUMAB"
+   }
+  },
+  "exclusivities": []
+ },
+ "T20": {
+  "ingredient": "RIVAROXABAN",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N022406"
+  ],
+  "use_codes": {
+   "U-1955": {
+    "latest_expiry": "2034-08-17",
+    "text": "TREATMENT OF PE, ONCE DAILY RAPID-RELEASE TABLET"
+   },
+   "U-3289": {
+    "latest_expiry": "2034-08-17",
+    "text": "PEDIATRIC (30-49.9 KG) DVT/PE TREATMENT AND RECURRENCE RISK REDUCTION"
+   },
+   "U-1953": {
+    "latest_expiry": "2034-08-17",
+    "text": "REDUCE RISK OF STROKE IN NONVALVULAR AF, ONCE DAILY RAPID-RELEASE TABLET >=5 DAYS"
+   },
+   "U-2641": {
+    "latest_expiry": "2034-08-17",
+    "text": "VTE PROPHYLAXIS IN ACUTELY ILL MEDICAL PATIENTS"
+   },
+   "U-3285": {
+    "latest_expiry": "2034-08-17",
+    "text": "PEDIATRIC (>=50 KG) DVT/PE TREATMENT AND RECURRENCE RISK REDUCTION"
+   },
+   "U-3288": {
+    "latest_expiry": "2034-08-17",
+    "text": "PEDIATRIC (>=50 KG, >=2 Y) CONGENITAL HEART DISEASE AFTER FONTAN PROPHYLAXIS"
+   },
+   "U-1957": {
+    "latest_expiry": "2034-08-17",
+    "text": "DVT PROPHYLAXIS AFTER KNEE/HIP REPLACEMENT, ONCE DAILY"
+   },
+   "U-1954": {
+    "latest_expiry": "2034-08-17",
+    "text": "TREATMENT OF DVT, ONCE DAILY RAPID-RELEASE TABLET"
+   },
+   "U-2143": {
+    "latest_expiry": "2034-08-17",
+    "text": "REDUCE RISK OF RECURRENT DVT/PE AFTER >=6 MONTHS INITIAL TREATMENT"
+   }
+  },
+  "exclusivities": []
+ },
+ "T21": {
+  "ingredient": "APIXABAN",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N202155"
+  ],
+  "use_codes": {
+   "U-1323": {
+    "latest_expiry": "2027-05-21",
+    "text": "REDUCING THE RISK OF STROKE"
+   },
+   "U-1729": {
+    "latest_expiry": "2027-05-21",
+    "text": "REDUCE THE RISK OF RECURRENT DEEP VEIN THROMBOSIS (DVT)"
+   },
+   "U-1301": {
+    "latest_expiry": "2027-05-21",
+    "text": "TREATMENT OF DVT"
+   },
+   "U-4178": {
+    "latest_expiry": "2027-05-21",
+    "text": "PEDIATRIC VTE TREATMENT/RECURRENCE (>=35 KG)"
+   },
+   "U-1502": {
+    "latest_expiry": "2027-05-21",
+    "text": "PROPHYLAXIS OF PULMONARY EMBOLISM"
+   },
+   "U-1302": {
+    "latest_expiry": "2027-05-21",
+    "text": "TREATMENT OF PE"
+   },
+   "U-4179": {
+    "latest_expiry": "2027-05-21",
+    "text": null
+   },
+   "U-1501": {
+    "latest_expiry": "2027-05-21",
+    "text": "PROPHYLAXIS OF DEEP VEIN THROMBOSIS AND PULMONARY EMBOLISM"
+   },
+   "U-1167": {
+    "latest_expiry": "2027-05-21",
+    "text": "PROPHYLAXIS OF DEEP VEIN THROMBOSIS (DVT)"
+   },
+   "U-1200": {
+    "latest_expiry": "2027-05-21",
+    "text": "REDUCING THE RISK OF STROKE AND SYSTEMIC EMBOLISM"
+   },
+   "U-1730": {
+    "latest_expiry": "2027-05-21",
+    "text": "REDUCE THE RISK OF RECURRENT PULMONARY EMBOLISM"
+   }
+  },
+  "exclusivities": [
+   {
+    "code": "NPP",
+    "expires": "2028-04-17"
+   },
+   {
+    "code": "NS",
+    "expires": "2028-04-17"
+   },
+   {
+    "code": "PED",
+    "expires": "2028-10-17"
+   }
+  ]
+ },
+ "T22": {
+  "ingredient": "SITAGLIPTIN PHOSPHATE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N021995"
+  ],
+  "use_codes": {
+   "U-802": {
+    "latest_expiry": "2027-05-24",
+    "text": "METHOD OF TREATING TYPE 2 DIABETES MELLITUS BY ADMINISTERING A DPP-4 INHIBITOR"
+   }
+  },
+  "exclusivities": []
+ },
+ "T23": {
+  "ingredient": "SPIRONOLACTONE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N012151"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T24": {
+  "ingredient": "ATENOLOL",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N018240"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T25": {
+  "ingredient": "BACLOFEN",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N017851"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T26": {
+  "ingredient": "DOFETILIDE",
+  "df_route": "CAPSULE;ORAL",
+  "rld": [
+   "N020931"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T27": {
+  "ingredient": "SOTALOL HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N019865",
+   "N021151"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T28": {
+  "ingredient": "OSELTAMIVIR PHOSPHATE",
+  "df_route": "CAPSULE;ORAL",
+  "rld": [
+   "N021087"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T29": {
+  "ingredient": "METHOTREXATE SODIUM",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N008085"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T30": {
+  "ingredient": "WARFARIN SODIUM",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N009218"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T31": {
+  "ingredient": "OXYCODONE HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N021011"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T32": {
+  "ingredient": "MORPHINE SULFATE",
+  "df_route": "TABLET, EXTENDED RELEASE;ORAL",
+  "rld": [
+   "N019516"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T33": {
+  "ingredient": "HYDROMORPHONE HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N019892"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T34": {
+  "ingredient": "METHADONE HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N006134"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T35": {
+  "ingredient": "PHENYTOIN SODIUM",
+  "df_route": "CAPSULE;ORAL",
+  "rld": [
+   "A084349"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T36": {
+  "ingredient": "TACROLIMUS",
+  "df_route": "CAPSULE;ORAL",
+  "rld": [
+   "N050708"
+  ],
+  "use_codes": {},
+  "exclusivities": [
+   {
+    "code": "ODE-360",
+    "expires": "2028-07-16"
+   }
+  ]
+ },
+ "T37": {
+  "ingredient": "GLYBURIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N017498",
+   "N017532"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T38": {
+  "ingredient": "DIVALPROEX SODIUM",
+  "df_route": "TABLET, DELAYED RELEASE;ORAL",
+  "rld": [
+   "N018723"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T39": {
+  "ingredient": "LAMOTRIGINE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N020241"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T40": {
+  "ingredient": "ACETAMINOPHEN",
+  "df_route": "SOLUTION;INTRAVENOUS",
+  "rld": [
+   "N022450",
+   "N204957",
+   "N206968"
+  ],
+  "use_codes": {
+   "U-2262": {
+    "latest_expiry": "2032-03-11",
+    "text": "MODIFIED DOSING REGIMEN FOR REDUCTION OF FEVER"
+   },
+   "U-2261": {
+    "latest_expiry": "2032-03-11",
+    "text": "MODIFIED DOSING REGIMEN: MILD-MODERATE PAIN / MODERATE-SEVERE PAIN ADJUNCT TO OPIOIDS"
+   },
+   "U-2621": {
+    "latest_expiry": "2029-05-13",
+    "text": "MODIFIED DOSING REGIMEN FOR MILD TO MODERATE PAIN"
+   },
+   "U-2263": {
+    "latest_expiry": "2029-05-13",
+    "text": "MODIFIED DOSING REGIMEN: MODERATE-SEVERE PAIN WITH ADJUNCTIVE OPIOIDS"
+   }
+  },
+  "exclusivities": []
+ },
+ "T41": {
+  "ingredient": "AMOXICILLIN",
+  "df_route": "FOR SUSPENSION;ORAL",
+  "rld": [
+   "N050460",
+   "N050760"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T42": {
+  "ingredient": "AMOXICILLIN; CLAVULANATE POTASSIUM",
+  "df_route": "FOR SUSPENSION;ORAL",
+  "rld": [
+   "N050575",
+   "N050725",
+   "N050755"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T43": {
+  "ingredient": "CEFDINIR",
+  "df_route": "FOR SUSPENSION;ORAL",
+  "rld": [
+   "N050749"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ },
+ "T44": {
+  "ingredient": "ONDANSETRON HYDROCHLORIDE",
+  "df_route": "TABLET;ORAL",
+  "rld": [
+   "N020103"
+  ],
+  "use_codes": {},
+  "exclusivities": []
+ }
+}
