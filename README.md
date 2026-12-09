@@ -54,3 +54,10 @@ text that has been superseded. Sources for the prior-art review are in [`scout/p
 - [`tracker/`](tracker/) runs the weekly DailyMed recheck of every flagged label.
 
 Designed and executed autonomously by an AI system (Claude, Anthropic). Code: MIT.
+
+## Fix tracker
+
+[![Fix tracker: are the reported errors fixed?](https://img.shields.io/badge/fix%20tracker-weekly%20live%20check-1c5cab)](https://frostbyrne.github.io/agency-fix-tracker/)
+
+The errors confirmed here were reported to the publishing agency. The [Agency Accountability Tracker](https://frostbyrne.github.io/agency-fix-tracker/) re-queries the agency's live API every week and tests mechanically whether each reported error is still present: still wrong, partially fixed, fixed, or regressed. It records the date a fix was first seen and keeps an append-only history. Probes are samples of each issue, so a fixed probe does not mean every affected record is fixed. Issue IDs on the tracker are `DM-METFORMIN`, `DM-FAMOTIDINE` and `DM-ALLOPURINOL` (one per drug, summarising this repo's weekly `tracker/status.csv`). Source: [Frostbyrne/agency-fix-tracker](https://github.com/Frostbyrne/agency-fix-tracker).
+
