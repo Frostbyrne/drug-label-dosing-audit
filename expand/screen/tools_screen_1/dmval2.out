@@ -1,0 +1,48 @@
+== clopidogrel-1 de8b0b67-eb25-4684-83b5-7ad785314227
+  v1 2020-07-01 CUR=True SUP=False len=51967
+      ~ YDRATE TITANIUM DIOXIDE TRIACETIN CARNAUBA WAX oblong 300;1332 WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE See full
+  v2 2021-03-10 CUR=True SUP=False len=53607
+      ~ YDRATE TITANIUM DIOXIDE TRIACETIN CARNAUBA WAX oblong 300;1332 WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE See full
+  v3 2022-09-26 CUR=True SUP=False len=54241
+      ~ YDRATE TITANIUM DIOXIDE TRIACETIN CARNAUBA WAX oblong 300;1332 WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE See full
+  v5 2025-06-11 CUR=True SUP=False len=54245
+      ~ YDRATE TITANIUM DIOXIDE TRIACETIN CARNAUBA WAX oblong 300;1332 WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE See full
+  history: [(1, '2020-07-01'), (2, '2021-03-10'), (3, '2022-09-26'), (4, '2024-08-22'), (5, '2025-06-11')]
+== bupropion-1 a435da9d-f6e8-4ddc-897d-8cd2bf777b21
+  v5 2014-10-24 CUR=False SUP=False len=107056
+  v6 2015-01-14 CUR=False SUP=True len=100615
+  v7 2016-08-18 CUR=False SUP=True len=100947
+  v8 2017-05-12 CUR=False SUP=False len=102163
+  v9 2017-07-19 CUR=False SUP=False len=102403
+  v10 2018-01-24 CUR=False SUP=False len=102404
+  v27 2026-02-06 CUR=False SUP=False len=103141
+  history: [(1, '2012-07-30'), (2, '2014-05-21'), (3, '2014-08-06'), (4, '2014-08-08'), (5, '2014-10-24'), (6, '2015-01-14'), (7, '2016-08-18'), (8, '2017-05-12'), (9, '2017-07-19'), (10, '2018-01-24'), (11, '2018-10-19'), (12, '2019-11-01'), (13, '2019-11-15'), (14, '2020-05-01'), (15, '2020-05-08'), (16, '2021-07-20'), (17, '2021-08-31'), (18, '2021-09-23'), (19, '2022-03-18'), (20, '2022-06-01'), (21, '2024-05-14'), (22, '2024-08-08'), (23, '2024-08-12'), (24, '2025-11-18'), (26, '2025-12-02'), (27, '2026-02-06')]
+== bupropion-2 a435da9d-f6e8-4ddc-897d-8cd2bf777b21
+  v3 2014-08-06 CUR=False SUP=False len=107313
+  v4 2014-08-08 CUR=False SUP=False len=107326
+  v5 2014-10-24 CUR=False SUP=False len=107056
+  v6 2015-01-14 CUR=True SUP=False len=100615
+  v7 2016-08-18 CUR=True SUP=False len=100947
+  v8 2017-05-12 CUR=True SUP=False len=102163
+  v27 2026-02-06 CUR=True SUP=False len=103141
+  history: [(1, '2012-07-30'), (2, '2014-05-21'), (3, '2014-08-06'), (4, '2014-08-08'), (5, '2014-10-24'), (6, '2015-01-14'), (7, '2016-08-18'), (8, '2017-05-12'), (9, '2017-07-19'), (10, '2018-01-24'), (11, '2018-10-19'), (12, '2019-11-01'), (13, '2019-11-15'), (14, '2020-05-01'), (15, '2020-05-08'), (16, '2021-07-20'), (17, '2021-08-31'), (18, '2021-09-23'), (19, '2022-03-18'), (20, '2022-06-01'), (21, '2024-05-14'), (22, '2024-08-08'), (23, '2024-08-12'), (24, '2025-11-18'), (26, '2025-12-02'), (27, '2026-02-06')]
+== sertraline-1 fda754f6-d0f3-4dce-a17a-927d64f912f7 CURRENT label CUR= True SUP= False
+     ~ raindicated in patients: • Taking, or within 14 days of stopping, MAOIs, (including the MAOIs linezolid and intravenous methylene blue) because of an increased risk of serotonin syndrome [See Warnings and Precautions (5.2) , Drug Interactions (7.1) ] . •
+== escitalopram-1 13bb8267-1cab-43e5-acae-55a4d957630a CURRENT label CUR= True SUP= False
+     ~  and Administration ( 2.2 , 2.3 , 2.5 ) Dosage and Administration, Use of Lexapro with Other MAOIs such as Linezolid or Methylene Blue ( 2.7 ) - Removed 5/2023 5/2023 Warnings and Precautions ( 5.2 , 5.7 ) 8/2023 WARNING: SUICIDAL THOUGHTS AND BEHAVIORS 
+== fluoxetine-1 c88f33ed-6dfb-4c5e-bc01-d8e36dd97299 CURRENT label CUR= True SUP= False
+     ~  treat psychiatric disorders [see Contraindications ( 4.1 )] . 2.10 Use of PROZAC with Other MAOIs such as Linezolid or Methylene Blue Do not start PROZAC in a patient who is being treated with linezolid or intravenous methylene blue because there is an 
+== venlafaxine-1 c848a5d8-ba94-4c84-80e3-0bf35fb8e32e CURRENT label CUR= True SUP= False
+     ~ in the formulation [see Adverse Reactions (6.2) ] . • taking, or within 14 days of stopping, MAOIs (including the MAOIs linezolid and intravenous methylene blue) because of the risk of serotonin syndrome [see Dosage and Administration (2.11) , Warni
+== spironolactone-1 0fed2822-3a03-4b64-9857-c682fcd462bc CURRENT label CUR= True SUP= False
+     ~ od [see Clinical Pharmacology (12.3) ] . 2.2 Treatment of Heart Failure In patients with serum potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m 2 , initiate treatment at 25 mg once daily. Patients who tolerate 25 mg once daily may have their dos
+== amlodipine-1 7367289c-b0b0-466a-83e2-558e2985c29f CURRENT label CUR= True SUP= None
+     ~ atin Co-administration of simvastatin with amlodipine increases the systemic exposure of simvastatin. Limit the dose of simvastatin in patients on amlodipine to 20 mg daily [see Clinical Pharmacology (12.3) ] . Immunosuppressants Amlodipine may increase the systemic exposure of cyclosp
+== losartan-1 9949448f-c3b9-44ee-94ed-c1aca8c90f39 CURRENT label CUR= True SUP= None
+     ~ tor blood pressure, renal function, and electrolytes in patients on COZAAR and other agents that affect the RAS. Do not coadminister aliskiren with COZAAR in patients with diabetes. Avoid use of aliskiren with COZAAR in patients with renal impairment (GFR 8 USE 
+== lisinopril-2 838c2d78-d2d8-4981-9ec9-e50ef9e1a5d8 CURRENT label CUR= True SUP= None
+     ~ elated to previous treatment with an angiotensin converting enzyme inhibitor hereditary or idiopathic angioedema Do not co-administer aliskiren with ZESTRIL in patients with diabetes [see Drug Interactions (7.4) ] . Angioedema or a history of hereditary or idiopa
+== simvastatin-2 8f55d5de-5a4f-4a39-8c84-c53976dd6af9 CURRENT label CUR= True SUP= False
+     ~ ge is ZOCOR 40 mg once daily. An 80 mg daily dosage of ZOCOR is restricted to patients who have been taking simvastatin 80 mg daily chronically (e.g., for 12 months or more) without evidence of muscle toxicity. For patients that require a high-intensity statin or are unable to achiev
+== methylphenidate-1b CONCERTA 1a88218c-5b18-4220-8f56-526de1a276cd CURRENT label CUR= True SUP= True
+     ~ IDE TITANIUM DIOXIDE Red capsule-shaped alza;54 WARNING: ABUSE, MISUSE, AND ADDICTION CONCERTA has a high potential for abuse and misuse, which can lead to the development of a substance use disorder, including addiction. Misuse and abuse of CNS stimulants, including CONC

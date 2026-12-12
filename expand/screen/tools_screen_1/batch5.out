@@ -1,0 +1,42 @@
+== venlafaxine scan
+   20160229 S-106 sup=False lz=True 020699s106lbl.pdf
+   20170104 S-107 sup=False lz=True 020699s107lbl.pdf
+   20170329 S-108 sup=False lz=True 020699s108lbl.pdf
+   20171219 S-110 sup=False lz=True 020699s110s111lbl.pdf
+   20210920 S-114 sup=False lz=True 020699s114lbl.pdf
+   20211110 S-113 sup=False lz=True 020699s113lbl.pdf
+   20220815 S-112 sup=False lz=True 020699s112lbl.pdf
+   20230818 S-118 sup=False lz=True 020699s118lbl.pdf
+== lisinopril-2
+   PRE  20120329 S-60 CUR=False SUP=None https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/019777s060lbl.pdf
+   PRE  20120502 S-59 CUR=False SUP=None https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/019777s059lbl.pdf
+   POST 20120813 S-62 CUR=True SUP=None https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/019777s062lbl.pdf
+      ~ d to monotherapy. Closely monitor blood pressure, renal function and electrolytes in patients on ZESTRIL and other agents that affect the RAS. Do not co-administer aliskiren with ZESTRIL in patients with diabetes. Avoid use of aliskiren with ZESTRIL in patients with renal impairment (GFR < 60 ml/min). Other Agents: ZESTRI
+   POST 20121031 S-61 CUR=True SUP=None https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/019777s061lbl.pdf
+      ~ d to monotherapy. Closely monitor blood pressure, renal function and electrolytes in patients on ZESTRIL and other agents that affect the RAS. Do not co-administer aliskiren with ZESTRIL in patients with diabetes. Avoid use of aliskiren with ZESTRIL in patients with renal impairment (GFR <60 ml/min). Other Agents: ZESTRIL
+== losartan-1
+   PRE  20100923 S-52 CUR=False SUP=None https://www.accessdata.fda.gov/drugsatfda_docs/label/2010/020386s052lbl.pdf
+   PRE  20111117 S-56 CUR=False SUP=None https://www.accessdata.fda.gov/drugsatfda_docs/label/2011/020386Orig1s056Lbl_REPLACEMENT.pdf
+   POST 20120928 S-57 CUR=True SUP=None https://www.accessdata.fda.gov/drugsatfda_docs/label/2012/020386s057lbl.pdf
+      ~ namics and Clinical Effects). CONTRAINDICATIONS COZAAR is contraindicated in patients who are hypersensitive to any component of this product. Do not co-administer aliskiren with COZAAR in patients with diabetes. WARNINGS Fetal/Neonatal Morbidity and Mortality Drugs that act directly on the renin-angiotensin system can ca
+   POST 20130327 S-58 CUR=True SUP=None https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/020386s058lbl.pdf
+      ~ namics and Clinical Effects). CONTRAINDICATIONS COZAAR is contraindicated in patients who are hypersensitive to any component of this product. Do not co-administer aliskiren with COZAAR in patients with diabetes. WARNINGS Fetal/Neonatal Morbidity and Mortality Drugs that act directly on the renin-angiotensin system can ca
+== bupropion-1
+   PRE  20141230 S-30 CUR=False SUP=True https://www.accessdata.fda.gov/drugsatfda_docs/label/2014/021515s029s030lbl.pdf
+      ~ communication with the prescriber [see Warnings and Precautions (5.1)]. NEUROPSYCHIATRIC REACTIONS IN PATIENTS TAKING BUPROPION FOR SMOKING CESSATION Serious neuropsychiatric reactions have occurred in patients taking bupropion for smoking cessation [see Warnings and Precautions (5.2)]. The majority of these reactions occurred during bupropion treatment, but some o
+   PRE  20160830 S-34 CUR=False SUP=True https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/021515s034lbl.pdf
+      ~ TION 8.3 Nursing Mothers *Sections or subsections omitted from the full prescribing information are not listed. FULL PRESCRIBING INFORMATION WARNING: SUICIDAL THOUGHTS AND BEHAVIORS and NEUROPSYCHIATRIC REACTIONS SUICIDALITY AND ANTIDEPRESSANT DRUGS Antidepressants increased the risk of suicidal thoughts and behavior in children, adolescents, and you
+   POST 20170504 S-36 CUR=False SUP=False https://www.accessdata.fda.gov/drugsatfda_docs/label/2017/021515s036lbl.pdf
+   POST 20191105 S-40 CUR=False SUP=False https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/021515s040lbl.pdf
+== tamsulosin early
+   20051018 S-16 cyp=False 020579s016lbl.pdf
+   20070111 S-20 cyp=False 020579s020lbl.pdf
+   20070216 S-21 cyp=False 020579s021lbl.pdf
+== ondansetron
+   20100922 S-29 apoCI=True 020103s029,020605s013,020781s013lbl.pdf
+   20110914 S-30 apoCI=True 020103s030,020605s014,020781s014lbl.pdf
+   20131210 S-31 apoCI=True 020103s031,020605s015,020781s015lbl.pdf
+   20140918 S-34 apoCI=True 020103s034,020605s018,020781s018lbl.pdf
+   20161109 S-35 apoCI=True 020103s035_020605s019_020781s019lbl.pdf
+   20171005 S-36 apoCI=True 020103s036,020605s020,020781s020lbl.pdf
+== meloxicam renal

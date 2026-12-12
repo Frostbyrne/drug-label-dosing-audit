@@ -30,3 +30,11 @@ These rulings were prompted by the ranks 51–100 screen and apply to all slices
 4. **Excluded entirely:** pure PLR reformatting, terminology-only edits, and retitles whose old text already carried the same instruction (valsartan/olmesartan 2012 box retitles).
 5. **Tier assignment** is recorded per change in `expand/drugs.csv` (column `tier`: H, S, RELAX or EXCLUDED, with a reason) and committed before classification. When the tier is disputed, a second agent that did not build the marker reviews it, and the more conservative tier wins.
 6. **Coverage note:** the SrLC database covers 2016 onward and NDA-held references only. Changes from 2012 to 2015 are taken from Drugs@FDA labeling-supplement letters and Drug Safety Communications. Drugs whose reference is an ANDA are screened against their RS label history. Any "no qualifying change" result is labelled with the window it actually covers.
+
+## A3, 2026-12-12: tier rulings for the ranks 1–50 screen (before any current-label classification)
+- **Statin hepatic-contraindication rewrites** (atorvastatin-1, rosuvastatin-1, simvastatin-1): **RELAX**. The contraindication was narrowed.
+- **Metformin (pilot):** **S**. The change narrows the contraindication (SCr thresholds → eGFR < 30) while adding eGFR-based initiation limits and monitoring, so it is mixed rather than a clean tightening. The published pilot statement that these labels carry *superseded* guidance stands. They are excluded from the expansion headline, and the paper says so explicitly.
+- **Potassium chloride and spironolactone:** **H**, but STALE is decided on CURRENT-absent only (with the §3 guards). Their SUPERSEDED markers track text that was relaxed, and they are not used for the headline class.
+- **Tamsulosin:** **S**. "Should not be used" is not a formal contraindication.
+- **Hydrocodone/APAP:** has no NDA RLD in the Orange Book. Under PROTOCOL §1.1 the reference standard (ANDA) is used, because no RLD is marketed. Accepted.
+- **Bracketed change dates** (tamsulosin-1, ondansetron-1): lag is computed from the *later* bracket bound, which is conservative.

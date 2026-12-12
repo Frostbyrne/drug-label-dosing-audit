@@ -1,0 +1,182 @@
+== levothyroxine NDA021402
+    20110114 S-20 dnx=0 ci=0 mlmin=0 box=0 egfr=0
+    subs2012-15: []
+== gabapentin NDA020235
+    20110301 S-36 dnx=2 ci=1 mlmin=15 box=0 egfr=0
+    20110810 S-50 dnx=2 ci=1 mlmin=15 box=0 egfr=0
+    20130501 S-54 dnx=2 ci=1 mlmin=15 box=0 egfr=0
+    20140818 S-57 dnx=2 ci=1 mlmin=15 box=0 egfr=0
+    20150421 S-61 dnx=2 ci=1 mlmin=15 box=0 egfr=0
+    20150914 S-60 dnx=2 ci=1 mlmin=15 box=0 egfr=0
+    subs2012-15: [('20130501', '54', 'LABELING'), ('20130501', '55', 'LABELING'), ('20130501', '56', 'LABELING'), ('20140818', '57', 'LABELING'), ('20150421', '61', 'LABELING'), ('20150914', '60', 'LABELING')]
+== hctz NDA020504
+    20110315 S-18 dnx=0 ci=2 mlmin=0 box=0 egfr=0
+    subs2012-15: []
+== amoxicillin NDA050754
+    20111116 S-13 dnx=0 ci=2 mlmin=5 box=0 egfr=0
+    20150924 S-19 dnx=0 ci=1 mlmin=5 box=0 egfr=0
+    20151203 S-20 dnx=0 ci=1 mlmin=5 box=0 egfr=0
+    subs2012-15: [('20150924', '19', 'LABELING'), ('20151203', '20', 'LABELING')]
+== carvedilol NDA020297
+    20110106 S-34 dnx=0 ci=2 mlmin=1 box=0 egfr=0
+    20110125 S-33 dnx=0 ci=2 mlmin=1 box=0 egfr=0
+    20110706 S-36 dnx=0 ci=2 mlmin=1 box=0 egfr=0
+    20151002 S-37 dnx=0 ci=2 mlmin=1 box=0 egfr=0
+    subs2012-15: [('20151002', '37', 'LABELING')]
+== furosemide NDA016273
+    20120327 S-66 dnx=0 ci=1 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20120327', '66', 'LABELING')]
+== cyclobenzaprine NDA017821
+    20130411 S-51 dnx=0 ci=3 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20130411', '51', 'LABELING')]
+== buspirone NDA018731
+    subs2012-15: []
+== albuterol NDA020983
+    20120906 S-27 dnx=2 ci=1 mlmin=0 box=0 egfr=0
+    20141219 S-32 dnx=3 ci=1 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20120906', '27', 'LABELING'), ('20141219', '32', 'LABELING')]
+== fluticasone NDA021433
+    20110728 S-19 dnx=0 ci=1 mlmin=1 box=0 egfr=0
+    20130718 S-22 dnx=0 ci=1 mlmin=1 box=0 egfr=0
+    20141114 S-25 dnx=0 ci=1 mlmin=1 box=0 egfr=0
+    20141210 S-26 dnx=0 ci=1 mlmin=1 box=0 egfr=0
+    subs2012-15: [('20141114', '25', 'LABELING'), ('20141210', '26', 'LABELING')]
+== ergocalciferol NDA003444
+    subs2012-15: []
+== metoprolol_tart NDA017963
+    20110315 S-64 dnx=0 ci=2 mlmin=0 box=0 egfr=0
+    20121221 S-67 dnx=0 ci=2 mlmin=0 box=0 egfr=0
+    20130314 S-68 dnx=0 ci=2 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20121221', '67', 'LABELING'), ('20130314', '68', 'LABELING')]
+== atorvastatin NDA020702
+    20120228 S-60 dnx=5 ci=2 mlmin=0 box=0 egfr=0
+    20121031 S-62 dnx=6 ci=2 mlmin=0 box=0 egfr=0
+    20140521 S-64 dnx=6 ci=2 mlmin=0 box=0 egfr=0
+    20150311 S-65 dnx=6 ci=2 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20120228', '60', 'LABELING'), ('20121031', '62', 'LABELING'), ('20121031', '63', 'LABELING'), ('20140521', '64', 'LABELING'), ('20150311', '65', 'LABELING')]
+== rosuvastatin NDA021366
+    20120228 S-24 dnx=1 ci=3 mlmin=6 box=0 egfr=0
+    20121031 S-25 dnx=1 ci=3 mlmin=6 box=0 egfr=0
+    20121220 S-26 dnx=6 ci=3 mlmin=6 box=0 egfr=0
+    20130807 S-28 dnx=6 ci=3 mlmin=6 box=0 egfr=0
+    20140708 S-30 dnx=6 ci=3 mlmin=6 box=0 egfr=0
+    20150601 S-32 dnx=6 ci=3 mlmin=6 box=0 egfr=0
+    20151120 S-31 dnx=6 ci=3 mlmin=6 box=0 egfr=0
+    subs2012-15: [('20120228', '24', 'LABELING'), ('20121031', '25', 'LABELING'), ('20121031', '27', 'LABELING'), ('20121220', '26', 'LABELING'), ('20130807', '28', 'LABELING'), ('20130807', '29', 'LABELING'), ('20140708', '30', 'LABELING'), ('20150601', '32', 'LABELING'), ('20151120', '31', 'EFFICACY')]
+== amlodipine NDA019787
+    20110509 S-47 dnx=0 ci=1 mlmin=0 box=0 egfr=0
+    20111031 S-52 dnx=1 ci=1 mlmin=0 box=0 egfr=0
+    20130107 S-53 dnx=1 ci=1 mlmin=0 box=0 egfr=0
+    20130107 S-54 dnx=1 ci=1 mlmin=0 box=0 egfr=0
+    20150323 S-59 dnx=1 ci=1 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20130107', '53', 'LABELING'), ('20130107', '54', 'LABELING'), ('20150323', '59', 'LABELING')]
+== losartan NDA020386
+    20111117 S-56 dnx=0 ci=1 mlmin=9 box=0 egfr=0
+    20120928 S-57 dnx=0 ci=1 mlmin=10 box=0 egfr=0
+    20130327 S-58 dnx=0 ci=1 mlmin=10 box=0 egfr=0
+    20140117 S-60 dnx=0 ci=1 mlmin=10 box=1 egfr=0
+    20140929 S-61 dnx=0 ci=1 mlmin=11 box=1 egfr=0
+    20151211 S-54 dnx=0 ci=1 mlmin=12 box=3 egfr=0
+    subs2012-15: [('20120928', '57', 'LABELING'), ('20130327', '58', 'LABELING'), ('20140117', '60', 'LABELING'), ('20140929', '61', 'LABELING'), ('20151211', '54', 'LABELING')]
+== montelukast NDA020829
+    20110427 S-57 dnx=0 ci=0 mlmin=1 box=0 egfr=0
+    20111216 S-60 dnx=0 ci=0 mlmin=1 box=0 egfr=0
+    20120326 S-59 dnx=0 ci=0 mlmin=1 box=0 egfr=0
+    20120716 S-62 dnx=0 ci=0 mlmin=1 box=0 egfr=0
+    20120927 S-63 dnx=0 ci=0 mlmin=1 box=0 egfr=0
+    20121018 S-61 dnx=0 ci=0 mlmin=0 box=0 egfr=0
+    20130321 S-65 dnx=0 ci=0 mlmin=1 box=0 egfr=0
+    20131230 S-66 dnx=0 ci=0 mlmin=1 box=0 egfr=0
+    20141126 S-68 dnx=0 ci=0 mlmin=1 box=0 egfr=0
+    subs2012-15: [('20120326', '59', 'EFFICACY'), ('20120716', '62', 'LABELING'), ('20120927', '63', 'LABELING'), ('20121018', '61', 'LABELING'), ('20130321', '65', 'LABELING'), ('20131230', '66', 'LABELING'), ('20141126', '68', 'LABELING')]
+== omeprazole NDA019810
+    20110120 S-92 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20110520 S-93 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20110630 S-91 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20120120 S-94 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20120928 S-96 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20121009 S-95 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20130515 S-97 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20140225 S-99 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20140327 S-98 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    20141219 S-101 dnx=0 ci=2 mlmin=6 box=0 egfr=0
+    subs2012-15: [('20120120', '94', 'LABELING'), ('20120928', '96', 'LABELING'), ('20121009', '95', 'LABELING'), ('20130515', '97', 'LABELING'), ('20140225', '99', 'LABELING'), ('20140327', '98', 'LABELING'), ('20141219', '101', 'LABELING')]
+== pantoprazole NDA020987
+    20110520 S-41 dnx=0 ci=1 mlmin=0 box=0 egfr=0
+    20111031 S-39 dnx=0 ci=1 mlmin=0 box=0 egfr=0
+    20120511 S-45 dnx=0 ci=1 mlmin=0 box=0 egfr=0
+    20121009 S-43 dnx=0 ci=1 mlmin=0 box=0 egfr=0
+    20131210 S-48 dnx=0 ci=1 mlmin=0 box=0 egfr=0
+    20141219 S-49 dnx=0 ci=1 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20120511', '45', 'LABELING'), ('20121009', '43', 'LABELING'), ('20131210', '48', 'LABELING'), ('20141219', '49', 'LABELING')]
+== clopidogrel NDA020839
+    20110201 S-52 dnx=0 ci=2 mlmin=2 box=3 egfr=0
+    20110506 S-51 dnx=0 ci=2 mlmin=2 box=3 egfr=0
+    20111220 S-55 dnx=0 ci=2 mlmin=2 box=3 egfr=0
+    20130912 S-57 dnx=0 ci=2 mlmin=2 box=3 egfr=0
+    20131212 S-58 dnx=0 ci=2 mlmin=2 box=3 egfr=0
+    20150716 S-61 dnx=0 ci=2 mlmin=2 box=3 egfr=0
+    subs2012-15: [('20130912', '57', 'LABELING'), ('20131212', '58', 'LABELING'), ('20150716', '61', 'LABELING')]
+== apixaban NDA202155
+    20121228 S-1 dnx=0 ci=1 mlmin=1 box=3 egfr=0
+    20131031 S-4 dnx=0 ci=0 mlmin=0 box=0 egfr=0
+    20140130 S-2 dnx=0 ci=1 mlmin=4 box=3 egfr=0
+    20140313 S-3 dnx=0 ci=1 mlmin=4 box=3 egfr=0
+    20140812 S-9 dnx=0 ci=1 mlmin=4 box=3 egfr=0
+    20140821 S-6 dnx=0 ci=1 mlmin=5 box=3 egfr=0
+    20150616 S-10 dnx=0 ci=1 mlmin=6 box=3 egfr=0
+    20150910 S-11 dnx=0 ci=1 mlmin=6 box=3 egfr=0
+    subs2012-15: [('20131031', '4', 'LABELING'), ('20140130', '2', 'LABELING'), ('20140313', '3', 'EFFICACY'), ('20140821', '6', 'EFFICACY'), ('20150616', '10', 'LABELING'), ('20150910', '11', 'LABELING')]
+== empagliflozin NDA204629
+    20140801 S-1 dnx=0 ci=0 mlmin=34 box=0 egfr=35
+    20150626 S-1 dnx=0 ci=0 mlmin=34 box=0 egfr=35
+    20151204 S-7 dnx=0 ci=0 mlmin=34 box=0 egfr=35
+    subs2012-15: [('20150626', '1', 'EFFICACY'), ('20150626', '2', 'EFFICACY'), ('20150626', '3', 'EFFICACY'), ('20151204', '7', 'LABELING')]
+== tramadol NDA020281
+    subs2012-15: []
+== meloxicam NDA020938
+    20110803 S-21 dnx=1 ci=4 mlmin=3 box=3 egfr=0
+    20120305 S-22 dnx=1 ci=4 mlmin=3 box=3 egfr=0
+    subs2012-15: [('20120305', '22', 'LABELING')]
+== tamsulosin NDA020579
+    20110725 S-27 dnx=0 ci=2 mlmin=5 box=0 egfr=0
+    20140720 S-28 dnx=0 ci=2 mlmin=5 box=0 egfr=0
+    20141020 S-29 dnx=0 ci=2 mlmin=5 box=0 egfr=0
+    subs2012-15: [('20140720', '28', 'LABELING'), ('20141020', '29', 'LABELING')]
+== ondansetron NDA020103
+    20110914 S-30 dnx=0 ci=3 mlmin=1 box=0 egfr=0
+    20131210 S-31 dnx=0 ci=3 mlmin=1 box=0 egfr=0
+    20140918 S-34 dnx=0 ci=3 mlmin=1 box=0 egfr=0
+    subs2012-15: [('20131210', '31', 'LABELING'), ('20140918', '34', 'LABELING')]
+== trazodone NDA018207
+    subs2012-15: [('20140717', '31', 'LABELING')]
+== hydroxyzine NDA011459
+    20140603 S-48 dnx=0 ci=2 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20140603', '48', 'LABELING')]
+== kcl NDA018279
+    20131125 S-33 dnx=0 ci=3 mlmin=0 box=0 egfr=0
+    20140626 S-34 dnx=0 ci=3 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20120215', '29', 'LABELING')]
+== toprol NDA019962
+    20121031 S-43 dnx=1 ci=1 mlmin=0 box=2 egfr=0
+    20140506 S-44 dnx=1 ci=1 mlmin=0 box=3 egfr=0
+    subs2012-15: [('20121031', '43', 'LABELING'), ('20140506', '44', 'LABELING')]
+== spironolactone NDA012151
+    20120917 S-68 dnx=0 ci=1 mlmin=1 box=0 egfr=0
+    20130612 S-71 dnx=0 ci=1 mlmin=1 box=0 egfr=0
+    20141022 S-72 dnx=0 ci=1 mlmin=1 box=0 egfr=0
+    subs2012-15: [('20120917', '68', 'LABELING'), ('20130612', '71', 'LABELING'), ('20141022', '72', 'LABELING')]
+== adderall NDA011522
+    20150417 S-41 dnx=0 ci=0 mlmin=0 box=0 egfr=0
+    20151001 S-42 dnx=0 ci=0 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20150417', '41', 'LABELING'), ('20151001', '42', 'LABELING')]
+== ritalin NDA010187
+    20130607 S-74 dnx=0 ci=2 mlmin=0 box=0 egfr=0
+    20131213 S-77 dnx=0 ci=2 mlmin=0 box=0 egfr=0
+    20150417 S-80 dnx=0 ci=7 mlmin=0 box=0 egfr=0
+    subs2012-15: [('20130607', '74', 'LABELING'), ('20131213', '77', 'LABELING'), ('20150417', '80', 'LABELING')]
+== bupropionXL NDA021515
+    20110726 S-26 dnx=2 ci=6 mlmin=2 box=0 egfr=0
+    20140711 S-32 dnx=2 ci=6 mlmin=2 box=0 egfr=0
+    20141230 S-29 dnx=2 ci=9 mlmin=3 box=3 egfr=0
+    subs2012-15: [('20140711', '32', 'LABELING'), ('20141230', '29', 'LABELING'), ('20141230', '30', 'LABELING')]

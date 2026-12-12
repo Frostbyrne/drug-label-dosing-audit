@@ -43,3 +43,48 @@ K-Tab NDA018279 S-34 (2014-06-26) CONTRAINDICATIONS (old format) includes the so
 ## metoprolol-1 (Toprol-XL boxed removal, 2022-01-12)
 SrLC S-48: "Boxed Warning — The Box Warning has been removed in its entirety." Pre-change PDF S-44 (2014-05-06) Highlights: "WARNING: ISCHEMIC HEART DISEASE (See Full Prescribing Information for complete boxed warning)". S-48 and S-49 and current DailyMed 496ddfaa have no such heading. No text was added, so no CURRENT marker exists -> NOT MARKABLE as specified.
 
+## clopidogrel-1 (boxed revised 2016-09-16)
+Plavix NDA020839 S-61 (2015-07-16) boxed heading "WARNING: DIMINISHED EFFECTIVENESS IN POOR METABOLIZERS" ("…Consider alternative treatment or treatment strategies in patients identified as CYP2C19 poor metabolizers"). S-62/S-64 (2016-09-16; SrLC "Boxed Warning (revised)"): "WARNING: DIMINISHED ANTIPLATELET EFFECT IN PATIENTS WITH TWO LOSS-OF-FUNCTION ALLELES OF THE CYP2C19 GENE … Consider use of another platelet P2Y12 inhibitor in patients identified as CYP2C19 poor metabolizers." DailyMed XML renders "P2Y 12" (subscript), handled by `\s*`. "two loss-of-function alleles" alone is not a usable CURRENT marker (it appears in pre-change 12.5 Pharmacogenomics).
+
+## SSRI/SNRI/bupropion MAOI-linezolid-methylene blue contraindication (2012-2014)
+Follows FDA DSCs of 2011-07-26 (methylene blue) and 2011-10-20 (linezolid).
+- Zoloft NDA019839: S-72/75/76 (2011-08-19) "CONTRAINDICATIONS All Dosage Forms of ZOLOFT: Concomitant use in patients taking monoamine oxidase inhibitors (MAOIs) is contraindicated (see WARNINGS)." S-73/S-81 (2012-12-18): "…Starting ZOLOFT in a patient who is being treated with MAOIs such as linezolid or intravenous methylene blue is also contraindicated because of an increased risk of serotonin syndrome". Current Zoloft SPL fda754f6: "Taking, or within 14 days of stopping, MAOIs, (including the MAOIs linezolid and intravenous methylene blue)".
+- Lexapro NDA021323: S-33 (2011-05-12) "4.1 Monoamine oxidase inhibitors (MAOIs) Concomitant use in patients taking monoamine oxidase inhibitors (MAOIs) is contraindicated"; S-40 (2012-12-03) "…do not start Lexapro in a patient who is being treated with linezolid or intravenous methylene blue (4.1)".
+- Prozac NDA018936: S-96 (2011-06-15) "The use of PROZAC is contraindicated with the following: • Monoamine Oxidase Inhibitors [see Drug Interactions (7.1)] • Pimozide • Thioridazine" (no robust SUP regex); S-97/S-98 (2013-01-03) "…not start PROZAC in a patient who is being treated with linezolid or intravenous methylene blue (4.1)".
+- Cymbalta NDA021427: S-32/S-38 (2012-08-24) "4.1 Monoamine Oxidase Inhibitors Concomitant use in patients taking monoamine oxidase inhibitors (MAOIs) is contraindicated due to the risk of serious, sometimes fatal, drug interactions"; S-40/S-41 (2012-10-18) "…do not start Cymbalta in a patient who is being treated with linezolid or intravenous methylene blue (4.1)".
+- Effexor XR NDA020699: S-100 (2012-05-03) and S-49 (2012-08-24) still "Concomitant use in patients taking monoamine oxidase inhibitors (MAOIs) is contraindicated" (Warnings already mention "MAOIs, eg, methylene blue"); S-99/S-102 (2012-12-18) CI rewritten ("The use of MAOIs intended to treat psychiatric disorders with Effexor XR or within 7 days of stopping…"; "…MAOIs such as linezolid or intravenous methylene blue").
+- Wellbutrin XL NDA021515 (bupropion-2): S-32 (2014-07-11) no methylene blue; S-29/S-30 (2014-12-30) "…do not start WELLBUTRIN XL in a patient who is being treated with linezolid or intravenous methylene blue. (4, 7.6)". DailyMed a435da9d v5 (2014-10-24) old, v6 (2015-01-14) new.
+- Desyrel NDA018207 / trazodone RS (Apotex 71961ab1, ANDA071196): RS v8 (2015-01-08) no methylene blue, v9 (2017-08-10) has it; Desyrel PLR S-32 (2017-06-30) has it. Pre-2017 Desyrel PDFs not in Drugs@FDA.
+
+## bupropion-1 (box partly removed 2017-05-04) — RELAX
+Wellbutrin XL S-30 (2014-12-30) boxed: "NEUROPSYCHIATRIC REACTIONS IN PATIENTS TAKING BUPROPION FOR SMOKING CESSATION Serious neuropsychiatric reactions have occurred in patients taking bupropion for smoking cessation". S-36 (2017-05-04): box limited to suicidality. DailyMed a435da9d v7 (2016-08-18) has the text, v8 (2017-05-12) does not. 2009-2014 versions (v5) carried the older box wording "Use in Smoking Cessation Treatment: … serious neuropsychiatric events".
+
+## spironolactone-1 (2018-03-06)
+Aldactone S-72 (2014-10-22): "CONTRAINDICATIONS ALDACTONE is contraindicated for patients with anuria, acute renal insufficiency, significant impairment of renal excretory function, hyperkalemia, Addison's disease, and with concomitant use of eplerenone." S-75 (2018-03-06, PLR): "2.2 Treatment of Heart Failure In patients with serum potassium ≤5.0 mEq/L and eGFR >50 mL/min/1.73 m², initiate treatment at 25 mg once daily…" (eGFR 30–50: 25 mg every other day). Mixed direction — see tier_reason.
+
+## amlodipine-1 (2011-10-31)
+Norvasc S-47 (2011-05-09): no simvastatin text. S-52 (2011-10-31) Highlights: "If simvastatin is co-administered with amlodipine, do not exceed doses greater than 20 mg daily of simvastatin. (7.7)"; S-53 (2013): "Limit the dose of simvastatin in patients on amlodipine to 20 mg daily." Current Norvasc SPL 7367289c has the same sentence.
+
+## losartan-1 / lisinopril-2 (aliskiren, 2012)
+FDA DSC 2012-04-20. Cozaar S-56 (2011-11-17) no aliskiren; S-57 (2012-09-28) "CONTRAINDICATIONS COZAAR is contraindicated in patients who are hypersensitive to any component of this product. Do not co-administer aliskiren with COZAAR in patients with diabetes." Zestril S-59 (2012-05-02) none; S-62 (2012-08-13) "Do not co-administer aliskiren with ZESTRIL in patients with diabetes. Avoid use of aliskiren with ZESTRIL in patients with renal impairment (GFR <60 ml/min)"; current Zestril 838c2d78 has it in CONTRAINDICATIONS.
+
+## tamsulosin-1, ondansetron-1 (pre-2012, dates not pinned)
+Flomax: "strong inhibitors of CYP3A4" absent in S-21 (2007-02-16), present in S-25 (2009-10-29); intervening S-23 (2008-04-29) / S-24 (2008-12-02) PDFs not on Drugs@FDA. Zofran: apomorphine absent in S-27 (2006-08-22), present as a contraindication in S-29 (2010-09-22).
+
+## ibuprofen-1 (NSAID box, RS)
+RLD Motrin Rx discontinued; RS ANDA075682 (Dr. Reddy's "IBU", setid 24731405): v6 (2015-02-26) old box ("NSAIDs may cause an increased risk of serious cardiovascular thrombotic events…"), v7 (2016-11-14) new ("…This risk may occur early in treatment…").
+
+## hydrocodone-1 / hydrocodone-2 (RS = SpecGx ANDA040400, setid 73c1059b)
+No NDA RLD. v33 (2016-05-26): no boxed benzodiazepine text; v36 (2017-01-11): boxed incl. "Concomitant use of opioids with benzodiazepines…". v51 (2021-03-15) heading "WARNING: ADDICTION, ABUSE, AND MISUSE; …"; v53 (2024-01-17) "WARNING: SERIOUS AND LIFE-THREATENING RISKS FROM USE OF HYDROCODONE BITARTRATE AND ACETAMINOPHEN TABLETS" (2023 opioid restructure, tier S).
+
+## Pilot drugs (metformin-1, famotidine-1, allopurinol-1)
+Markers and dates reused verbatim from verify/<drug>/FINDING.md and tracker/recheck.py. Metformin tier flagged for review: the SCr→eGFR change is partly a relaxation (A2.1).
+
+## Tier legend (A2)
+H = material tightening (headline); S = borderline (reported, not headline); RELAX = less restrictive (over-restrictive table); EXCLUDED = reformatting/terminology. Mixed-direction changes (potassiumchloride-1, spironolactone-1) are tiered H for their added restriction, but their SUPERSEDED markers track the relaxed text — classify H staleness on CURRENT-absent only.
+
+## 2012-2015 coverage screen (A2.6)
+For the RLDs of every eligible drug, all Drugs@FDA label PDFs dated 2011-01 to 2016-11 were scanned for counts of "do/should not exceed", "contraindicated", "mL/min", "WARNING:" and "eGFR"; count changes were diffed sentence-by-sentence. New items found: losartan-2 (Cozaar box "USE IN PREGNANCY" -> "WARNING: FETAL TOXICITY", S-60 2014-01-17), lisinopril-3 (Zestril same retitle, S-60 2012-03-29), atorvastatin-2 (boceprevir 40 mg cap, S-62/63 2012-10-31), rosuvastatin-2 (interaction-cap rewrite, S-26 2012-12-20; not markable). Ritalin S-80 (2015) count change was only the combined Ritalin/Ritalin LA label (not a change). Drugs with no 2012-2015 Drugs@FDA label PDFs (levothyroxine/Synthroid, buspirone, ergocalciferol, HCTZ) are covered only by SrLC 2016+.
+- Cozaar S-58 (2013-03-27): "COZAAR® (LOSARTAN POTASSIUM TABLETS) USE IN PREGNANCY When used in pregnancy during the second and third trimesters, drugs that act directly on the renin-angiotensin system can cause injury and even death…"; S-60 (2014-01-17): "WARNING: FETAL TOXICITY • When pregnancy is detected, discontinue COZAAR® as soon as possible."
+- Lipitor S-62/63 (2012-10-31): "In patients taking the HIV protease inhibitor nelfinavir or the hepatitis C protease inhibitor boceprevir, the dose of LIPITOR should not exceed 40 mg"; S-60 (2012-02-28) has no boceprevir.
+
