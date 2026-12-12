@@ -1,0 +1,490 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ JANUVIA (NDA-021995) 
+ ( SITAGLIPTIN PHOSPHATE )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 06/21/2022 (SUPPL-50) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ Additions and/or revisions underlined 
+ … 
+ Hypersensitivity reactions including anaphylaxis, 
+angioedema, rash, urticaria, cutaneous vasculitis, and exfoliative skin 
+conditions including Stevens-Johnson syndrome; hepatic enzyme elevations; acute 
+pancreatitis, including fatal and non-fatal hemorrhagic and necrotizing 
+pancreatitis [see Indications and Usage 
+(1)] ; worsening renal function, including acute renal failure (sometimes 
+requiring dialysis), and tubulointerstitial nephritis; severe and 
+disabling arthralgia ; bullous 
+pemphigoid ; constipation; vomiting; 
+headache; myalgia; pain in extremity; back pain; pruritus; mouth ulceration; 
+stomatitis; rhabdomyolysis.
+ 12/04/2020 (SUPPL-47) 
+ Approved Drug Label (PDF) 
+ Boxed Warning
+ 5.4 Hypoglycemia with Concomitant Use with Insulin or Insulin Secretagogues 
+ (Additions and/or revisions 
+underlined) 
+ When 
+JANUVIA was used in combination with insulin or insulin secretagogues (e.g., 
+sulfonylurea ) , medications known to cause hypoglycemia, the incidence of 
+hypoglycemia was increased over that of placebo used in combination with a 
+sulfonylurea or with insulin. [See 
+Adverse Reactions (6.1).] Therefore, a lower dose of sulfonylurea or 
+insulin may be required to reduce the risk of hypoglycemia. [See Drug Interactions (7. 1 ).] 
+ 6
+ Adverse Reactions
+ (Additions and/or revisions 
+underlined) 
+ The following adverse 
+reactions are also discussed elsewhere in the labeling: 
+ Pancreatitis [see Warnings and 
+Precautions (5.1)] 
+ Heart Failure [see Warnings and 
+Precautions (5.2)] 
+ Acute Renal Failure [see Warnings 
+and Precautions (5.3)] 
+ Hypoglycemia with Concomitant Use with Insulin or Insulin Secretagogues 
+ [see Warnings and Precautions (5.4)] 
+ Hypersensitivity Reactions [see 
+Warnings and Precautions (5.5)] 
+ Severe and Disabling Arthralgia [see 
+Warnings and Precautions (5.6)] 
+ Bullous Pemphigoid [see Warnings 
+and Precautions (5.7)] 
+ 8
+ Use in Specific Populations
+ 8.4 Pediatric Use 
+ (Additions and/or revisions 
+underlined) 
+ The safety and effectiveness of JANUVIA have not 
+been established in pediatric patients.
+ Three 20-week 
+double-blind, placebo-controlled studies each with 34-week extensions were 
+conducted to evaluate the efficacy and safety of sitagliptin in 410 pediatric 
+patients aged 10 to 17 years with inadequately controlled type 2 
+diabetes, with or without insulin therapy (HbA1c 6.5-10% for patients not on 
+insulin, HbA1c 7-10% for patients on insulin). At study entry, patients in 
+study 1 were not treated with oral antihyperglycemic agents; patients in 
+studies 2 and 3 were on maximally tolerated metformin therapy. The primary 
+efficacy endpoint was the change from baseline in HbA1c after 20 weeks of 
+therapy. The pre-specified primary efficacy analyses included data from study 1 
+and pooled data from studies 2 and 3, regardless of glycemic rescue or 
+treatment discontinuation. 
+ In both 
+efficacy analyses, the effect of treatment with sitagliptin was not 
+significantly different from placebo. In study 1, the mean baseline HbA1c was 
+7.5%, and 12% of patients were on insulin therapy. At week 20, the change from 
+baseline in HbA1c in patients treated with JANUVIA (N=95) was 0.06% compared to 
+0.23% in patients treated with placebo (N=95), a difference of -0.17% (95% CI: 
+-0.62, 0.28). In studies 2 and 3, the mean baseline HbA1c was 8.0%, 15% of 
+patients were on insulin and 72% were on metformin HCl doses of greater than 
+1,500 mg daily. At week 20, the change from baseline in HbA1c in patients 
+treated with sitagliptin (N=107) was -0.23% compared to 0.09% in patients 
+treated with placebo (N=113), a difference of -0.33% (95% CI: -0.70, 0.05). 
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ 17 PATIENT COUNSELING INFORMATION 
+ (Additions and/or revisions 
+underlined) 
+ Hypoglycemia 
+ Inform patients 
+that the incidence of hypoglycemia is increased when JANUVIA is added to a 
+sulfonylurea or insulin. Explain to patients receiving JANUVIA in 
+combination with these medications the risks of hypoglycemia, its symptoms and 
+treatment, and conditions that predispose to its development [see Warnings and Precautions (5.4)]. 
+ 08/12/2019 (SUPPL-45) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ Clinical Trials Experience 
+ Additions and/or revisions underlined: 
+ In an additional, 30-week placebo-controlled, study of patients 
+with type 2 diabetes 
+inadequately controlled with metformin comparing the 
+maintenance of sitagliptin 100 mg versus withdrawal of sitagliptin when initiating basal insulin 
+therapy, the event rate and incidence 
+of documented symptomatic hypoglycemia (blood glucose measurement ?70 
+mg/dL) did not differ between the sitagliptin and placebo 
+groups. 
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ PATIENT INFORMATION 
+ Additions and/or revisions underlined: 
+ Pancreatitis 
+ Inform 
+patients that acute pancreatitis has been reported during postmarketing use of JANUVIA. Inform patients that persistent severe abdominal pain, sometimes radiating to the back, 
+which may or may not be accompanied by vomiting, 
+is the hallmark symptom of acute pancreatitis. Instruct patients to promptly discontinue JANUVIA and contact 
+their physician if persistent severe abdominal pain occurs.
+ Heart Failure 
+ Inform patients of the signs and symptoms of heart failure. Before initiating JANUVIA, ask 
+patients about 
+a history of heart 
+failure or other risk factors 
+for heart failure 
+including moderate to severe renal impairment. Instruct patients to contact their health care provider 
+as soon as possible 
+if they experience symptoms of heart failure, including increasing shortness of breath, 
+rapid increase in weight 
+or swelling of the feet.
+ Hypoglycemia 
+ Inform patients that the incidence of hypoglycemia is increased when JANUVIA 
+is added to a sulfonylurea or insulin 
+and that a lower dose of the sulfonylurea or insulin 
+may be required 
+to reduce the risk of 
+hypoglycemia.
+ New headings for 
+existing text: 
+ Severe and Disabling Arthralgia 
+ Bullous Pemphigoid 
+ 07/01/2019 (SUPPL-46) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ (addition 
+underlined) 
+ … rhabdomyolysis. 
+ 02/09/2018 (SUPPL-42) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ 5.3 Assessment of Renal Function 
+ Impairment replaces i nsufficiency 
+throughout this subsection. 
+ Additions 
+and/or revisions underlined: 
+ Caution should be used to ensure that the 
+correct dose of JANUVIA is prescribed for patients with moderate ( eGFR greater 
+than or equal to 30 mL/min/ 1.73 m2 to less than 45 mL/min/1.73 m2 ) 
+or severe ( eGFR less than 30 mL/min /1.73 m2 ) renal impairment.
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ Addition 
+of the following to adverse reactions: 
+ mouth ulceration; stomatitis.
+ 7
+ Drug Interactions
+ 7.2 Insulin Secretagogues or Insulin 
+ Newly 
+added subsection: 
+ Coadministration of JANUVIA with an 
+insulin secretagogue (e.g., sulfonylurea) or insulin may require lower doses of 
+the insulin secretagogue or insulin to reduce the risk of hypoglycemia.
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ PLLR 
+conversion; additions underlined: 
+ P regnancy Exposure Registry 
+ T he re is a pregnancy exposure registry that monitors pregnancy outcomes in women exposed to JANUVIA during pregnancy. Health care providers are encouraged to report …
+ Risk Summary 
+ T h e limited available data with JANUVIA in pregnant women are not sufficient to inform a drug- associated risk for major birth defects and miscarriage. There are risks to the mother and fetus associated with poorly controlled diabetes in pregnancy. No adverse developmental effects were observed when sitagliptin was administered to pregnant rats and rabbits 
+during organogenesis at oral doses up to 30-times and 20-times, respectively, the 100 mg clinical dose, based on AUC. 
+ T h e estimated background risk of major birth defects is 6-10% in women with pre-gestational diabetes with a Hemoglobin A1c greater than 7% and has been reported to be as high as 20-25% in women with a Hemoglobin A1c greater than 10%. In the U.S. general population, the estimated background risk of major birth defects and miscarriage in clinically recognized pregnancies is 2-4% and 15-20%, respectively. 
+ Clinical Considerations 
+ Disease-Associated Maternal and/or Embryo/Fetal Risk 
+ Poo rly controlled diabetes in pregnancy increases the maternal risk for diabetic 
+ketoacidosis, pre­ eclampsia, spontaneous abortions, preterm delivery, still birth, and delivery complications. Poorly controlled diabetes increases the fetal risk for major birth defects, still birth, and macrosomia related morbidity. 
+ Data 
+ Animal Data 
+ In embryo-fetal 
+development studies, sitagliptin administered to pregnant rats and rabbits 
+during organogenesis (gestation 
+day 6 to 20) did not adversely affect developmental outcomes at oral 
+doses up to 250 mg/kg (30-times the 100 mg clinical dose ) and 125 
+mg/kg (20-times the 100 mg clinical dose), respectively, based on AUC. 
+Higher doses in rats associated with maternal toxicity increased the incidence 
+of rib malformations in offspring at 1000 mg/kg, or approximately 100 -times 
+the clinical dose, based on AUC. Placental transfer of sitagliptin was observed 
+in pregnant rats and rabbits. 
+ Sitagliptin 
+administered to female rats from gestation day 6 to lactation day 21 caused no 
+functional or behavioral toxicity in offspring of rats at doses up to 1000 
+mg/kg. 
+ 8.2 Lactation 
+ PLLR conversion; 
+additions underlined: 
+ Risk Summary 
+ There is no 
+information regarding the presence of JANUVIA in human milk, the effects on the 
+breastfed infant, or the effects on milk production. Sitagliptin is present in 
+rat milk and therefore possibly 
+ present in human 
+milk. The developmental and health benefits of breastfeeding should be 
+considered along with the mother’s clinical need for JANUVIA and any potential 
+adverse effects on the breastfed infant from JANUVIA or from the underlying 
+maternal condition. 
+ Data 
+ Sitagliptin is secreted in the milk of lactating rats 
+at a milk to plasma ratio of 4:1. 
+ 8.5 Geriatric Use 
+ Additions 
+and/or revisions underlined: 
+ Because sitagliptin is substantially 
+excreted by the kidney, and because aging can be associated with reduced 
+renal function, renal function should be assessed more frequently in elderly 
+patients. 
+ 8.6 Renal Impairment 
+ Newly 
+added subsection: 
+ Sitagliptin is excreted by the kidney, and 
+sitagliptin exposure is increased in patients with renal impairment. Lower 
+dosages are recommended in patients with eGFR less than 45 mL/min/1.73 m2 
+(moderate and severe renal impairment, as well as in ESRD patients requiring 
+dialysis).
+ 08/10/2017 (SUPPL-40) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ 5.2 Heart Failure 
+ (Newly added subsection) 
+ An association 
+between dipeptidyl peptidase-4 (DPP-4) inhibitor treatment and heart failure 
+has been observed in cardiovascular outcomes trials for two other members of 
+the DPP-4 inhibitor class. These trials evaluated patients with type 2 diabetes 
+mellitus and atherosclerotic cardiovascular disease.
+ Consider the risks 
+and benefits of JANUVIA prior to initiating treatment in patients at risk for heart 
+failure, such as those with a prior history of heart failure and a history of 
+renal impairment, and observe these patients for signs and symptoms of heart 
+failure during therapy. Advise patients of the characteristic symptoms of heart 
+failure and to immediately report such symptoms. If heart failure develops, 
+evaluate and manage according to current standards of care and consider 
+discontinuation of JANUVIA.
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ 17 PATIENT COUNSELING INFORMATION 
+ 17.1       Instructions 
+ (Additions and/or revisions are underlined) 
+ Patients should 
+be informed of the signs and symptoms of heart failure. Before initiating 
+JANUVIA, patients should be asked about a history of heart failure or other 
+risk factors for heart failure including moderate to severe renal impairment. 
+Patients should be instructed to contact their health care provider as soon as 
+possible if they experience symptoms of heart failure, including increasing 
+shortness of breath, rapid increase in weight or swelling of the feet. 
+ Medication Guide 
+ (Additions and/or revisions are underlined) 
+ What is the most important information I 
+should know about JANUVIA? 
+ Serious side effects can happen in people 
+taking JANUVIA, including:
+ Heart failure . Heart failure means your heart does 
+ not pump blood well enough. Before 
+ you start taking JANUVIA, tell your doctor if you have ever had heart 
+ failure or have problems with your kidneys. Contact your doctor right away 
+ if you have any of the following symptoms: 
+ increasing shortness of breath or 
+ trouble breathing, especially when you lie down 
+ swelling or fluid retention, 
+ especially in the feet, ankles or legs 
+ an unusually fast increase in weight 
+ unusual tiredness 
+ These may be 
+symptoms of heart failure. 
+ 01/18/2017 (SUPPL-38) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ 5.6 Bullous Pemphigoid 
+ (Newly 
+added subsection) 
+ Postmarketing 
+cases of bullous pemphigoid requiring hospitalization have been reported with DPP-4 
+inhibitor use. In reported cases, patients typically recovered with topical or 
+systemic immunosuppressive treatment and discontinuation of the DPP-4 
+inhibitor. Tell patients to report development of blisters or erosions while 
+receiving JANUVIA. If bullous pemphigoid is suspected, JANUVIA should be 
+discontinued and referral to a dermatologist should be considered for diagnosis 
+and appropriate treatment.
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ (Additions 
+and/or revisions are underlined) 
+ …Hypersensitivity 
+reactions including anaphylaxis, angioedema, rash, urticaria, cutaneous 
+vasculitis, and exfoliative skin conditions including Stevens-Johnson syndrome; 
+hepatic enzyme elevations; acute pancreatitis, including fatal and non-fatal 
+hemorrhagic and necrotizing pancreatitis; worsening renal function, including 
+acute renal failure (sometimes requiring dialysis); severe and disabling 
+arthralgia ; bullous pemphigoid …
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ 17 PATIENT COUNSELING INFORMATION 
+ (Additions 
+and/or revisions are underlined) 
+ Advise 
+the patient to read the FDA-approved patient labeling (Medication Guide).
+ 17.1 Instructions 
+ (Additions and/or revisions are underlined) 
+ Inform 
+patients that bullous pemphigoid may occur with this class of drugs. Instruct 
+patients to seek medical advice if blisters or erosions occur. 
+ Medication Guide 
+ (Additions 
+and/or revisions are underlined) 
+ What 
+are the possible side effects of JANUVIA? Serious side effects have happened in 
+people taking JANUVIA. 
+ Skin reaction. Some people who take medicines called 
+DPP-4 inhibitors like JANUVIA may develop a skin reaction called bullous 
+pemphigoid that can require treatment in a hospital. Tell your doctor right 
+away if you develop blisters or the breakdown of the outer layer of your skin 
+(erosion). Your doctor may tell you to stop taking JANUVIA. 
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

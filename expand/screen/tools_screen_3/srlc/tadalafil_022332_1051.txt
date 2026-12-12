@@ -1,0 +1,336 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ ADCIRCA (NDA-022332) 
+ ( TADALAFIL )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 09/15/2020 (SUPPL-11) 
+ Approved Drug Label (PDF) 
+ 4
+ Contraindications
+ 4.1 Concomitant Organic Nitrates 
+ (Additions 
+underlined) 
+ ADCIRCA 
+ is contraindicated in patients who are using any form of organic 
+nitrate, either regularly or intermittently. Do not use nitrates within 48 
+hours of the last dose of ADCIRCA. ADCIRCA potentiates the hypotensive 
+effect of nitrates. This potentiation is thought to result from the combined 
+effects of nitrates and ADCIRCA on the nitric oxide/cGMP pathway [see Clinical Pharmacology (12.2)] .
+ 5
+ Warnings and Precautions
+ 5.1 Hypotension 
+ (Additions 
+underlined) 
+ ADCIRCA 
+has vasodilatory properties that may result in transient decreases in blood 
+pressure. Prior to prescribing ADCIRCA, carefully consider whether patients with 
+underlying cardiovascular disease could be affected adversely bysuch vasodilatory 
+effects. such 
+vasodilatory effects. Patients with preexisting hypotension, with autonomic 
+ dysfunction , with left ventricular outflow obstruction, may be particularly 
+sensitive to the actions of vasodilators.
+ 5.3 Visual Loss 
+ (Additions 
+underlined) 
+ When 
+used to treat erectile dysfunction , non-arteritic anterior ischemic optic 
+neuropathy (NAION), a cause of decreased vision including permanent loss of 
+vision, has been reported postmarketing in temporal association with the use of 
+phosphodiesterase type 5 (PDE-5) inhibitors, including tadalafil.
+ … 
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ (PLLR conversion) 
+ Risk 
+Summary 
+ Limited 
+data from case series with tadalafil use in pregnant women have not identified 
+a drug-associated risk of major birth defects, miscarriage or adverse maternal 
+or fetal outcomes. In animal reproduction studies, no adverse         developmental effects were observed 
+with oral administration of tadalafil to pregnant rats or mice during 
+organogenesis at exposures 7 times the exposure at the maximum recommended 
+human dose (MRHD) of 40 mg/day based on AUC (see 
+Data) .
+ The 
+estimated background risk of major birth defects and miscarriage for the 
+indicated population is unknown. All pregnancies have a background risk of 
+birth defect, loss, or other adverse outcomes. In the U.S. general population, 
+the background risk of major birth defects and miscarriage in clinically 
+recognized pregnancies is 2-4% and 15- 20%, respectively.
+ Clinical 
+Considerations 
+ Disease-Associated 
+Maternal and/or Embryo/Fetal Risk 
+ Pregnant 
+women with untreated pulmonary arterial hypertension are at risk for heart 
+failure, stroke, preterm delivery, and maternal and fetal death.
+ Data 
+ Animal Data 
+ Tadalafil 
+and/or its metabolites cross the placenta, resulting in fetal exposure in rats.
+ Animal 
+reproduction studies showed no evidence of teratogenicity, embryotoxicity, or 
+fetotoxicity when tadalafil was given to pregnant rats or mice at unbound tadalafil 
+exposures up to 7 times the exposure at the maximum recommended human dose 
+(MRHD) of 40 mg/day during organogenesis based on AUC. In one of two 
+perinatal/postnatal developmental studies in rats, a reduction of postnatal pup 
+survival was observed at dose levels of 60, 200 and 1000 mg/kg. The 
+no-observed- effect-level (NOEL) for developmental toxicity was 30 mg/kg, which 
+provided maternal exposure to unbound tadalafil concentrations approximately 5 
+times the exposure at the MRHD based on AUC. Signs of maternal toxicity 
+occurred at doses greater than 
+200 mg/kg/day, which produced AUCs greater than 8 times the exposure at the MRHD. 
+Surviving offspring had normal development and reproductive performance.
+ 8.2 Lactation 
+ (PLLR conversion) 
+ Risk 
+Summary 
+ There 
+are no data on the presence of tadalafil and/or its metabolites in human milk, 
+the effects on the breastfed child, or the effects on milk production. 
+Tadalafil and/or its metabolites are present in the milk of lactating rats at 
+concentrations approximately 2.4-times that found in the plasma. When a drug is 
+present in animal milk, it is likely that the drug will be present in human 
+milk.
+ The 
+developmental and health benefits of breastfeeding should be considered along 
+with the mother’s clinical need for ADCIRCA and any potential adverse effects 
+on the breastfed child from ADCIRCA or from the underlying maternal condition.
+ 8.3 Females and Males of Reproductive Potential 
+ (PLLR conversion) 
+ Infertility 
+ Males 
+ Based 
+on the data from 3 studies in adult males, tadalafil decreased sperm 
+concentrations in the study of 10 mg tadalafil for 6 months and the study of 20 
+mg tadalafil for 9 months. This effect was not seen in the study of 20 mg 
+tadalafil taken for 6 months. There was no adverse effect of tadalafil 10 mg or 
+20 mg on mean concentrations of testosterone, luteinizing hormone or follicle 
+stimulating hormone. The clinical significance of the decreased sperm 
+concentrations in the two studies is 
+unknown. There have been no studies evaluating the effect of tadalafil on 
+fertility in men or women [see Clinical 
+Pharmacology (12.2)] .
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ PATIENT COUNSELING INFORMATION 
+ (Additions 
+underlined)
+ … 
+ Advise 
+patients to seek immediate medical attention in the event of a sudden loss of 
+vision in one or both eyes while taking ADCIRCA. Such an event may be a sign of 
+NAION. Also discuss with patients that there is an increased risk of 
+NAION in individuals who have already experienced NAION in one eye, including 
+whether such individuals could be adversely affected by use of vasodilators 
+such as PDE5 inhibitors. 
+ … 
+ 05/05/2017 (SUPPL-9) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ 5.5 Visual Loss 
+ (Additions and/or revisions are underlined) 
+ Physicians should 
+advise patients to seek immediate medical attention in the event of a sudden 
+loss of vision in one or both eyes. Such an event may be a sign of 
+non–arteritic anterior ischemic optic neuropathy (NAION), a cause of decreased 
+vision, including permanent loss of vision, that has been reported 
+postmarketing in temporal association with the use of all PDE5 inhibitors. 
+Most, but not all, of these patients had underlying anatomic or vascular 
+factors for development of NAION, including but not necessarily 
+limited to: low cup to disc ratio (“crowded disc”), age over 50, diabetes, 
+hypertension, coronary artery disease, hyperlipidemia, and smoking. Based on 
+published literature, the annual incidence of NAION is 2.5-11.8 cases per 
+100,000 in males aged ?50 in the general population. An observational case- 
+ crossover study evaluated t he risk of NAION when PDE5 i nhibitor 
+use , as a class, typical of erectile dysfunction treatment, occurred 
+immediately before NAION onset (within 5 half-lives), compared to PDE5 
+inhibitor use in a prior time period. The results suggest an approximate 2-fold 
+increase in the risk of NAION, with a risk estimate of 2.15 (95% CI 1 .06, 
+4. 34). A similar study reported a consistent result, with a risk estimate 
+of 2.27 (95% CI 0.99, 5.20). Other risk factors for NAION, such as the 
+presence of “crowded” optic disc, may have contributed to the 
+occurrence of NAION in these studies. 
+ Neither the 
+rare postmarketing reports, nor the association of PDE5 inhibitor use and NAION 
+in the observational studies, substantiate a causal relationship between PDE5 
+inhibitor use and NAION. 
+ Physicians should 
+also discuss with patients the increased risk of NAION in individuals who have 
+already experienced NAION in one eye, including whether such individuals could 
+be adversely affected by use of vasodilators such as PDE5 inhibitors.
+ Patients with 
+known hereditary degenerative retinal disorders, including retinitis 
+pigmentosa, were not included in the clinical trials, and use in these patients 
+is not recommended.
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ (addition 
+underlined) 
+ … 
+ Ophthalmologic — Visual field defect, retinal vein occlusion, retinal artery occlusion, and 
+NAION. 
+ … 
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ PATIENT COUNSELING INFORMATION 
+ … 
+ •   Advise patients to 
+seek prompt medical attention in the event of sudden decrease or loss of 
+hearing while taking ADCIRCA. 
+These events may be accompanied by tinnitus and dizziness.
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

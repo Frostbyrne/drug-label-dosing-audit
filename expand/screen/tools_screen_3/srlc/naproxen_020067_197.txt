@@ -1,0 +1,461 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ EC-NAPROSYN (NDA-020067) 
+ ( NAPROXEN )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 11/21/2024 (SUPPL-26) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ 5.9 Serious Skin Reactions 
+ Additions and/or 
+revisions underlined: 
+ NSAIDs, including 
+naproxen, can cause serious skin adverse reactions such as exfoliative 
+dermatitis, Stevens-Johnson Syndrome (SJS), and toxic epidermal necrolysis (TEN), which can be fatal. NSAIDs 
+can also cause fixed drug eruption (FDE). FDE may present as a more severe 
+variant known as generalized bullous fixed drug eruption (GBFDE), which can be 
+life- threatening. These serious events may occur without warning. Inform 
+patients about the signs and symptoms of serious skin reactions, and to 
+discontinue the use of NAPROSYN Tablets, EC-NAPROSYN, or ANAPROX DS at the 
+first appearance of skin rash or any other sign of hypersensitivity. NAPROSYN 
+Tablets, EC-NAPROSYN, and ANAPROX DS are contraindicated in patients with previous 
+serious skin reactions to NSAIDs [ see 
+Contraindications (4) ].
+ 04/28/2021 (SUPPL-24) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ 5.10 Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS) 
+ (Newly 
+added section) 
+Drug Reaction with Eosinophilia and Systemic Symptoms (DRESS) has been reported in patients taking NSAIDs such as NAPROSYN Tablets, EC-NAPROSYN, and ANAPROX DS. Some of these events have been fatal or life-threatening. DRESS typically, although not exclusively, presents with fever, rash, lymphadenopathy, and/or facial swelling. Other clinical manifestations may include hepatitis, nephritis, hematological abnormalities, myocarditis, or myositis. 
+Sometimes symptoms of DRESS may resemble 
+an acute viral infection. Eosinophilia is often present. Because this disorder is variable in its presentation, other organ systems not noted here may be involved. 
+It is important 
+to note that early manifestations of hypersensitivity, such as fever or lymphadenopathy, may be present 
+even though rash is not evident. If such signs or symptoms 
+are present, discontinue NAPROSYN 
+Tablets, EC-NAPROSYN, and ANAPROX DS and evaluate the patient immediately.
+ 5.11 Fetal Toxicity 
+ (Newly 
+added section) 
+ Premature Closure of 
+Fetal Ductus Arteriosus 
+ Avoid use of NSAIDs, including NAPROSYN Tablets, EC-NAPROSYN, and 
+ANAPROX DS, in pregnant women at about 30 weeks of 
+gestation and later. NSAIDs, including NAPROSYN Tablets, 
+EC-NAPROSYN, and ANAPROX DS, increase 
+the risk of premature closure of 
+the fetal ductus arteriosus at approximately this gestational age.
+ Oligohydramnios/Neonatal Renal Impairment 
+ Use of NSAIDs, including NAPROSYN Tablets, EC-NAPROSYN, and ANAPROX DS, at about 
+20 weeks gestation or later 
+in 
+pregnancy may cause fetal renal 
+dysfunction leading to oligohydramnios and, 
+in some cases, neonatal renal impairment. These adverse outcomes are seen, on average, after days to weeks of treatment, 
+although oligohydramnios has been infrequently 
+reported as soon as 48 
+hours after NSAID initiation. Oligohydramnios is often, 
+but not always, reversible with treatment discontinuation.
+ Complications of prolonged 
+oligohydramnios may, for example, include 
+limb contractures and delayed lung maturation. In some postmarketing 
+cases of impaired neonatal renal function, invasive procedures such as exchange 
+transfusion or dialysis were required.
+If NSAID 
+treatment is necessary between about 20 
+weeks and 30 weeks gestation, 
+limit NAPROSYN Tablets, EC-NAPROSYN, or ANAPROX DS use to the lowest 
+effective dose and shortest duration 
+possible. Consider ultrasound 
+monitoring of amniotic fluid if NAPROSYN 
+Tablets, EC-NAPROSYN, or ANAPROX DS 
+treatment extends beyond 48 hours. 
+Discontinue NAPROSYN Tablets, EC-NAPROSYN, 
+and ANAPROX DS if oligohydramnios occurs and follow up according to 
+clinical practice [ see Use in Specific 
+Populations ( 8.1 )]. 
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ (Additions and/or revisions underlined) 
+ Risk Summary 
+ Use of NSAIDs, including NAPROSYN Tablets, EC-NAPROSYN, and ANAPROX DS, can cause premature closure of the fetal ductus arteriosus and fetal renal dysfunction leading to oligohydramnios and, in some cases, neonatal renal impairment. Because of these risks, limit dose and duration of NAPROSYN 
+Tablets, EC-NAPROSYN, or ANAPROX DS use between about 20 and 30 weeks of gestation, and avoid NAPROSYN Tablets, EC-NAPROSYN, and ANAPROX DS use at about 30 weeks of 
+gestation and later in pregnancy (see Clinical 
+Considerations, Data). 
+ Premature 
+Closure of 
+Fetal Ductus Arteriosus 
+ Use of NSAIDs, including NAPROSYN Tablets, EC-NAPROSYN, and ANAPROX DS, at about 30 weeks gestation 
+or later in pregnancy 
+increases the risk of premature closure of the 
+fetal ductus arteriosus.
+ Oligohydramnios/Neonatal 
+Renal Impairment 
+ Use of NSAIDs at about 20 weeks gestation 
+or later in pregnancy 
+has been associated with cases of fetal renal dysfunction leading 
+to oligohydramnios, and in some cases, 
+neonatal renal impairment. 
+ Data 
+from observational studies regarding other potential embryofetal risks of NSAID use in women in the first or second trimesters of pregnancy are inconclusive. In animal reproduction studies in rats, rabbits, and mice no evidence of teratogenicity or fetal harm when naproxen 
+was administered during the period of organogenesis at doses 0.13, 0.26, and 0.6 times the maximum recommended human daily dose of 1500 mg/day, respectively [ see  Data ]. Based on animal data, prostaglandins have been 
+shown to have an important role in endometrial vascular permeability, 
+blastocyst implantation, and decidualization. In animal studies, 
+administration of prostaglandin synthesis inhibitors such as naproxen, resulted in increased pre- and post- implantation loss. Prostaglandins also have been shown to have an important role in fetal kidney development. In published animal studies, prostaglandin synthesis inhibitors have been reported to impair kidney development when administered at clinically relevant 
+doses. 
+ The estimated 
+background risk of major birth defects 
+and miscarriage for the indicated population(s) is unknown. All pregnancies have a background risk of birth defect, 
+loss, or other adverse 
+outcomes. In the U.S. general 
+population, the estimated background risk of major birth defects 
+and miscarriage in clinically recognized pregnancies is 2% to 4% and 15% to 20%, respectively. 
+ Clinical 
+Considerations 
+ Fetal/Neonatal Adverse Reactions 
+ Premature Closure of Fetal Ductus 
+Arteriosus: 
+ Avoid use of NSAIDs in women at about 30 weeks gestation and later in pregnancy, because NSAIDs, including NAPROSYN Tablets, 
+EC-NAPROSYN, and ANAPROX DS, 
+can cause premature closure of the 
+fetal ductus arteriosus (see Data ). 
+ Oligohydramnios/Neonatal Renal Impairment: 
+ If an NSAID is necessary at about 20 weeks gestation or later in pregnancy, limit the use to the lowest effective 
+dose and shortest duration possible. If NAPROSYN Tablets, EC-NAPROSYN, or ANAPROX DS treatment extends beyond 48 hours, consider monitoring with ultrasound for oligohydramnios. If oligohydramnios occurs, discontinue NAPROSYN Tablets, EC- NAPROSYN, 
+and ANAPROX DS, and follow up according 
+to clinical practice (see 
+ Data ). 
+ Labor or Delivery 
+ There are no studies 
+on the effects of NAPROSYN Tablets, EC-NAPROSYN, or ANAPROX DS during labor or delivery. 
+In animal studies, NSAIDS, including naproxen, inhibit prostaglandin synthesis, cause delayed parturition, and increase the incidence 
+of stillbirth.
+ Data 
+ Human Data 
+ There is some evidence 
+to suggest that when inhibitors of prostaglandin synthesis are used to delay preterm labor, there is an increased risk of neonatal 
+complications such as necrotizing enterocolitis, patent ductus arteriosus, and intracranial hemorrhage. Naproxen treatment given in late pregnancy to delay parturition has been associated with persistent pulmonary hypertension, renal dysfunction, and abnormal prostaglandin E levels in preterm infants. 
+Because of the known effects of nonsteroidal anti- inflammatory drugs on the fetal cardiovascular system (closure of ductus arteriosus), use during pregnancy (particularly starting at 
+30-weeks of gestation, or third trimester) 
+should be avoided.
+ Premature Closure of Fetal Ductus Arteriosus: 
+ Published 
+literature reports that the use of NSAIDs at about 30 weeks of gestation 
+and later in pregnancy may cause premature closure 
+of the fetal ductus arteriosus. 
+ Oligohydramnios/Neonatal Renal Impairment: 
+ Published 
+studies and postmarketing reports describe maternal NSAID use at about 20 weeks gestation or later in pregnancy 
+associated with fetal renal dysfunction leading to oligohydramnios, and in some cases, neonatal renal impairment. These adverse outcomes are seen, on average, 
+after days to weeks of treatment, although oligohydramnios has been infrequently reported as soon as 48 hours after NSAID initiation. In many cases, 
+but not all, the decrease 
+in amniotic fluid was transient and reversible with cessation of the drug. There have been a limited number of case reports 
+of maternal NSAID use and neonatal 
+renal dysfunction without oligohydramnios, some of which were irreversible. Some cases of neonatal 
+renal dysfunction required treatment with 
+invasive procedures, such as exchange transfusion 
+or dialysis. 
+ Methodological limitations of these postmarketing studies and reports include lack of a control group; limited information regarding dose, duration, and timing of drug exposure; and concomitant use of other medications. These limitations preclude establishing a reliable 
+estimate of the risk of adverse fetal and neonatal outcomes with maternal NSAID use. Because the published safety data on neonatal outcomes involved mostly preterm infants, the generalizability of certain reported risks to the full-term 
+infant exposed to NSAIDs through maternal use is uncertain. 
+ Animal data 
+Reproduction studies have been performed in rats at 20 mg/kg/day 
+(0.13 times the maximum recommended human daily dose of 1500 mg/day based on body surface area comparison), rabbits at 20 mg/kg/day (0.26 times the maximum recommended human daily dose, based on body surface area comparison), and mice at 170 mg/kg/day (0.6 times the maximum recommended human daily dose based on body surface 
+area comparison) with no evidence of impaired 
+fertility or harm to the fetus due to the   drug.
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ Medication Guide 
+ (Additions and/or revisions underlined) 
+ Do not take NSAIDs:
+ • are pregnant or plan to become pregnant. Taking NSAIDs at about 20 weeks of pregnancy or later may harm your unborn baby. If you need to take NSAIDs for more than 2 days when you are between 20 and 30 weeks of pregnancy, your healthcare provider may need to monitor the amount of fluid in your womb around your baby. You should not take NSAIDs after about 30 weeks of pregnancy. 
+ Patient Counseling Information 
+ (Additions and/or revisions underlined) 
+ Serious 
+Skin Reactions, including DRESS 
+ Advise 
+patients to stop taking 
+NAPROSYN Tablets, EC-NAPROSYN or 
+ANAPROX DS immediately if they develop any type of rash or fever and to contact their healthcare provider as soon as possible [ see Warnings and Precautions ( 5.9, 
+ 5.10 ) ].
+ Female Fertility 
+ Advise females of reproductive potential 
+who desire pregnancy that NSAIDs, including NAPROSYN Tablets, EC- NAPROSYN, 
+and ANAPROX DS, may be associated with a reversible delay in ovulation (see 
+ Use in Specific Populations ( 8.3 ). 
+ Fetal Toxicity 
+ Inform pregnant women to avoid use of NAPROSYN 
+Tablets, EC-NAPROSYN or ANAPROX DS and other NSAIDs starting 
+at 30 weeks gestation 
+because of the risk of the premature 
+closing of the fetal ductus arteriosus. If treatment with NAPROSYN Tablets, EC-NAPROSYN, or ANAPROX 
+DS is needed for a pregnant 
+woman between about 20 to 30 weeks gestation, advise her that she may need to be monitored for oligohydramnios, if treatment continues for longer than 48 hours [ see Warnings and Precautions ( 5.11 ) 
+and Use in Specific Populations ( 8.1 ) ].
+ 07/22/2019 (SUPPL-21) 
+ Approved Drug Label (PDF) 
+ 7
+ Drug Interactions
+ (information in 
+table has been updated; please refer to labeling for complete information) 
+ 03/10/2017 (SUPPL-20) 
+ Approved Drug Label (PDF) 
+ Other
+ (Physicians 
+Labeling Rule (PLR) format conversion) 
+ 05/09/2016 (SUPPL-19) 
+ Approved Drug Label (PDF) 
+ Boxed Warning
+ WARNING: RISK OF SERIOUS CARDIOVASCULAR AND GASTROINTESTINAL EVENTS 
+ Cardiovascular Thrombotic Events 
+ Nonsteroidal 
+anti-inflammatory drugs (NSAIDs) cause an increased risk of serious 
+cardiovascular thrombotic events, including myocardial infarction and 
+stroke, which can be fatal. This risk may occur early in treatment and 
+may increase with duration of use.
+ {Product} is contraindicated in the setting of coronary artery bypass graft (CABG) surgery.
+ Gastrointestinal Bleeding, Ulceration, and Perforation 
+ NSAIDs 
+ cause an increased risk of serious gastrointestinal (GI) adverse events 
+ including bleeding, ulceration, and perforation of the stomach or 
+intestines, which can be fatal. These events can occur at any time 
+during use and without warning symptoms. Elderly patients and patients 
+with a prior history of peptic ulcer disease and/or GI bleeding are at 
+greater risk for serious GI events.
+ 5
+ Warnings and Precautions
+ Cardiovascular Thrombotic Events 
+ Clinical trials of several COX-2 selective and nonselective 
+NSAIDs of up to three years duration have shown an increased risk of 
+serious cardiovascular (CV) thrombotic events, including myocardial 
+infarction (MI) and stroke, which can be fatal. Based on available data, 
+ it is unclear that the risk for CV thrombotic events is similar for all 
+ NSAIDs. The relative increase in serious CV thrombotic events over 
+baseline conferred by NSAID use appears to be similar in those with and 
+without known CV disease or risk factors for CV disease. However, 
+patients with known CV disease or risk factors had a higher absolute 
+incidence of excess serious CV thrombotic events, due to their increased 
+ baseline rate. Some observational studies found that this increased 
+risk of serious CV thrombotic events began as early as the first weeks 
+of treatment. The increase in CV thrombotic risk has been observed most 
+consistently at higher doses.
+ To minimize the potential risk for 
+ an adverse CV event in NSAID-treated patients, use the lowest effective 
+ dose for the shortest duration possible. Physicians and patients should 
+ remain alert for the development of such events, throughout the entire 
+treatment course, even in the absence of previous CV symptoms. Patients 
+should be informed about the symptoms of serious CV events and the steps 
+ to take if they occur.
+ There is no consistent evidence that 
+concurrent use of aspirin mitigates the increased risk of serious CV 
+thrombotic events associated with NSAID use. The concurrent use of 
+aspirin and an NSAID, such as meloxicam, increases the risk of serious 
+gastrointestinal (GI) events.
+      Status Post Coronary Artery Bypass Graft (CABG) Surgery 
+ Two 
+ large, controlled clinical trials of a COX-2 selective NSAID for the 
+treatment of pain in the first 10-14 days following CABG surgery found 
+an increased incidence of myocardial infarction and stroke. NSAIDs are 
+contraindicated in the setting of CABG.
+      Post-MI Patients 
+ Observational 
+ studies conducted in the Danish National Registry have demonstrated 
+that patients treated with NSAIDs in the post-MI period were at 
+increased risk of reinfarction, CV-related death, and all-cause 
+mortality beginning in the first week of treatment. In this same cohort, 
+ the incidence of death in the first year post-MI was 20 per 100 person 
+years in NSAID-treated patients compared to 12 per 100 person years in 
+non-NSAID exposed patients. Although the absolute rate of death declined 
+ somewhat after the first year post-MI, the increased relative risk of 
+death in NSAID users persisted over at least the next four years of 
+follow-up.
+ Avoid the use of {Product} in patients with a recent 
+MI unless the benefits are expected to outweigh the risk of recurrent CV 
+ thrombotic events. If {Product} is used in patients with a recent MI, 
+monitor patients for signs of cardiac ischemia.
+ Heart Failure and Edema 
+ The Coxib and traditional NSAID Trialists’ Collaboration 
+meta-analysis of randomized controlled trials demonstrated an 
+approximately two-fold increase in hospitalizations for heart failure in 
+ COX-2 selective-treated patients and nonselective NSAID-treated 
+patients compared to placebo-treated patients. In a Danish National 
+Registry study of patients with heart failure, NSAID use increased the 
+risk of MI, hospitalization for heart failure, and death.
+ Additionally, 
+ fluid retention and edema have been observed in some patients treated 
+with NSAIDs. Use of {Product} may blunt the CV effects of several 
+therapeutic agents used to treat these medical conditions (e.g., 
+diuretics, ACE inhibitors, or angiotensin receptor blockers [ARBs]).
+ Avoid 
+ the use of {Product} in patients with severe heart failure unless the 
+benefits are expected to outweigh the risk of worsening heart failure. 
+If {Product} is used in patients with severe heart failure, monitor 
+patients for signs of worsening heart failure.
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ MG - Includes new safety information pertaining to the risks of Cardiovascular Thrombotic Events, Heart Failure and Edema. 
+ PCI - Cardiovascular Thrombotic Events 
+ Advise patients to be alert for the symptoms of cardiovascular 
+thrombotic events, including chest pain, shortness of breath, weakness, 
+or slurring of speech, and to report any of these symptoms to their 
+healthcare provider immediately.
+ PCI - Heart Failure and Edema 
+ Advise patients to be alert for the symptoms of congestive heart failure 
+ including shortness of breath, unexplained weight gain, or edema and to 
+ contact their healthcare provider if such symptoms occur.
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

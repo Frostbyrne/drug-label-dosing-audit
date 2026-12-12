@@ -1,0 +1,256 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ THALITONE (NDA-019574) 
+ ( CHLORTHALIDONE )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 09/17/2019 (SUPPL-17) 
+ Approved Drug Label (PDF) 
+ 4
+ Contraindications
+ (addition 
+underlined) 
+ THALITONE is 
+contraindicated in patients with anuria or hypersensitivity to 
+chlorthalidone or other sulfonamide-derived drugs . 
+ 5
+ Warnings and Precautions
+ (the following subsections created to comply with Physician labeling 
+Rule (PLR), please refer to label for complete information) 
+ 5.1         Hypotension 
+ 5.2         Impaired Renal Function 
+ 5.3         Electrolyte Abnormalities 
+ 5.4         Metabolic Disturbances 
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ (PLLR 
+conversion) 
+ Risk 
+Summary 
+ Available 
+data over decades from observational studies and reports with chlorthalidone 
+use in pregnant women have not identified a drug-associated risk of major birth 
+defects or miscarriage. However, adverse fetal outcomes, including fetal or 
+neonatal jaundice, thrombocytopenia, hypoglycemia, and electrolyte 
+abnormalities have been reported following maternal use of thiazide diuretics (see Clinical Considerations). Chlorthalidone 
+should not be used as first-line therapy to treat hypertension in pregnancy. 
+Advise pregnant women of the potential risk to a fetus.
+ The 
+estimated background risk of major birth defects and miscarriage for the 
+indicated population is unknown. All pregnancies have a background risk of 
+birth defect, loss, or other adverse outcomes. In the U.S. general population, 
+the estimated background risks of major birth defects and miscarriage in 
+clinically recognized pregnancies is 2 to 4% and 15 to 20%, respectively.
+ Clinical 
+Considerations 
+ Disease-associated 
+maternal and/or embryo/fetal risk 
+ Hypertension 
+in pregnancy increases the maternal risk for pre-eclampsia, gestational 
+diabetes, premature delivery, and delivery complications (e.g., need for 
+cesarean section, and post-partum hemorrhage). Hypertension increases the fetal 
+risk for intrauterine growth restriction and stillbirth.
+ Fetal/Neonatal 
+Adverse Reactions 
+ Thiazides 
+can cross the placenta, and concentrations reached in the umbilical vein 
+approach those in the maternal plasma. Thiazides, like other diuretics, can 
+cause placental hypoperfusion. Use of thiazides during pregnancy is 
+associated with a 
+risk of fetal 
+or neonatal jaundice, 
+thrombocytopenia, 
+hypoglycemia, and electrolyte abnormalities. Thiazides do not 
+prevent or alter the course of EPH (Edema, Proteinuria, Hypertension) gestosis 
+(pre-eclampsia) and should not be used as first-line therapy to treat 
+hypertension in pregnant women.
+ Data 
+ Animal Data 
+ Reproduction 
+studies have been performed in the rat and the rabbit and have revealed no 
+evidence of harm to the fetus due to chlorthalidone.The available data do not 
+allow the calculation of comparisons between the exposure of chlorthalidone 
+observed in animal studies to the systemic exposure that would be expected in 
+humans.
+ 8.2 Lactation 
+ (PLLR 
+conversion) 
+ Risk 
+Summary 
+ Chlorthalidone 
+is present in human milk. There is no information regarding the effects of 
+chlorthalidone on the breastfed infant or the effects on milk production. 
+Because of the potential for chlorthalidone accumulation which may lead to 
+serious adverse reactions in the breastfed infant (such as jaundice, 
+thrombocytopenia, hyperglycemia, electrolyte abnormalities), advise patients 
+that breastfeeding is not recommended during treatment with chlorthalidone.
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ PATIENT COUNSELING INFORMATION 
+ (additions 
+underlined) 
+ … 
+ Pregnancy 
+ Advise 
+a pregnant woman of the potential risk to a fetus. Advise females of 
+reproductive potential to inform their prescriber of a known or suspected 
+pregnancy. 
+ Lactation 
+ Advise 
+females not to breastfeed during treatment with chlorthalidone 
+ Other
+( Labeling revised to be consistent 
+with Physician Labeling Rule (PLR)) 
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

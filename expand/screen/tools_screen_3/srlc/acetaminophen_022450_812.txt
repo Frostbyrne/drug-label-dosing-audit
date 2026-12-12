@@ -1,0 +1,308 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ OFIRMEV (NDA-022450) 
+ ( ACETAMINOPHEN )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 04/06/2018 (SUPPL-11) 
+ Approved Drug Label (PDF) 
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+   (Additions and/or revisions are underlined) 
+ … 
+ Animal Data 
+ Studies in pregnant rats that received oral acetaminophen during 
+organogenesis at doses up to 
+ 0.85 times the maximum human daily dose (MHDD = 4 grams/day, based on a 
+body surface area comparison) showed evidence of fetotoxicity (reduced fetal 
+weight and length) and a dose-related increase in bone variations (reduced 
+ossification and rudimentary rib changes). Offspring had no evidence of 
+external, visceral, or 
+skeletal malformations. When 
+pregnant rats received 
+oral acetaminophen throughout gestation at doses of 1.2 times the MHDD 
+(based on a body surface area comparison), areas of necrosis occurred in both 
+the liver and kidney of pregnant rats and fetuses. These effects did not occur 
+in animals that received oral acetaminophen at doses 0.3 times the MHDD, based 
+on a body surface area comparison.
+ In a continuous breeding study, pregnant mice received 0.25, 0.5, or 
+1.0% acetaminophen via the diet (357, 715, or 1430 mg/kg/day). These doses are 
+approximately 0.43, 0.87, and 1.7 times the MHDD, respectively, based on a body 
+surface area comparison. A dose related reduction in body weights of fourth 
+and fifth litter offspring of the treated mating pair occurred during lactation 
+and post-weaning at all doses. Animals in the high dose group had a reduced 
+number of litters per mating pair, male offspring with an increased percentage 
+of abnormal sperm, and reduced birth weights in the next generation pups. 
+ 01/27/2017 (SUPPL-10) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.1 Clinical Trial Experience 
+ (Additions and/or revisions are underlined) 
+ Adult Population 
+ All adverse reactions that occurred in adult patients 
+treated with either OFIRMEV or placebo in repeated dose, placebo-controlled 
+clinical trials at an incidence ? 3% and at a greater frequency than placebo 
+are listed in Table 4 …
+ Table 4. Treatment-Emergent Adverse Reactions 
+Occurring in Greater Than or Equal to 3% of OFIRMEV-treated Adult 
+ Patients and at a greater frequency than Placebo in Placebo-Controlled, 
+Repeated Dose Studies 
+ Pediatric 
+Population 
+ A total of 483 pediatric patients ( 72 neonates, 
+ 167 infants, 171 children, and 73 adolescents) have received OFIRMEV in 
+active-controlled (n=250) and open-label clinical trials (n=225), including 43.9 % 
+(n=212) who received 5 or more doses and 31.2 % (n=153) who received more 
+than 10 doses.
+ Other Adverse 
+Reactions Observed During Clinical Studies of OFIRMEV in Pediatrics 
+ The following additional treatment-emergent adverse 
+reactions were reported by pediatric subjects treated with OFIRMEV (n= 483 ) 
+that occurred with an incidence of at least 1%.
+ Psychiatric disorders : agitation 
+ Respiratory, thoracic and mediastinal disorders : atelectasis , 
+pleural effusion, pulmonary edema, stridor, wheezing
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ (Pregnancy and Lactation Labeling Rule (PLLR) 
+Conversion; Additions and/or revisions are underlined) 
+ Risk Summary 
+ Published epidemiological studies with oral 
+acetaminophen use during pregnancy have not reported a clear association 
+with acetaminophen use and birth defects, miscarriage, or adverse maternal or 
+fetal outcomes . Animal reproduction studies have not been conducted with IV 
+acetaminophen. Reproductive and developmental studies in rats and mice from 
+the published literature identified adverse events at clinically relevant doses 
+with acetaminophen. Treatment of pregnant rats with doses of acetaminophen 
+approximately equal to the maximum human daily dose (MHDD) showed 
+evidence of fetotoxicity and increases in bone variations in the fetuses. In another study, necrosis was observed in 
+the liver and kidney of both pregnant rats and fetuses at doses approximately 
+equal to the MHDD. In mice and rats 
+treated with acetaminophen at doses within the clinical dosing range, 
+cumulative adverse effects on reproductive capacity were reported. In mice, a 
+reduction in number of litters of the parental mating pair was observed as well 
+as retarded growth, abnormal sperm in their offspring and reduced birth weight 
+in the next generation. In rats, female 
+fertility was decreased following in utero exposure to acetaminophen. 
+ The estimated background risk of major birth defects and 
+miscarriages for the indicated population is unknown. All pregnancies have a background risk of 
+birth defect, loss, or other adverse outcomes. 
+ In the U.S. general population, the estimated background 
+risk of major birth defects and miscarriage in clinically recognized 
+pregnancies is 2-4% and 15-20%, respectively. 
+ Data 
+ Human Data 
+ … However, these studies cannot 
+definitely establish the absence of any risk because of methodological 
+limitations, including recall bias. 
+ 8.2 Lactation 
+ (Pregnancy and Lactation Labeling Rule (PLLR) 
+Conversion; Additions and/or revisions are underlined) 
+ Risk Summary 
+ There is no information regarding the presence of OFIRMEV 
+in human milk, the effects on the breastfed infant, or the effects on milk 
+production. However, limited published 
+studies report that acetaminophen passes rapidly into human milk with similar 
+levels in the milk and plasma. Average 
+and maximum neonatal doses of 1% and 2%, respectively, of the weight-adjusted 
+maternal dose are reported after a single oral administration of 1 gram APAP 
+… The developmental and 
+health benefits of breastfeeding should be considered along with the mother’s 
+clinical need for OFIRMEV and any potential adverse effects on the breastfed 
+infant from OFIRMEV or from the underlying maternal condition. 
+ 8.3 Females and Males of Reproductive Potential 
+ (Pregnancy and Lactation 
+Labeling Rule (PLLR) Conversion; Newly added subsection) 
+ Based on animal data use of acetaminophen may cause reduced 
+fertility in males and females of reproductive potential. It is not known 
+whether these effects on fertility are reversible. Published animal studies 
+reported that oral acetaminophen treatment of male animals at doses that are 
+1.2 times the MHDD and greater (based on a body surface area comparison) result 
+in decreased testicular weights, reduced spermatogenesis, and reduced fertility. In female animals given the same doses, 
+reduced implantation sites were reported. Additional published animal studies 
+indicate that acetaminophen exposure in utero adversely impacts reproductive 
+capacity of both male and female offspring at clinically relevant exposures.
+ 8.4 Pediatric Use 
+ (Additions and/or revisions are underlined) 
+ Treatment of Acute Pain 
+ The safety and effectiveness of OFIRMEV for the treatment of 
+acute pain in pediatric patients ages 2 years and older is supported by 
+evidence from adequate and well-controlled studies of OFIRMEV in adults and safety 
+and pharmacokinetic data from adult and 483 pediatric patients across all 
+ age groups. 
+ The effectiveness of OFIRMEV for the treatment of acute 
+pain in pediatric patients younger than 2 years of age has not been 
+established. 
+ In patients younger than 2 years, efficacy was not 
+demonstrated in a double-blind, placebo-controlled study of 198 pediatric 
+patients younger than 2 years.   
+Pediatric patients less than 2 years of age, including neonates from 28 
+to 40 weeks gestational age at birth, were randomized to receive opioid plus 
+acetaminophen or opioid plus placebo. No difference in analgesic effect of 
+intravenous acetaminophen, 
+measured by assessment of reduced need for additional opioid treatment for pain 
+control, was observed. 
+ Treatment of Fever 
+ The safety and effectiveness of OFIRMEV for the treatment 
+of fever in pediatric patients, including premature neonates born at greater 
+than or equal to 32 weeks gestational age is supported by adequate and 
+well-controlled studies of OFIRMEV in adults, clinical studies in 244 pediatric 
+patients 2 years and older, and safety and pharmacokinetic data from 239 
+patients younger than 2 years including neonates greater than or equal to 32 
+weeks gestational age. 
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

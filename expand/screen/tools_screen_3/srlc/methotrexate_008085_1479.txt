@@ -1,0 +1,251 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ METHOTREXATE SODIUM (NDA-008085) 
+ ( METHOTREXATE SODIUM )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 05/27/2026 (SUPPL-72) 
+ Approved Drug Label (PDF) 
+ Boxed Warning
+ Additions and/or 
+revisions underlined: 
+ WARNING: EMBRYO-FETAL TOXICITY, HYPERSENSITIVITY REACTIONS 
+SEVERE ADVERSE REACTIONS, AND RISK OF MEDICATION ERRORS 
+ …
+ Methotrexate tablets when inadvertently administered 
+once daily have resulted in death. [Warnings and Precautions (5.9)] . 
+ 5
+ Warnings and Precautions
+ 5.9 Risk of Fatal 
+Adverse Reactions with Medication Error 
+ Subsection title revised 
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ PATIENT COUNSELING 
+INFORMATION 
+ Additions and/or revisions underlined: 
+ … 
+ Risk of Fatal Adverse Reactions with Medication Error 
+ … 
+ PATIENT 
+INFORMATION 
+ Additions and/or revisions underlined: 
+ … 
+ Kidney problems. 
+Kidney problems can happen with Methotrexate, including kidney failure which 
+can happen suddenly (acute) and may not go away (irreversible). Your healthcare provider will check your kidney function before you start 
+and during treatment with Methotrexate.
+ Tell your 
+healthcare provider right away if you develop 
+any signs or symptoms of kidney problems, including:
+ a big change (either increase or decrease) in the amount 
+of urine you produce         
+ shortness of breath
+ tiredness
+ swelling in your legs, ankles or feet   
+ weight gain
+ Risk of death from taking 
+Methotrexate the wrong way. Methotrexate is taken 1 time each week for 
+rheumatoid arthritis, polyarticular juvenile idiopathic arthritis (pJIA), and 
+severe psoriasis. Deaths have happened when Methotrexate was taken every day 
+instead of 1 time weekly. See “How should I take Methotrexate?” for 
+instructions on taking this medicine correctly .
+ … 
+ How 
+should I take Methotrexate? 
+ Take Methotrexate exactly as prescribed by your 
+healthcare provider. Your dose of Methotrexate and when you take it will 
+depend on the condition that is being treated.
+ Do not take more 
+Methotrexate than prescribed. Do not change your dose of Methotrexate unless 
+your healthcare provider tells you to.
+ Taking more Methotrexate than prescribed or taking 
+Methotrexate more often than prescribed, can lead to severe side effects and 
+cause death. If you are not sure how often to take Methotrexate, ask your 
+healthcare provider or pharmacist. 
+ If you take too much Methotrexate, call your 
+healthcare provider or go to your nearest hospital emergency room right way. 
+You will need to receive a medicine as soon as possible to help reduce side 
+effects that could be severe and could cause death. 
+ If you miss taking a dose of Methotrexate, call your 
+healthcare provider for instructions about when to take your next dose of 
+Methotrexate. 
+ If 
+you are taking Methotrexate for treatment of severe psoriasis, rheumatoid 
+arthritis, or polyarticular juvenile idiopathic arthritis: 
+ Take your Methotrexate dose 1 time each week ( on 
+same day of the week ). 
+ Do not take Methotrexate every day. 
+Severe side effects and death have happened in people who have mistakenly taken 
+Methotrexate every day instead of 1 time each week. 
+ … 
+ 05/04/2020 (SUPPL-71) 
+ Approved Drug Label (PDF) 
+ Other
+ Physicians Labeling Rule (PLR) Conversion - extensive changes; please refer to label) 
+ 03/15/2018 (SUPPL-68) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ PRECAUTIONS 
+ Drug Interactions 
+ (additions underlined) 
+ … 
+ The use of nitrous oxide 
+anesthesia potentiates the effect of methotrexate on folate-dependent metabolic 
+pathways, resulting in the potential for increased toxicity such as stomatitis, 
+myelosuppression, and neurotoxicity. Avoid concomitantnitrous oxide anesthesia 
+in patients receiving methotrexate. Use caution when administering methotrexate 
+after a recent history of nitrous oxide administration. 
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

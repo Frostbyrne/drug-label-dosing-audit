@@ -1,0 +1,443 @@
+== 101 Loratadine
+  ANDA Rx by form: {}
+    ('NDA021952', 'CLARITIN', 'CAPSULE', 'ORAL', ['10MG'], 'Over-the-counter', 'RLD', 'RS', 'BAYER HEALTHCARE LLC')
+    ('NDA021993', 'CLARITIN REDITABS', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['5MG'], 'Over-the-counter', 'RLD', 'RS', 'BAYER HEALTHCARE LLC')
+    ('NDA019658', 'CLARITIN', 'TABLET', 'ORAL', ['10MG'], 'Over-the-counter', 'RLD', 'RS', 'BAYER HEALTHCARE LLC')
+    ('NDA020704', 'CLARITIN HIVES RELIEF REDITAB', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['10MG'], 'Over-the-counter', 'RLD', 'RS', 'BAYER HEALTHCARE LLC')
+    ('NDA021734', 'LORATADINE', 'SUSPENSION', 'ORAL', ['1MG/ML'], 'Discontinued', 'RLD', '', 'SUN PHARMA CANADA')
+    ('NDA020641', 'CLARITIN HIVES RELIEF', 'SYRUP', 'ORAL', ['1MG/ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'BAYER HEALTHCARE LLC')
+    ('NDA020641', 'CLARITIN', 'SYRUP', 'ORAL', ['1MG/ML'], 'Over-the-counter', 'RLD', 'RS', 'BAYER HEALTHCARE LLC')
+    ('NDA021891', "CHILDREN'S CLARITIN", 'TABLET, CHEWABLE', 'ORAL', ['5MG'], 'Over-the-counter', 'RLD', '', 'BAYER HEALTHCARE LLC')
+    ('NDA021891', 'CLARITIN', 'TABLET, CHEWABLE', 'ORAL', ['10MG'], 'Over-the-counter', 'RLD', 'RS', 'BAYER HEALTHCARE LLC')
+== 102 Warfarin
+  ANDA Rx by form: {('TABLET', 'ORAL'): 54}
+    ('NDA009218', 'COUMADIN', 'TABLET', 'ORAL', ['3MG'], 'Discontinued', 'RLD', '', 'BRISTOL MYERS SQUIBB')
+    ('ANDA040616', 'WARFARIN SODIUM', 'TABLET', 'ORAL', ['10MG'], 'Prescription', '', 'RS', 'PLIVA')
+== 103 Valacyclovir
+  ANDA Rx by form: {('TABLET', 'ORAL'): 18}
+    ('ANDA203047', 'VALACYCLOVIR HYDROCHLORIDE', 'TABLET', 'ORAL', ['EQ 1GM BASE'], 'Prescription', '', 'RS', 'HETERO LABS LTD V')
+    ('NDA020487', 'VALTREX', 'TABLET', 'ORAL', ['EQ 500MG BASE'], 'Prescription', 'RLD', '', 'GLAXOSMITHKLINE')
+== 104 Budesonide; Formoterol
+  ANDA Rx by form: {('AEROSOL, METERED', 'INHALATION'): 4}
+    ('NDA216579', 'SYMBICORT AEROSPHERE', 'AEROSOL, METERED', 'INHALATION', ['0.16MG/INH', '0.0048MG/INH'], 'Prescription', 'RLD', 'RS', 'ASTRAZENECA')
+    ('NDA021929', 'SYMBICORT', 'AEROSOL, METERED', 'INHALATION', ['0.16MG/INH', '0.0045MG/INH'], 'Prescription', 'RLD', 'RS', 'ASTRAZENECA')
+== 105 Ethinyl Estradiol; Norgestimate
+  ANDA Rx by form: {('TABLET', 'ORAL-28'): 22, ('TABLET', 'ORAL'): 4}
+    ('NDA021241', 'ORTHO TRI-CYCLEN LO', 'TABLET', 'ORAL-28', ['0.025MG,0.025MG,0.025MG', '0.18MG,0.215MG,0.25MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMS')
+    ('NDA019697', 'ORTHO TRI-CYCLEN', 'TABLET', 'ORAL-28', ['0.035MG,0.035MG,0.035MG', '0.18MG,0.215MG,0.25MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMS')
+    ('ANDA200494', 'NORGESTIMATE AND ETHINYL ESTRADIOL', 'TABLET', 'ORAL-28', ['0.035MG,0.035MG,0.035MG', '0.18MG,0.215MG,0.25MG'], 'Prescription', '', 'RS', 'GLENMARK PHARMS LTD')
+    ('ANDA075804', 'SPRINTEC', 'TABLET', 'ORAL-28', ['0.035MG', '0.25MG'], 'Prescription', '', 'RS', 'BARR')
+    ('NDA019653', 'ORTHO CYCLEN-28', 'TABLET', 'ORAL-28', ['0.035MG', '0.25MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMS')
+    ('ANDA204057', 'NORGESTIMATE AND ETHINYL ESTRADIOL', 'TABLET', 'ORAL-28', ['0.025MG,0.025MG,0.025MG', '0.18MG,0.215MG,0.25MG'], 'Prescription', '', 'RS', 'GLENMARK SPECLT')
+== 106 Fluticasone; Umeclidinium; Vilanterol
+  ANDA Rx by form: {}
+    ('NDA209482', 'TRELEGY ELLIPTA', 'POWDER', 'INHALATION', ['0.1MG/INH', 'EQ 0.0625MG BASE/INH', 'EQ 0.025MG BASE/INH'], 'Prescription', 'RLD', 'RS', 'GLAXOSMITHKLINE')
+== 107 Methocarbamol
+  ANDA Rx by form: {('TABLET', 'ORAL'): 20, ('SOLUTION', 'IM-IV'): 8}
+    ('ANDA200958', 'METHOCARBAMOL', 'TABLET', 'ORAL', ['1GM'], 'Prescription', '', 'RS', 'BOSTAL')
+    ('NDA011790', 'ROBAXIN', 'SOLUTION', 'IM-IV', ['1GM/10ML (100MG/ML)'], 'Prescription', 'RLD', 'RS', 'HIKMA')
+    ('NDA011011', 'ROBAXIN-750', 'TABLET', 'ORAL', ['750MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'KEENOVA')
+    ('NDA219843', 'ATMEKSI', 'SUSPENSION', 'ORAL', ['750MG/5ML'], 'Prescription', 'RLD', 'RS', 'ROSEMONT PHARMS')
+    ('ANDA209312', 'METHOCARBAMOL', 'TABLET', 'ORAL', ['500MG'], 'Prescription', '', 'RS', 'GRANULES')
+== 108 Acetaminophen
+  ANDA Rx by form: {('SOLUTION', 'INTRAVENOUS'): 12}
+    ('NDA022450', 'OFIRMEV', 'SOLUTION', 'INTRAVENOUS', ['1GM/100ML (10MG/ML) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'MALLINCKRODT HOSP')
+    ('NDA204957', 'ACETAMINOPHEN', 'SOLUTION', 'INTRAVENOUS', ['1GM/100ML (10MG/ML)'], 'Prescription', 'RLD', 'RS', 'B BRAUN MEDICAL')
+    ('NDA018337', 'ACETAMINOPHEN', 'SUPPOSITORY', 'RECTAL', ['120MG'], 'Over-the-counter', 'RLD', '', 'TARO')
+    ('NDA206968', 'ACETAMINOPHEN', 'SOLUTION', 'INTRAVENOUS', ['1GM/100ML (10MG/ML)'], 'Prescription', 'RLD', 'RS', 'HIKMA')
+    ('NDA206610', 'ACETAMINOPHEN', 'POWDER', 'INTRAVENOUS', ['1GM/VIAL'], 'Discontinued', 'RLD', '', 'RISING')
+    ('NDA019872', 'TYLENOL', 'TABLET, EXTENDED RELEASE', 'ORAL', ['650MG'], 'Over-the-counter', 'RLD', 'RS', 'KENVUE BRANDS')
+    ('ANDA214331', 'ACETAMINOPHEN', 'SOLUTION', 'INTRAVENOUS', ['650MG/65ML (10MG/ML)'], 'Prescription', '', 'RS', 'BAXTER HLTHCARE CORP')
+    ('ANDA204052', 'ACETAMINOPHEN', 'SOLUTION', 'INTRAVENOUS', ['1GM/100ML (10MG/ML)'], 'Prescription', '', 'RS', 'SANDOZ')
+== 109 Diltiazem
+  ANDA Rx by form: {('CAPSULE, EXTENDED RELEASE', 'ORAL'): 81, ('TABLET', 'ORAL'): 20, ('TABLET, EXTENDED RELEASE', 'ORAL'): 18, ('INJECTABLE', 'INJECTION'): 6}
+    ('NDA020062', 'CARDIZEM CD', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['300MG'], 'Prescription', 'RLD', '', 'BAUSCH')
+    ('NDA019471', 'CARDIZEM SR', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['120MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'BIOVAIL')
+    ('NDA020092', 'DILACOR XR', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['120MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'ALLERGAN')
+    ('NDA215252', 'DILTIAZEM HYDROCHLORIDE IN DEXTROSE 5%', 'SOLUTION', 'INTRAVENOUS', ['125MG/125ML (1MG/ML) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'EXELA PHARMA')
+    ('NDA020401', 'TIAZAC', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['240MG'], 'Prescription', 'RLD', '', 'BAUSCH')
+    ('NDA020401', 'TIAZAC', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['420MG'], 'Prescription', 'RLD', 'RS', 'BAUSCH')
+    ('ANDA208783', 'DILTIAZEM HYDROCHLORIDE', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['360MG'], 'Prescription', '', 'RS', 'NOVAST LABS')
+    ('NDA020027', 'CARDIZEM', 'INJECTABLE', 'INJECTION', ['25MG/VIAL **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'BIOVAIL LABS INTL')
+    ('NDA021392', 'CARDIZEM LA', 'TABLET, EXTENDED RELEASE', 'ORAL', ['120MG'], 'Prescription', 'RLD', '', 'BAUSCH')
+    ('NDA021392', 'CARDIZEM LA', 'TABLET, EXTENDED RELEASE', 'ORAL', ['420MG'], 'Prescription', 'RLD', 'RS', 'BAUSCH')
+    ('ANDA074910', 'DILTIAZEM HYDROCHLORIDE', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['120MG'], 'Prescription', '', 'RS', 'MYLAN')
+    ('ANDA074617', 'DILTIAZEM HYDROCHLORIDE', 'INJECTABLE', 'INJECTION', ['5MG/ML'], 'Prescription', '', 'RS', 'SAGENT')
+    ('ANDA074943', 'DILTIAZEM HYDROCHLORIDE', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['240MG'], 'Prescription', '', 'RS', 'APOTEX')
+    ('ANDA075853', 'DILTIAZEM HYDROCHLORIDE', 'INJECTABLE', 'INJECTION', ['100MG/VIAL'], 'Prescription', '', 'RS', 'HOSPIRA')
+    ('NDA018602', 'CARDIZEM', 'TABLET', 'ORAL', ['90MG'], 'Prescription', 'RLD', '', 'BAUSCH')
+    ('NDA018602', 'CARDIZEM', 'TABLET', 'ORAL', ['120MG'], 'Prescription', 'RLD', 'RS', 'BAUSCH')
+    ('NDA218038', 'DILTIAZEM HYDROCHLORIDE IN 0.72% SODIUM CHLORIDE', 'SOLUTION', 'INTRAVENOUS', ['250MG/250ML (1MG/ML)'], 'Prescription', 'RLD', 'RS', 'HQ SPCLT PHARMA')
+== 110 Thyroid
+  ANDA Rx by form: {}
+== 111 Baclofen
+  ANDA Rx by form: {('TABLET', 'ORAL'): 48, ('INJECTABLE', 'INTRATHECAL'): 10, ('SOLUTION', 'ORAL'): 2, ('SUSPENSION', 'ORAL'): 1}
+    ('NDA215602', 'FLEQSUVY', 'SUSPENSION', 'ORAL', ['25MG/5ML'], 'Prescription', 'RLD', 'RS', 'AZURITY')
+    ('NDA021589', 'KEMSTRO', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['10MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'UCB INC')
+    ('NDA022462', 'GABLOFEN', 'INJECTABLE', 'INTRATHECAL', ['1MG/ML'], 'Prescription', 'RLD', 'RS', 'PIRAMAL CRITICAL')
+    ('NDA017851', 'LIORESAL', 'TABLET', 'ORAL', ['20MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'NOVARTIS')
+    ('NDA215422', 'LYVISPAH', 'GRANULE', 'ORAL', ['10MG/PACKET'], 'Prescription', 'RLD', 'RS', 'STRIDES PHARMA INTL')
+    ('NDA215422', 'LYVISPAH', 'GRANULE', 'ORAL', ['20MG/PACKET'], 'Discontinued', 'RLD', '', 'STRIDES PHARMA INTL')
+    ('NDA020075', 'LIORESAL', 'INJECTABLE', 'INTRATHECAL', ['0.05MG/ML'], 'Prescription', 'RLD', 'RS', 'AMNEAL')
+    ('NDA208193', 'OZOBAX DS', 'SOLUTION', 'ORAL', ['10MG/5ML'], 'Prescription', 'RLD', 'RS', 'ROSEMONT')
+    ('NDA208193', 'OZOBAX', 'SOLUTION', 'ORAL', ['5MG/5ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'ROSEMONT')
+    ('ANDA072235', 'BACLOFEN', 'TABLET', 'ORAL', ['20MG'], 'Prescription', '', 'RS', 'IVAX SUB TEVA PHARMS')
+== 112 Naproxen
+  ANDA Rx by form: {('TABLET', 'ORAL'): 32, ('TABLET, DELAYED RELEASE', 'ORAL'): 10, ('SUSPENSION', 'ORAL'): 4, ('TABLET, EXTENDED RELEASE', 'ORAL'): 3}
+    ('NDA017581', 'NAPROSYN', 'TABLET', 'ORAL', ['500MG'], 'Prescription', 'RLD', 'RS', 'ATNAHS PHARMA US')
+    ('NDA017581', 'NAPROSYN', 'TABLET', 'ORAL', ['250MG'], 'Discontinued', 'RLD', '', 'ATNAHS PHARMA US')
+    ('ANDA074190', 'NAPROXEN', 'SUSPENSION', 'ORAL', ['25MG/ML'], 'Prescription', '', 'RS', 'HIKMA')
+    ('NDA020067', 'EC-NAPROSYN', 'TABLET, DELAYED RELEASE', 'ORAL', ['500MG'], 'Prescription', 'RLD', 'RS', 'ATNAHS PHARMA US')
+    ('NDA018965', 'NAPROSYN', 'SUSPENSION', 'ORAL', ['25MG/ML'], 'Prescription', 'RLD', '', 'ATNAHS PHARMA US')
+    ('NDA018164', 'ANAPROX DS', 'TABLET', 'ORAL', ['EQ 500MG BASE'], 'Prescription', 'RLD', 'RS', 'ATNAHS PHARMA US')
+    ('NDA018164', 'ANAPROX', 'TABLET', 'ORAL', ['EQ 250MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'ATNAHS PHARMA US')
+    ('NDA020353', 'NAPRELAN', 'TABLET, EXTENDED RELEASE', 'ORAL', ['EQ 500MG BASE'], 'Prescription', 'RLD', '', 'TWI PHARMS')
+    ('NDA020353', 'NAPRELAN', 'TABLET, EXTENDED RELEASE', 'ORAL', ['EQ 750MG BASE'], 'Prescription', 'RLD', 'RS', 'TWI PHARMS')
+    ('NDA021920', 'NAPROXEN SODIUM', 'CAPSULE', 'ORAL', ['EQ 200MG BASE'], 'Over-the-counter', 'RLD', 'RS', 'BIONPHARMA')
+    ('NDA020204', 'ALEVE', 'TABLET', 'ORAL', ['220MG'], 'Over-the-counter', 'RLD', 'RS', 'BAYER')
+== 113 Sumatriptan
+  ANDA Rx by form: {('TABLET', 'ORAL'): 24, ('SOLUTION', 'SUBCUTANEOUS'): 12, ('SPRAY', 'NASAL'): 7}
+    ('NDA202278', 'ZECUITY', 'SYSTEM', 'IONTOPHORESIS', ['EQ 6.5MG BASE/4HR'], 'Discontinued', 'RLD', '', 'TEVA BRANDED PHARM')
+    ('NDA206099', 'ONZETRA XSAIL', 'POWDER', 'NASAL', ['EQ 11MG BASE'], 'Discontinued', 'RLD', '', 'AZURITY')
+    ('NDA210884', 'TOSYMRA', 'SPRAY', 'NASAL', ['10MG/SPRAY'], 'Prescription', 'RLD', 'RS', 'TONIX MEDS')
+    ('ANDA202758', 'SUMATRIPTAN SUCCINATE', 'SOLUTION', 'SUBCUTANEOUS', ['EQ 6MG BASE/0.5ML (EQ 12MG BASE/ML)'], 'Prescription', '', 'RS', 'EUGIA PHARMA')
+    ('NDA208223', 'ZEMBRACE SYMTOUCH (AUTOINJECTOR)', 'SOLUTION', 'SUBCUTANEOUS', ['EQ 3MG BASE/0.5ML (EQ 3MG BASE/0.5ML)'], 'Prescription', 'RLD', 'RS', 'TONIX MEDS')
+    ('NDA022239', 'SUMAVEL DOSEPRO', 'SOLUTION', 'SUBCUTANEOUS', ['EQ 6MG BASE/0.5ML (EQ 12MG BASE/ML)'], 'Discontinued', 'RLD', '', 'KEENOVA')
+    ('NDA020080', 'IMITREX STATDOSE (AUTOINJECTOR)', 'SOLUTION', 'SUBCUTANEOUS', ['EQ 4MG BASE/0.5ML (EQ 8MG BASE/ML)'], 'Prescription', 'RLD', 'RS', 'GLAXOSMITHKLINE')
+    ('NDA020080', 'IMITREX', 'SOLUTION', 'SUBCUTANEOUS', ['EQ 6MG BASE/0.5ML (EQ 12MG BASE/ML) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'GLAXOSMITHKLINE')
+    ('NDA020626', 'IMITREX', 'SPRAY', 'NASAL', ['20MG/SPRAY'], 'Prescription', 'RLD', 'RS', 'GLAXOSMITHKLINE')
+    ('NDA020132', 'IMITREX', 'TABLET', 'ORAL', ['EQ 25MG BASE'], 'Prescription', 'RLD', '', 'GLAXOSMITHKLINE')
+    ('NDA020132', 'IMITREX', 'TABLET', 'ORAL', ['EQ 100MG BASE'], 'Prescription', 'RLD', 'RS', 'GLAXOSMITHKLINE')
+== 114 Prednisolone
+  ANDA Rx by form: {('SOLUTION', 'ORAL'): 15, ('TABLET', 'ORAL'): 4, ('SUSPENSION/DROPS', 'OPHTHALMIC'): 3, ('SOLUTION/DROPS', 'OPHTHALMIC'): 1}
+    ('NDA021959', 'ORAPRED ODT', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['EQ 15MG BASE'], 'Prescription', 'RLD', '', 'ADVANZ PHARMA')
+    ('NDA021959', 'ORAPRED ODT', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['EQ 30MG BASE'], 'Prescription', 'RLD', 'RS', 'ADVANZ PHARMA')
+    ('ANDA078988', 'PREDNISOLONE SODIUM PHOSPHATE', 'SOLUTION', 'ORAL', ['EQ 20MG BASE/5ML'], 'Prescription', '', 'RS', 'PHARM ASSOC')
+    ('ANDA080751', 'INFLAMASE MILD', 'SOLUTION/DROPS', 'OPHTHALMIC', ['EQ 0.11% PHOSPHATE'], 'Discontinued', 'RLD', '', 'NOVARTIS')
+    ('ANDA076913', 'PREDNISOLONE SODIUM PHOSPHATE', 'SOLUTION', 'ORAL', ['EQ 15MG BASE/5ML'], 'Prescription', '', 'RS', 'PHARM ASSOC')
+    ('NDA019157', 'PEDIAPRED', 'SOLUTION', 'ORAL', ['EQ 5MG BASE/5ML'], 'Prescription', 'RLD', 'RS', 'PAI HOLDINGS')
+    ('ANDA080326', 'PREDNISOLONE', 'TABLET', 'ORAL', ['5MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'HEATHER')
+    ('ANDA078465', 'PREDNISOLONE SODIUM PHOSPHATE', 'SOLUTION', 'ORAL', ['EQ 10MG BASE/5ML'], 'Prescription', '', 'RS', 'PHARM ASSOC')
+    ('NDA017011', 'PRED FORTE', 'SUSPENSION/DROPS', 'OPHTHALMIC', ['1%'], 'Prescription', 'RLD', 'RS', 'ABBVIE')
+    ('ANDA080354', 'PREDNISOLONE', 'TABLET', 'ORAL', ['5MG'], 'Prescription', 'RLD', 'RS', 'WATSON LABS')
+    ('ANDA091396', 'PREDNISOLONE SODIUM PHOSPHATE', 'SOLUTION', 'ORAL', ['EQ 25MG BASE/5ML'], 'Prescription', '', 'RS', 'MISSION PHARMA')
+    ('NDA017469', 'OMNIPRED', 'SUSPENSION/DROPS', 'OPHTHALMIC', ['1%'], 'Prescription', 'RLD', 'RS', 'SANDOZ')
+    ('ANDA040323', 'PREDNISOLONE', 'SOLUTION', 'ORAL', ['15MG/5ML'], 'Prescription', '', 'RS', 'CHARTWELL RX')
+    ('ANDA040070', 'PREDNISOLONE SODIUM PHOSPHATE', 'SOLUTION/DROPS', 'OPHTHALMIC', ['EQ 0.9% PHOSPHATE'], 'Prescription', '', 'RS', 'BAUSCH AND LOMB INC')
+    ('NDA017100', 'PRED MILD', 'SUSPENSION/DROPS', 'OPHTHALMIC', ['0.12%'], 'Prescription', 'RLD', 'RS', 'ABBVIE')
+== 115 Esomeprazole
+  ANDA Rx by form: {('CAPSULE, DELAYED REL PELLETS', 'ORAL'): 34, ('FOR SUSPENSION, DELAYED RELEASE', 'ORAL'): 23, ('INJECTABLE', 'INTRAVENOUS'): 5}
+    ('NDA021957', 'NEXIUM', 'FOR SUSPENSION, DELAYED RELEASE', 'ORAL', ['EQ 2.5MG BASE/PACKET'], 'Prescription', 'RLD', '', 'ASTRAZENECA')
+    ('NDA021957', 'NEXIUM', 'FOR SUSPENSION, DELAYED RELEASE', 'ORAL', ['EQ 40MG BASE/PACKET'], 'Prescription', 'RLD', 'RS', 'ASTRAZENECA')
+    ('ANDA203349', 'ESOMEPRAZOLE SODIUM', 'INJECTABLE', 'INTRAVENOUS', ['EQ 20MG BASE/VIAL'], 'Prescription', '', 'RS', 'GLAND')
+    ('NDA202342', 'ESOMEPRAZOLE STRONTIUM', 'CAPSULE, DELAYED RELEASE', 'ORAL', ['24.65MG'], 'Discontinued', 'RLD', '', 'BELCHER')
+    ('NDA021689', 'NEXIUM IV', 'INJECTABLE', 'INTRAVENOUS', ['EQ 20MG BASE/VIAL **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'ASTRAZENECA')
+    ('ANDA215732', 'ESOMEPRAZOLE SODIUM', 'INJECTABLE', 'INTRAVENOUS', ['EQ 40MG BASE/VIAL'], 'Prescription', '', 'RS', 'HAINAN POLY')
+    ('NDA022101', 'NEXIUM', 'FOR SUSPENSION, DELAYED RELEASE', 'ORAL', ['EQ 10MG BASE/PACKET'], 'Prescription', 'RLD', '', 'ASTRAZENECA')
+    ('NDA204655', 'NEXIUM 24HR', 'CAPSULE, DELAYED RELEASE', 'ORAL', ['EQ 20MG BASE'], 'Over-the-counter', 'RLD', 'RS', 'ASTRAZENECA LP')
+    ('NDA214278', 'ESOMEPRAZOLE MAGNESIUM', 'TABLET, ORALLY DISINTEGRATING, DELAYED RELEASE', 'ORAL', ['EQ 20MG BASE'], 'Discontinued', 'RLD', '', 'DEXCEL')
+    ('NDA021153', 'NEXIUM', 'CAPSULE, DELAYED REL PELLETS', 'ORAL', ['EQ 20MG BASE'], 'Prescription', 'RLD', '', 'ASTRAZENECA')
+    ('NDA021153', 'NEXIUM', 'CAPSULE, DELAYED REL PELLETS', 'ORAL', ['EQ 40MG BASE'], 'Prescription', 'RLD', 'RS', 'ASTRAZENECA')
+    ('NDA207920', 'NEXIUM 24HR', 'TABLET, DELAYED RELEASE', 'ORAL', ['EQ 20MG BASE'], 'Over-the-counter', 'RLD', 'RS', 'ASTRAZENECA LP')
+== 116 Mirtazapine
+  ANDA Rx by form: {('TABLET', 'ORAL'): 36, ('TABLET, ORALLY DISINTEGRATING', 'ORAL'): 6}
+    ('NDA020415', 'REMERON', 'TABLET', 'ORAL', ['30MG'], 'Prescription', 'RLD', '', 'ORGANON')
+    ('NDA020415', 'REMERON', 'TABLET', 'ORAL', ['15MG'], 'Prescription', 'RLD', 'RS', 'ORGANON')
+    ('NDA021208', 'REMERON SOLTAB', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['45MG'], 'Prescription', 'RLD', '', 'ORGANON USA ORGANON')
+    ('NDA021208', 'REMERON SOLTAB', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['15MG'], 'Prescription', 'RLD', 'RS', 'ORGANON USA ORGANON')
+== 117 Levetiracetam
+  ANDA Rx by form: {('TABLET', 'ORAL'): 68, ('INJECTABLE', 'INTRAVENOUS'): 39, ('TABLET, EXTENDED RELEASE', 'ORAL'): 20, ('SOLUTION', 'ORAL'): 13}
+    ('NDA021035', 'KEPPRA', 'TABLET', 'ORAL', ['750MG'], 'Prescription', 'RLD', '', 'UCB INC')
+    ('NDA021035', 'KEPPRA', 'TABLET', 'ORAL', ['1GM'], 'Prescription', 'RLD', 'RS', 'UCB INC')
+    ('NDA021872', 'KEPPRA', 'INJECTABLE', 'INTRAVENOUS', ['500MG/5ML (100MG/ML)'], 'Prescription', 'RLD', 'RS', 'UCB INC')
+    ('NDA021505', 'KEPPRA', 'SOLUTION', 'ORAL', ['100MG/ML'], 'Prescription', 'RLD', 'RS', 'UCB INC')
+    ('NDA202543', 'LEVETIRACETAM IN SODIUM CHLORIDE', 'INJECTABLE', 'INTRAVENOUS', ['1GM/100ML (10MG/ML)'], 'Prescription', 'RLD', 'RS', 'HQ SPCLT PHARMA')
+    ('NDA202543', 'LEVETIRACETAM IN SODIUM CHLORIDE', 'INJECTABLE', 'INTRAVENOUS', ['250MG/50ML (5MG/ML) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'HQ SPCLT PHARMA')
+    ('NDA022285', 'KEPPRA XR', 'TABLET, EXTENDED RELEASE', 'ORAL', ['500MG'], 'Prescription', 'RLD', '', 'UCB INC')
+    ('NDA022285', 'KEPPRA XR', 'TABLET, EXTENDED RELEASE', 'ORAL', ['750MG'], 'Prescription', 'RLD', 'RS', 'UCB INC')
+    ('NDA204417', 'ELEPSIA XR', 'TABLET, EXTENDED RELEASE', 'ORAL', ['1GM'], 'Discontinued', 'RLD', '', 'TRIPOINT')
+    ('NDA207958', 'SPRITAM', 'TABLET, FOR SUSPENSION', 'ORAL', ['1GM'], 'Discontinued', 'RLD', '', 'APRECIA PHARMS')
+    ('NDA207958', 'SPRITAM', 'TABLET, FOR SUSPENSION', 'ORAL', ['500MG'], 'Prescription', 'RLD', 'RS', 'APRECIA PHARMS')
+== 118 Norethindrone
+  ANDA Rx by form: {('TABLET', 'ORAL-28'): 13, ('TABLET', 'ORAL'): 5, ('CAPSULE', None): 1}
+    ('ANDA200980', 'NORETHINDRONE', 'TABLET', 'ORAL-28', ['0.35MG'], 'Prescription', '', 'RS', 'XIROMED')
+    ('ANDA075951', 'NORETHINDRONE ACETATE', 'TABLET', 'ORAL', ['5MG'], 'Prescription', '', 'RS', 'BARR')
+    ('NDA017060', 'NOR-QD', 'TABLET', 'ORAL-28', ['0.35MG'], 'Prescription', 'RLD', 'RS', 'TEVA BRANDED PHARM')
+    ('NDA018405', 'AYGESTIN', 'TABLET', 'ORAL', ['5MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'DURAMED RES')
+    ('NDA016954', 'MICRONOR', 'TABLET', 'ORAL-28', ['0.35MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMS')
+== 119 Tadalafil
+  ANDA Rx by form: {('TABLET', 'ORAL'): 117}
+    ('NDA022332', 'ADCIRCA', 'TABLET', 'ORAL', ['20MG'], 'Prescription', 'RLD', 'RS', 'ELI LILLY CO')
+    ('NDA021368', 'CIALIS', 'TABLET', 'ORAL', ['20MG'], 'Prescription', 'RLD', 'RS', 'LILLY')
+    ('NDA021368', 'CIALIS', 'TABLET', 'ORAL', ['5MG'], 'Prescription', 'RLD', '', 'LILLY')
+    ('NDA214522', 'TADLIQ', 'SUSPENSION', 'ORAL', ['20MG/5ML'], 'Prescription', 'RLD', 'RS', 'CMP DEV LLC')
+    ('ANDA212062', 'TADALAFIL', 'TABLET', 'ORAL', ['40MG'], 'Prescription', '', 'RS', 'TORRENT')
+    ('NDA218527', 'CHEWTADZY', 'TABLET, CHEWABLE', 'ORAL', ['10MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'B BETTER')
+== 120 Nifedipine
+  ANDA Rx by form: {('TABLET, EXTENDED RELEASE', 'ORAL'): 37, ('CAPSULE', 'ORAL'): 6}
+    ('ANDA202644', 'NIFEDIPINE', 'CAPSULE', 'ORAL', ['10MG'], 'Prescription', '', 'RS', 'HERITAGE PHARMA')
+    ('ANDA202987', 'NIFEDIPINE', 'TABLET, EXTENDED RELEASE', 'ORAL', ['60MG'], 'Prescription', '', 'RS', 'NOVAST LABS')
+    ('ANDA210614', 'NIFEDIPINE', 'TABLET, EXTENDED RELEASE', 'ORAL', ['90MG'], 'Prescription', '', 'RS', 'NOVAST LABS')
+    ('NDA020198', 'ADALAT CC', 'TABLET, EXTENDED RELEASE', 'ORAL', ['60MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'NORWICH')
+    ('NDA018482', 'PROCARDIA', 'CAPSULE', 'ORAL', ['10MG'], 'Discontinued', 'RLD', '', 'PFIZER')
+    ('NDA019684', 'PROCARDIA XL', 'TABLET, EXTENDED RELEASE', 'ORAL', ['60MG'], 'Prescription', 'RLD', '', 'PFIZER')
+== 121 Progesterone
+  ANDA Rx by form: {('CAPSULE', 'ORAL'): 12, ('INJECTABLE', 'INJECTION'): 5, ('INSERT', 'VAGINAL'): 3}
+    ('NDA201110', 'MILPROSA', 'SYSTEM', 'VAGINAL', ['1.78GM'], 'Discontinued', 'RLD', '', 'FERRING PHARMS INC')
+    ('NDA020701', 'CRINONE', 'GEL', 'VAGINAL', ['4%'], 'Discontinued', 'RLD', '', 'ABBVIE')
+    ('NDA020701', 'CRINONE', 'GEL', 'VAGINAL', ['8%'], 'Prescription', 'RLD', 'RS', 'ABBVIE')
+    ('NDA022057', 'ENDOMETRIN', 'INSERT', 'VAGINAL', ['100MG'], 'Prescription', 'RLD', 'RS', 'FERRING')
+    ('NDA017362', 'PROGESTERONE', 'INJECTABLE', 'INJECTION', ['50MG/ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'ACTAVIS LABS UT INC')
+    ('ANDA210965', 'PROGESTERONE', 'INJECTABLE', 'INJECTION', ['50MG/ML'], 'Prescription', '', 'RS', 'EUGIA PHARMA')
+    ('NDA019781', 'PROMETRIUM', 'CAPSULE', 'ORAL', ['100MG'], 'Prescription', 'RLD', '', 'ACERTIS PHARMS')
+    ('NDA019781', 'PROMETRIUM', 'CAPSULE', 'ORAL', ['200MG'], 'Prescription', 'RLD', 'RS', 'ACERTIS PHARMS')
+    ('NDA020756', 'CRINONE', 'GEL', 'VAGINAL', ['8%'], 'Prescription', 'RLD', '', 'WATSON LABS INC')
+== 122 Insulin Degludec
+  ANDA Rx by form: {}
+== 123 Cyanocobalamin
+  ANDA Rx by form: {('INJECTABLE', 'INJECTION'): 15, ('SPRAY, METERED', 'NASAL'): 2}
+    ('ANDA212458', 'CYANOCOBALAMIN', 'SPRAY, METERED', 'NASAL', ['0.5MG/SPRAY'], 'Prescription', '', 'RS', 'PADAGIS ISRAEL')
+    ('ANDA080737', 'CYANOCOBALAMIN', 'INJECTABLE', 'INJECTION', ['1MG/ML'], 'Prescription', 'RLD', 'RS', 'AM REGENT')
+    ('NDA021642', 'NASCOBAL', 'SPRAY, METERED', 'NASAL', ['0.5MG/SPRAY **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'KEENOVA')
+    ('NDA006799', 'RUBRAMIN PC', 'INJECTABLE', 'INJECTION', ['1MG/ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'BRISTOL MYERS SQUIBB')
+    ('ANDA080557', 'VIBISONE', 'INJECTABLE', 'INJECTION', ['1MG/ML'], 'Prescription', 'RLD', 'RS', 'FRESENIUS KABI USA')
+== 124 Hydralazine
+  ANDA Rx by form: {('TABLET', 'ORAL'): 30, ('INJECTABLE', 'INJECTION'): 8}
+    ('ANDA089097', 'HYDRALAZINE HYDROCHLORIDE', 'TABLET', 'ORAL', ['10MG'], 'Prescription', '', 'RS', 'PLIVA')
+    ('ANDA089098', 'HYDRALAZINE HYDROCHLORIDE', 'TABLET', 'ORAL', ['100MG'], 'Prescription', '', 'RS', 'PLIVA')
+    ('ANDA088467', 'HYDRALAZINE HYDROCHLORIDE', 'TABLET', 'ORAL', ['25MG'], 'Prescription', 'RLD', 'RS', 'PLIVA')
+    ('ANDA088468', 'HYDRALAZINE HYDROCHLORIDE', 'TABLET', 'ORAL', ['50MG'], 'Prescription', 'RLD', 'RS', 'PLIVA')
+    ('ANDA040388', 'HYDRALAZINE HYDROCHLORIDE', 'INJECTABLE', 'INJECTION', ['20MG/ML'], 'Prescription', '', 'RS', 'FRESENIUS KABI USA')
+    ('NDA008303', 'APRESOLINE', 'TABLET', 'ORAL', ['25MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'NOVARTIS')
+    ('NDA008303', 'APRESOLINE', 'INJECTABLE', 'INJECTION', ['20MG/ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'NOVARTIS')
+== 125 Adalimumab
+  ANDA Rx by form: {}
+== 126 Azelastine
+  ANDA Rx by form: {('SPRAY, METERED', 'NASAL'): 6, ('SOLUTION/DROPS', 'OPHTHALMIC'): 5}
+    ('ANDA202305', 'AZELASTINE HYDROCHLORIDE', 'SOLUTION/DROPS', 'OPHTHALMIC', ['0.05%'], 'Prescription', '', 'RS', 'SANDOZ')
+    ('NDA020114', 'ASTELIN', 'SPRAY, METERED', 'NASAL', ['0.137MG/SPRAY **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'RISING')
+    ('NDA021127', 'OPTIVAR', 'SOLUTION/DROPS', 'OPHTHALMIC', ['0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'RISING')
+    ('NDA022203', 'ASTEPRO', 'SPRAY, METERED', 'NASAL', ['0.137MG/SPRAY **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'VIATRIS')
+    ('ANDA077954', 'AZELASTINE HYDROCHLORIDE', 'SPRAY, METERED', 'NASAL', ['0.137MG/SPRAY'], 'Prescription', '', 'RS', 'APOTEX INC')
+    ('NDA213872', 'ASTEPRO ALLERGY', 'SPRAY, METERED', 'NASAL', ['0.2055MG/SPRAY'], 'Over-the-counter', 'RLD', 'RS', 'BAYER HLTHCARE')
+== 127 Sitagliptin
+  ANDA Rx by form: {('TABLET', 'ORAL'): 45}
+    ('NDA021995', 'JANUVIA', 'TABLET', 'ORAL', ['EQ 50MG BASE'], 'Prescription', 'RLD', '', 'MSD')
+    ('NDA021995', 'JANUVIA', 'TABLET', 'ORAL', ['EQ 100MG BASE'], 'Prescription', 'RLD', 'RS', 'MSD')
+    ('NDA219122', 'BRYNOVIN', 'SOLUTION', 'ORAL', ['EQ 25MG BASE/ML'], 'Discontinued', 'RLD', '', 'AZURITY')
+    ('NDA211566', 'ZITUVIO', 'TABLET', 'ORAL', ['100MG'], 'Prescription', 'RLD', 'RS', 'ZYDUS LIFESCIENCES')
+    ('NDA211566', 'ZITUVIO', 'TABLET', 'ORAL', ['25MG'], 'Prescription', 'RLD', '', 'ZYDUS LIFESCIENCES')
+== 128 Glimepiride
+  ANDA Rx by form: {('TABLET', 'ORAL'): 28}
+    ('NDA020496', 'AMARYL', 'TABLET', 'ORAL', ['2MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'SANOFI AVENTIS US')
+    ('ANDA077091', 'GLIMEPIRIDE', 'TABLET', 'ORAL', ['1MG'], 'Prescription', '', 'RS', 'DR REDDYS LABS LTD')
+== 129 Chlorthalidone
+  ANDA Rx by form: {('TABLET', 'ORAL'): 34}
+    ('ANDA086831', 'CHLORTHALIDONE', 'TABLET', 'ORAL', ['50MG'], 'Prescription', 'RLD', 'RS', 'MYLAN')
+    ('ANDA086831', 'CHLORTHALIDONE', 'TABLET', 'ORAL', ['25MG'], 'Prescription', 'RLD', '', 'MYLAN')
+    ('NDA218647', 'HEMICLOR', 'TABLET', 'ORAL', ['12.5MG'], 'Prescription', 'RLD', 'RS', 'PRM PHARMA')
+    ('NDA019574', 'THALITONE', 'TABLET', 'ORAL', ['15MG'], 'Prescription', 'RLD', '', 'CASPER PHARMA LLC')
+    ('ANDA213412', 'CHLORTHALIDONE', 'TABLET', 'ORAL', ['50MG'], 'Prescription', '', 'RS', 'ALKEM LABS LTD')
+    ('NDA012283', 'HYGROTON', 'TABLET', 'ORAL', ['25MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'SANOFI AVENTIS US')
+== 130 Oxybutynin
+  ANDA Rx by form: {('TABLET, EXTENDED RELEASE', 'ORAL'): 25, ('TABLET', 'ORAL'): 16, ('SYRUP', 'ORAL'): 2}
+    ('NDA020897', 'DITROPAN XL', 'TABLET, EXTENDED RELEASE', 'ORAL', ['15MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMS')
+    ('NDA017577', 'DITROPAN', 'TABLET', 'ORAL', ['5MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMS')
+    ('ANDA209823', 'OXYBUTYNIN CHLORIDE', 'TABLET', 'ORAL', ['5MG'], 'Prescription', '', 'RS', 'NOVITIUM PHARMA')
+    ('ANDA202332', 'OXYBUTYNIN CHLORIDE', 'TABLET, EXTENDED RELEASE', 'ORAL', ['15MG'], 'Prescription', '', 'RS', 'ZYDUS PHARMS')
+    ('NDA021351', 'OXYTROL', 'FILM, EXTENDED RELEASE', 'TRANSDERMAL', ['3.9MG/24HR'], 'Prescription', 'RLD', 'RS', 'ALLERGAN')
+    ('ANDA074520', 'OXYBUTYNIN CHLORIDE', 'SYRUP', 'ORAL', ['5MG/5ML'], 'Prescription', '', 'RS', 'LANNETT')
+    ('NDA018211', 'DITROPAN', 'SYRUP', 'ORAL', ['5MG/5ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'ORTHO MCNEIL JANSSEN')
+    ('NDA022204', 'GELNIQUE', 'GEL', 'TRANSDERMAL', ['10% (100MG/PACKET) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'ABBVIE')
+    ('NDA202513', 'GELNIQUE 3%', 'GEL, METERED', 'TRANSDERMAL', ['3%'], 'Discontinued', 'RLD', '', 'ALLERGAN')
+    ('NDA202211', 'OXYTROL FOR WOMEN', 'FILM, EXTENDED RELEASE', 'TRANSDERMAL', ['3.9MG/24HR'], 'Over-the-counter', 'RLD', 'RS', 'ABBVIE')
+    ('ANDA209025', 'OXYBUTYNIN CHLORIDE', 'TABLET', 'ORAL', ['2.5MG'], 'Prescription', '', 'RS', 'RISING')
+== 131 Pioglitazone
+  ANDA Rx by form: {('TABLET', 'ORAL'): 33}
+    ('NDA021073', 'ACTOS', 'TABLET', 'ORAL', ['EQ 45MG BASE'], 'Prescription', 'RLD', 'RS', 'TAKEDA PHARMS USA')
+    ('NDA021073', 'ACTOS', 'TABLET', 'ORAL', ['EQ 15MG BASE'], 'Prescription', 'RLD', '', 'TAKEDA PHARMS USA')
+== 132 Ketoconazole
+  ANDA Rx by form: {('CREAM', 'TOPICAL'): 4, ('SHAMPOO', 'TOPICAL'): 4, ('TABLET', 'ORAL'): 4, ('AEROSOL, FOAM', 'TOPICAL'): 2}
+    ('ANDA213601', 'KETOCONAZOLE', 'AEROSOL, FOAM', 'TOPICAL', ['2%'], 'Prescription', '', 'RS', 'XIROMED')
+    ('NDA019084', 'NIZORAL', 'CREAM', 'TOPICAL', ['2% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMA')
+    ('NDA019927', 'NIZORAL', 'SHAMPOO', 'TOPICAL', ['2% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMS')
+    ('NDA021738', 'EXTINA', 'AEROSOL, FOAM', 'TOPICAL', ['2% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'RISING')
+    ('ANDA076419', 'KETOCONAZOLE', 'SHAMPOO', 'TOPICAL', ['2%'], 'Prescription', '', 'RS', 'PADAGIS ISRAEL')
+    ('NDA018533', 'NIZORAL', 'TABLET', 'ORAL', ['200MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'JANSSEN PHARMS')
+    ('ANDA075319', 'KETOCONAZOLE', 'TABLET', 'ORAL', ['200MG'], 'Prescription', '', 'RS', 'TARO')
+    ('NDA020310', 'NIZORAL ANTI-DANDRUFF', 'SHAMPOO', 'TOPICAL', ['1%'], 'Over-the-counter', 'RLD', 'RS', 'KRAMER')
+    ('ANDA212443', 'KETOCONAZOLE', 'CREAM', 'TOPICAL', ['2%'], 'Prescription', '', 'RS', 'ENCUBE')
+    ('NDA021946', 'XOLEGEL', 'GEL', 'TOPICAL', ['2%'], 'Discontinued', 'RLD', '', 'INA PHARMS')
+== 133 Irbesartan
+  ANDA Rx by form: {('TABLET', 'ORAL'): 45}
+    ('NDA020757', 'AVAPRO', 'TABLET', 'ORAL', ['300MG'], 'Prescription', 'RLD', 'RS', 'SANOFI AVENTIS US')
+    ('NDA020757', 'AVAPRO', 'TABLET', 'ORAL', ['75MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'SANOFI AVENTIS US')
+== 134 Hydroxychloroquine
+  ANDA Rx by form: {('TABLET', 'ORAL'): 19}
+    ('ANDA210441', 'HYDROXYCHLOROQUINE SULFATE', 'TABLET', 'ORAL', ['100MG'], 'Prescription', '', 'RS', 'APPCO')
+    ('ANDA213342', 'HYDROXYCHLOROQUINE SULFATE', 'TABLET', 'ORAL', ['400MG'], 'Prescription', '', 'RS', 'ACCORD HLTHCARE')
+    ('NDA214581', 'SOVUNA', 'TABLET', 'ORAL', ['200MG'], 'Prescription', 'RLD', '', 'NOVITIUM PHARMA')
+    ('NDA214581', 'SOVUNA', 'TABLET', 'ORAL', ['300MG'], 'Prescription', 'RLD', 'RS', 'NOVITIUM PHARMA')
+    ('NDA009768', 'PLAQUENIL', 'TABLET', 'ORAL', ['200MG'], 'Prescription', 'RLD', 'RS', 'ADVANZ PHARMA')
+== 135 Sulfamethoxazole; Trimethoprim
+  ANDA Rx by form: {('TABLET', 'ORAL'): 12, ('SUSPENSION', 'ORAL'): 4, ('INJECTABLE', 'INJECTION'): 2}
+    ('NDA018374', 'BACTRIM', 'INJECTABLE', 'INJECTION', ['80MG/ML', '16MG/ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'SUN PHARM INDS INC')
+    ('ANDA090624', 'SULFAMETHOXAZOLE AND TRIMETHOPRIM', 'TABLET', 'ORAL', ['800MG', '160MG'], 'Prescription', '', 'RS', 'AUROBINDO PHARMA')
+    ('ANDA212231', 'SULFAMETHOXAZOLE AND TRIMETHOPRIM', 'INJECTABLE', 'INJECTION', ['80MG/ML', '16MG/ML'], 'Prescription', '', 'RS', 'SOMERSET')
+    ('ANDA091348', 'SULFAMETHOXAZOLE AND TRIMETHOPRIM', 'SUSPENSION', 'ORAL', ['200MG/5ML', '40MG/5ML'], 'Prescription', '', 'RS', 'AUROBINDO PHARMA')
+    ('NDA017560', 'BACTRIM', 'SUSPENSION', 'ORAL', ['200MG/5ML', '40MG/5ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'SUN PHARM INDUSTRIES')
+    ('NDA017377', 'BACTRIM', 'TABLET', 'ORAL', ['400MG', '80MG'], 'Discontinued', 'RLD', '', 'SUN PHARM INDUSTRIES')
+== 136 Benzonatate
+  ANDA Rx by form: {('CAPSULE', 'ORAL'): 23}
+    ('ANDA040749', 'BENZONATATE', 'CAPSULE', 'ORAL', ['200MG'], 'Prescription', '', 'RS', 'THEPHARMANETWORK LLC')
+    ('ANDA201209', 'BENZONATATE', 'CAPSULE', 'ORAL', ['150MG'], 'Prescription', '', 'RS', 'THEPHARMANETWORK LLC')
+    ('ANDA206948', 'BENZONATATE', 'CAPSULE', 'ORAL', ['200MG'], 'Prescription', '', 'RS', 'PURACAP PHARM LLC')
+    ('ANDA040627', 'BENZONATATE', 'CAPSULE', 'ORAL', ['150MG'], 'Prescription', '', 'RS', 'THEPHARMANETWORK LLC')
+    ('NDA011210', 'TESSALON', 'CAPSULE', 'ORAL', ['200MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'PFIZER')
+== 137 Nitrofurantoin
+  ANDA Rx by form: {('CAPSULE', 'ORAL'): 16, ('SUSPENSION', 'ORAL'): 8}
+    ('NDA016620', 'MACRODANTIN', 'CAPSULE', 'ORAL', ['100MG'], 'Discontinued', 'RLD', '', 'ALMATICA')
+    ('NDA009175', 'FURADANTIN', 'SUSPENSION', 'ORAL', ['50MG/5ML'], 'Prescription', 'RLD', 'RS', 'CASPER PHARMA LLC')
+    ('NDA009175', 'FURADANTIN', 'SUSPENSION', 'ORAL', ['25MG/5ML'], 'Prescription', 'RLD', '', 'CASPER PHARMA LLC')
+    ('ANDA217272', 'NITROFURANTOIN', 'CAPSULE', 'ORAL', ['100MG'], 'Prescription', '', 'RS', 'MANKIND PHARMA')
+== 138 Isosorbide
+  ANDA Rx by form: {('TABLET', 'ORAL'): 25, ('TABLET, EXTENDED RELEASE', 'ORAL'): 21}
+    ('NDA019790', 'DILATRATE-SR', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['40MG'], 'Discontinued', 'RLD', '', 'KEENOVA')
+    ('NDA012940', 'ISORDIL', 'TABLET', 'SUBLINGUAL', ['10MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'BIOVAIL')
+    ('NDA020215', 'MONOKET', 'TABLET', 'ORAL', ['20MG'], 'Prescription', 'RLD', 'RS', 'OMNIVIUM PHARMS')
+    ('NDA020215', 'MONOKET', 'TABLET', 'ORAL', ['10MG'], 'Prescription', 'RLD', '', 'OMNIVIUM PHARMS')
+    ('ANDA210918', 'ISOSORBIDE MONONITRATE', 'TABLET, EXTENDED RELEASE', 'ORAL', ['120MG'], 'Prescription', '', 'RS', 'INGENUS PHARMS LLC')
+    ('NDA012093', 'ISORDIL', 'TABLET', 'ORAL', ['5MG'], 'Prescription', 'RLD', '', 'BAUSCH')
+    ('NDA012093', 'ISORDIL', 'TABLET', 'ORAL', ['40MG'], 'Prescription', 'RLD', 'RS', 'BAUSCH')
+    ('NDA020225', 'IMDUR', 'TABLET, EXTENDED RELEASE', 'ORAL', ['120MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'SCHERING PLOUGH')
+    ('ANDA087946', 'ISOSORBIDE DINITRATE', 'TABLET', 'ORAL', ['30MG'], 'Prescription', '', 'RS', 'PH HEALTH')
+== 139 Methylprednisolone
+  ANDA Rx by form: {('INJECTABLE', 'INJECTION'): 42, ('TABLET', 'ORAL'): 12}
+    ('ANDA201835', 'METHYLPREDNISOLONE ACETATE', 'INJECTABLE', 'INJECTION', ['80MG/ML'], 'Prescription', '', 'RS', 'SAGENT PHARMS INC')
+    ('NDA011856', 'SOLU-MEDROL', 'INJECTABLE', 'INJECTION', ['EQ 1GM BASE/VIAL'], 'Prescription', 'RLD', 'RS', 'PHARMACIA AND UPJOHN')
+    ('NDA011153', 'MEDROL', 'TABLET', 'ORAL', ['16MG'], 'Prescription', 'RLD', '', 'PFIZER')
+    ('NDA011153', 'MEDROL', 'TABLET', 'ORAL', ['32MG'], 'Prescription', 'RLD', 'RS', 'PFIZER')
+    ('NDA011757', 'DEPO-MEDROL', 'INJECTABLE', 'INJECTION', ['40MG/ML'], 'Prescription', 'RLD', '', 'PFIZER')
+    ('NDA011757', 'DEPO-MEDROL', 'INJECTABLE', 'INJECTION', ['20MG/ML'], 'Prescription', 'RLD', 'RS', 'PFIZER')
+    ('ANDA210043', 'METHYLPREDNISOLONE ACETATE', 'INJECTABLE', 'INJECTION', ['80MG/ML'], 'Prescription', '', 'RS', 'AMNEAL')
+== 140 Hydrochlorothiazide; Triamterene
+  ANDA Rx by form: {('TABLET', 'ORAL'): 10, ('CAPSULE', 'ORAL'): 3}
+    ('ANDA074821', 'TRIAMTERENE AND HYDROCHLOROTHIAZIDE', 'CAPSULE', 'ORAL', ['25MG', '37.5MG'], 'Prescription', '', 'RS', 'SANDOZ')
+    ('NDA016042', 'DYAZIDE', 'CAPSULE', 'ORAL', ['25MG', '37.5MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'GLAXOSMITHKLINE LLC')
+    ('NDA019129', 'MAXZIDE-25', 'TABLET', 'ORAL', ['25MG', '37.5MG'], 'Prescription', 'RLD', '', 'AUROBINDO PHARMA USA')
+    ('NDA019129', 'MAXZIDE', 'TABLET', 'ORAL', ['50MG', '75MG'], 'Prescription', 'RLD', 'RS', 'AUROBINDO PHARMA USA')
+== 141 Levocetirizine
+  ANDA Rx by form: {('TABLET', 'ORAL'): 9, ('SOLUTION', 'ORAL'): 3}
+    ('NDA209090', 'XYZAL ALLERGY 24HR', 'SOLUTION', 'ORAL', ['2.5MG/5ML'], 'Over-the-counter', 'RLD', 'RS', 'CHATTEM SANOFI')
+    ('ANDA091263', 'LEVOCETIRIZINE DIHYDROCHLORIDE', 'SOLUTION', 'ORAL', ['2.5MG/5ML'], 'Prescription', '', 'RS', 'PADAGIS US')
+    ('NDA209089', 'XYZAL ALLERGY 24HR', 'TABLET', 'ORAL', ['5MG'], 'Over-the-counter', 'RLD', 'RS', 'CHATTEM SANOFI')
+    ('NDA022064', 'XYZAL', 'TABLET', 'ORAL', ['5MG **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'CHATTEM SANOFI')
+    ('ANDA090385', 'LEVOCETIRIZINE DIHYDROCHLORIDE', 'TABLET', 'ORAL', ['5MG'], 'Prescription', '', 'RS', 'GLENMARK PHARMS LTD')
+    ('NDA022157', 'XYZAL', 'SOLUTION', 'ORAL', ['2.5MG/5ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'CHATTEM SANOFI')
+== 142 Clindamycin
+  ANDA Rx by form: {('CAPSULE', 'ORAL'): 18, ('INJECTABLE', 'INJECTION'): 17, ('GEL', 'TOPICAL'): 11, ('SOLUTION', 'TOPICAL'): 6, ('FOR SOLUTION', 'ORAL'): 5, ('LOTION', 'TOPICAL'): 4}
+    ('NDA050767', 'CLEOCIN', 'SUPPOSITORY', 'VAGINAL', ['100MG'], 'Prescription', 'RLD', 'RS', 'PFIZER')
+    ('NDA050782', 'CLINDAGEL', 'GEL', 'TOPICAL', ['EQ 1% BASE'], 'Prescription', 'RLD', 'RS', 'BAUSCH')
+    ('NDA050441', 'CLEOCIN PHOSPHATE', 'INJECTABLE', 'INJECTION', ['EQ 150MG BASE/ML'], 'Prescription', 'RLD', 'RS', 'PFIZER')
+    ('NDA215650', 'XACIATO', 'GEL', 'VAGINAL', ['EQ 2% BASE'], 'Prescription', 'RLD', 'RS', 'ORGANON LLC')
+    ('NDA050793', 'CLINDESSE', 'CREAM', 'VAGINAL', ['EQ 2% BASE'], 'Prescription', 'RLD', 'RS', 'PADAGIS US')
+    ('ANDA064050', 'CLINDAMYCIN PHOSPHATE', 'SOLUTION', 'TOPICAL', ['EQ 1% BASE'], 'Prescription', '', 'RS', 'PADAGIS US')
+    ('NDA050801', 'EVOCLIN', 'AEROSOL, FOAM', 'TOPICAL', ['1% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'QUAGEN')
+    ('NDA050537', 'CLEOCIN', 'SWAB', 'TOPICAL', ['EQ 1% BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'PFIZER')
+    ('NDA050537', 'CLEOCIN T', 'SOLUTION', 'TOPICAL', ['EQ 1% BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'PFIZER')
+    ('NDA208083', 'CLINDAMYCIN PHOSPHATE IN 0.9% SODIUM CHLORIDE', 'SOLUTION', 'INTRAVENOUS', ['EQ 900MG BASE/50ML (EQ 18MG BASE/ML)'], 'Prescription', 'RLD', 'RS', 'BAXTER HLTHCARE CORP')
+    ('NDA050600', 'CLEOCIN T', 'LOTION', 'TOPICAL', ['EQ 1% BASE'], 'Prescription', 'RLD', 'RS', 'PFIZER')
+    ('NDA050615', 'CLEOCIN T', 'GEL', 'TOPICAL', ['EQ 1% BASE'], 'Prescription', 'RLD', 'RS', 'PFIZER')
+    ('NDA050635', 'CLINDAMYCIN PHOSPHATE IN DEXTROSE 5%', 'INJECTABLE', 'INJECTION', ['EQ 900MG BASE/100ML'], 'Prescription', 'RLD', 'RS', 'ABRAXIS PHARM')
+    ('NDA050639', 'CLEOCIN PHOSPHATE IN DEXTROSE 5% IN PLASTIC CONTAINER', 'INJECTABLE', 'INJECTION', ['EQ 18MG BASE/ML **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'PFIZER')
+    ('ANDA065049', 'CLINDAMYCIN PHOSPHATE', 'SWAB', 'TOPICAL', ['EQ 1% BASE'], 'Prescription', '', 'RS', 'PADAGIS US')
+    ('ANDA090785', 'CLINDAMYCIN PHOSPHATE', 'AEROSOL, FOAM', 'TOPICAL', ['1%'], 'Prescription', '', 'RS', 'PADAGIS ISRAEL')
+    ('ANDA062644', 'CLEOCIN', 'FOR SOLUTION', 'ORAL', ['EQ 75MG BASE/5ML'], 'Prescription', '', 'RS', 'PFIZER')
+    ('NDA050680', 'CLEOCIN', 'CREAM', 'VAGINAL', ['EQ 2% BASE'], 'Prescription', 'RLD', '', 'PFIZER')
+    ('NDA050162', 'CLEOCIN HYDROCHLORIDE', 'CAPSULE', 'ORAL', ['EQ 300MG BASE'], 'Prescription', 'RLD', 'RS', 'PFIZER')
+    ('NDA050162', 'CLEOCIN HYDROCHLORIDE', 'CAPSULE', 'ORAL', ['EQ 75MG BASE'], 'Prescription', 'RLD', '', 'PFIZER')
+    ('ANDA201692', 'CLINDAMYCIN PHOSPHATE IN 5% DEXTROSE IN PLASTIC CONTAINER', 'INJECTABLE', 'INJECTION', ['EQ 18MG BASE/ML'], 'Prescription', '', 'RS', 'SANDOZ INC')
+    ('ANDA065139', 'CLINDAMYCIN PHOSPHATE', 'CREAM', 'VAGINAL', ['EQ 2% BASE'], 'Prescription', '', 'RS', 'FOUGERA PHARMS')
+== 143 Atomoxetine
+  ANDA Rx by form: {('CAPSULE', 'ORAL'): 63}
+    ('ANDA202682', 'ATOMOXETINE HYDROCHLORIDE', 'CAPSULE', 'ORAL', ['EQ 60MG BASE'], 'Prescription', '', 'RS', 'HETERO LABS LTD V')
+    ('NDA220320', 'ATONCY', 'SOLUTION', 'ORAL', ['EQ 4MG BASE/ML'], 'Prescription', 'RLD', 'RS', 'MAP77')
+    ('NDA021411', 'STRATTERA', 'CAPSULE', 'ORAL', ['EQ 80MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'LILLY')
+== 144 Dexmethylphenidate
+  ANDA Rx by form: {('CAPSULE, EXTENDED RELEASE', 'ORAL'): 46, ('TABLET', 'ORAL'): 17}
+    ('NDA021278', 'FOCALIN', 'TABLET', 'ORAL', ['5MG'], 'Prescription', 'RLD', '', 'SANDOZ')
+    ('NDA021278', 'FOCALIN', 'TABLET', 'ORAL', ['10MG'], 'Prescription', 'RLD', 'RS', 'SANDOZ')
+    ('NDA021802', 'FOCALIN XR', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['35MG'], 'Prescription', 'RLD', '', 'SANDOZ')
+    ('NDA021802', 'FOCALIN XR', 'CAPSULE, EXTENDED RELEASE', 'ORAL', ['40MG'], 'Prescription', 'RLD', 'RS', 'SANDOZ')
+== 145 Methotrexate
+  ANDA Rx by form: {('INJECTABLE', 'INJECTION'): 24, ('TABLET', 'ORAL'): 13}
+    ('ANDA040767', 'METHOTREXATE SODIUM PRESERVATIVE FREE', 'INJECTABLE', 'INJECTION', ['EQ 50MG BASE/2ML (EQ 25MG BASE/ML)'], 'Prescription', '', 'RS', 'ACCORD HLTHCARE')
+    ('ANDA040768', 'METHOTREXATE SODIUM PRESERVATIVE FREE', 'INJECTABLE', 'INJECTION', ['EQ 250MG BASE/10ML (EQ 25MG BASE/ML)'], 'Prescription', '', 'RS', 'ACCORD HLTHCARE')
+    ('NDA210737', 'REDITREX', 'SOLUTION', 'SUBCUTANEOUS', ['25MG/1ML (25MG/1ML)'], 'Discontinued', 'RLD', '', 'NORDIC GRP')
+    ('ANDA040716', 'METHOTREXATE SODIUM PRESERVATIVE FREE', 'INJECTABLE', 'INJECTION', ['EQ 1GM BASE/40ML (EQ 25MG BASE/ML)'], 'Prescription', '', 'RS', 'ACCORD HLTHCARE')
+    ('NDA204824', 'OTREXUP', 'SOLUTION', 'SUBCUTANEOUS', ['22.5MG/0.4ML (22.5MG/0.4ML)'], 'Discontinued', 'RLD', '', 'COSETTE')
+    ('NDA212479', 'JYLAMVO', 'SOLUTION', 'ORAL', ['2MG/ML'], 'Prescription', 'RLD', 'RS', 'SHORLA')
+    ('ANDA087695', 'FOLEX', 'INJECTABLE', 'INJECTION', ['EQ 100MG BASE/VIAL'], 'Discontinued', 'RLD', '', 'PHARMACIA AND UPJOHN')
+    ('NDA208400', 'XATMEP', 'SOLUTION', 'ORAL', ['EQ 2.5MG BASE/ML'], 'Prescription', 'RLD', 'RS', 'AZURITY')
+    ('NDA205776', 'RASUVO', 'SOLUTION', 'SUBCUTANEOUS', ['27.5MG/0.55ML (27.5MG/0.55ML) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'MEDEXUS')
+    ('NDA205776', 'RASUVO', 'SOLUTION', 'SUBCUTANEOUS', ['22.5MG/0.45ML (22.5MG/0.45ML)'], 'Prescription', 'RLD', 'RS', 'MEDEXUS')
+    ('ANDA088760', 'MEXATE-AQ', 'INJECTABLE', 'INJECTION', ['EQ 25MG BASE/ML'], 'Discontinued', 'RLD', '', 'BRISTOL MYERS')
+    ('NDA214121', 'METHOTREXATE', 'SOLUTION', 'INTRAVENOUS', ['5GM/50ML (100MG/ML)'], 'Discontinued', 'RLD', '', 'ACCORD HLTHCARE')
+    ('ANDA040263', 'METHOTREXATE SODIUM', 'INJECTABLE', 'INJECTION', ['EQ 50MG BASE/2ML (EQ 25MG BASE/ML)'], 'Prescription', '', 'RS', 'FRESENIUS KABI USA')
+    ('NDA011719', 'METHOTREXATE PRESERVATIVE FREE', 'INJECTABLE', 'INJECTION', ['EQ 20MG BASE/2ML (EQ 10MG BASE/ML) **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'HOSPIRA')
+    ('NDA011719', 'METHOTREXATE SODIUM PRESERVATIVE FREE', 'INJECTABLE', 'INJECTION', ['EQ 1GM BASE/40ML (EQ 25MG BASE/ML)'], 'Prescription', 'RLD', 'RS', 'HOSPIRA')
+    ('NDA008085', 'METHOTREXATE SODIUM', 'TABLET', 'ORAL', ['EQ 2.5MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'STRIDES PHARMA INTL')
+    ('ANDA086358', 'MEXATE', 'INJECTABLE', 'INJECTION', ['EQ 250MG BASE/VIAL'], 'Discontinued', 'RLD', '', 'BRISTOL')
+    ('ANDA040632', 'METHOTREXATE SODIUM PRESERVATIVE FREE', 'INJECTABLE', 'INJECTION', ['EQ 1GM BASE/VIAL'], 'Prescription', '', 'RS', 'HIKMA')
+    ('ANDA040054', 'METHOTREXATE SODIUM', 'TABLET', 'ORAL', ['EQ 2.5MG BASE'], 'Prescription', '', 'RS', 'HIKMA')
+    ('ANDA040385', 'TREXALL', 'TABLET', 'ORAL', ['EQ 15MG BASE'], 'Prescription', '', 'RS', 'BARR')
+    ('ANDA089340', 'METHOTREXATE SODIUM PRESERVATIVE FREE', 'INJECTABLE', 'INJECTION', ['EQ 50MG BASE/2ML (EQ 25MG BASE/ML)'], 'Prescription', '', 'RS', 'HIKMA')
+    ('ANDA089341', 'METHOTREXATE SODIUM', 'INJECTABLE', 'INJECTION', ['EQ 100MG BASE/4ML (EQ 25MG BASE/ML)'], 'Prescription', '', 'RS', 'HIKMA')
+    ('ANDA089342', 'METHOTREXATE SODIUM', 'INJECTABLE', 'INJECTION', ['EQ 200MG BASE/8ML (EQ 25MG BASE/ML)'], 'Prescription', '', 'RS', 'HIKMA')
+== 146 Donepezil
+  ANDA Rx by form: {('TABLET', 'ORAL'): 35, ('TABLET, ORALLY DISINTEGRATING', 'ORAL'): 4}
+    ('ANDA201787', 'DONEPEZIL HYDROCHLORIDE', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['10MG'], 'Prescription', '', 'RS', 'MACLEODS PHARMS LTD')
+    ('NDA021719', 'ARICEPT', 'SOLUTION', 'ORAL', ['5MG/5ML'], 'Discontinued', 'RLD', '', 'EISAI INC')
+    ('NDA021720', 'ARICEPT ODT', 'TABLET, ORALLY DISINTEGRATING', 'ORAL', ['5MG'], 'Discontinued', 'RLD', '', 'EISAI INC')
+    ('NDA212304', 'ADLARITY', 'SYSTEM', 'TRANSDERMAL', ['10MG/DAY'], 'Discontinued', 'RLD', '', 'CORIUM')
+    ('NDA022568', 'ARICEPT', 'TABLET', 'ORAL', ['23MG'], 'Prescription', 'RLD', 'RS', 'EISAI INC')
+    ('NDA020690', 'ARICEPT', 'TABLET', 'ORAL', ['10MG'], 'Prescription', 'RLD', 'RS', 'EISAI INC')
+    ('NDA020690', 'ARICEPT', 'TABLET', 'ORAL', ['5MG'], 'Prescription', 'RLD', '', 'EISAI INC')
+== 147 Desvenlafaxine
+  ANDA Rx by form: {('TABLET, EXTENDED RELEASE', 'ORAL'): 28}
+    ('NDA021992', 'PRISTIQ', 'TABLET, EXTENDED RELEASE', 'ORAL', ['EQ 100MG BASE'], 'Prescription', 'RLD', 'RS', 'PF PRISM CV')
+    ('NDA021992', 'PRISTIQ', 'TABLET, EXTENDED RELEASE', 'ORAL', ['EQ 25MG BASE'], 'Prescription', 'RLD', '', 'PF PRISM CV')
+    ('NDA204150', 'DESVENLAFAXINE', 'TABLET, EXTENDED RELEASE', 'ORAL', ['50MG'], 'Prescription', 'RLD', '', 'ALEMBIC PHARMS LTD')
+    ('NDA204150', 'DESVENLAFAXINE', 'TABLET, EXTENDED RELEASE', 'ORAL', ['100MG'], 'Prescription', 'RLD', 'RS', 'ALEMBIC PHARMS LTD')
+    ('NDA205583', 'DESVENLAFAXINE', 'TABLET, EXTENDED RELEASE', 'ORAL', ['EQ 50MG BASE'], 'Discontinued', 'RLD', '', 'SUN PHARM')
+== 148 Ropinirole
+  ANDA Rx by form: {('TABLET', 'ORAL'): 56, ('TABLET, EXTENDED RELEASE', 'ORAL'): 35}
+    ('NDA022008', 'REQUIP XL', 'TABLET, EXTENDED RELEASE', 'ORAL', ['EQ 12MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'GLAXOSMITHKLINE LLC')
+    ('ANDA078110', 'ROPINIROLE HYDROCHLORIDE', 'TABLET', 'ORAL', ['EQ 0.25MG BASE'], 'Prescription', '', 'RS', 'PRINSTON INC')
+    ('ANDA201576', 'ROPINIROLE HYDROCHLORIDE', 'TABLET, EXTENDED RELEASE', 'ORAL', ['EQ 2MG BASE'], 'Prescription', '', 'RS', 'DR REDDYS LABS LTD')
+    ('NDA020658', 'REQUIP', 'TABLET', 'ORAL', ['EQ 0.5MG BASE **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'GLAXOSMITHKLINE LLC')
+== 149 Clobetasol
+  ANDA Rx by form: {('CREAM', 'TOPICAL'): 13, ('OINTMENT', 'TOPICAL'): 10, ('SOLUTION', 'TOPICAL'): 8, ('AEROSOL, FOAM', 'TOPICAL'): 7, ('LOTION', 'TOPICAL'): 4, ('SHAMPOO', 'TOPICAL'): 4}
+    ('NDA019966', 'TEMOVATE', 'SOLUTION', 'TOPICAL', ['0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'FOUGERA')
+    ('NDA218158', 'BYQLOVI', 'SUSPENSION/DROPS', 'OPHTHALMIC', ['0.05%'], 'Prescription', 'RLD', 'RS', 'HARROW EYE')
+    ('NDA021644', 'CLOBEX', 'SHAMPOO', 'TOPICAL', ['0.05%'], 'Prescription', 'RLD', 'RS', 'GALDERMA LABS')
+    ('ANDA075430', 'CLOBETASOL PROPIONATE (EMOLLIENT)', 'CREAM', 'TOPICAL', ['0.05%'], 'Prescription', '', 'RS', 'FOUGERA PHARMS')
+    ('NDA209483', 'IMPOYZ', 'CREAM', 'TOPICAL', ['0.025%'], 'Prescription', 'RLD', 'RS', 'PRIMUS PHARMS')
+    ('ANDA208779', 'CLOBETASOL PROPIONATE', 'AEROSOL, FOAM', 'TOPICAL', ['0.05%'], 'Prescription', '', 'RS', 'TARO')
+    ('NDA213691', 'IMPEKLO', 'LOTION', 'TOPICAL', ['0.05%'], 'Discontinued', 'RLD', '', 'PHARMOBEDIENT')
+    ('NDA019322', 'TEMOVATE', 'CREAM', 'TOPICAL', ['0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'FOUGERA')
+    ('NDA019323', 'TEMOVATE', 'OINTMENT', 'TOPICAL', ['0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'FOUGERA')
+    ('ANDA201402', 'CLOBETASOL PROPIONATE', 'AEROSOL, FOAM', 'TOPICAL', ['0.05%'], 'Prescription', '', 'RS', 'PADAGIS ISRAEL')
+    ('ANDA212982', 'CLOBETASOL PROPIONATE', 'CREAM', 'TOPICAL', ['0.05%'], 'Prescription', '', 'RS', 'ENCUBE')
+    ('ANDA075224', 'CLOBETASOL PROPIONATE', 'SOLUTION', 'TOPICAL', ['0.05%'], 'Prescription', '', 'RS', 'SUN PHARMA CANADA')
+    ('NDA020337', 'TEMOVATE', 'GEL', 'TOPICAL', ['0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'FOUGERA PHARMS')
+    ('NDA022013', 'OLUX E', 'AEROSOL, FOAM', 'TOPICAL', ['0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'QUAGEN')
+    ('ANDA211295', 'CLOBETASOL PROPIONATE', 'OINTMENT', 'TOPICAL', ['0.05%'], 'Prescription', '', 'RS', 'ENCUBE')
+    ('NDA020340', 'TEMOVATE E', 'CREAM', 'TOPICAL', ['0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'FOUGERA')
+    ('NDA021835', 'CLOBEX', 'SPRAY', 'TOPICAL', ['0.05%'], 'Prescription', 'RLD', 'RS', 'GALDERMA LABS LP')
+    ('NDA021142', 'OLUX', 'AEROSOL, FOAM', 'TOPICAL', ['0.05% **Federal Register determination that product was not discontinued or withdrawn for safety or effectiveness reasons**'], 'Discontinued', 'RLD', '', 'QUAGEN')
+    ('NDA021535', 'CLOBEX', 'LOTION', 'TOPICAL', ['0.05%'], 'Prescription', 'RLD', 'RS', 'GALDERMA LABS LP')
+    ('ANDA075027', 'CLOBETASOL PROPIONATE', 'GEL', 'TOPICAL', ['0.05%'], 'Prescription', '', 'RS', 'PADAGIS US')
+== 150 Fluticasone; Vilanterol
+  ANDA Rx by form: {}
+    ('NDA204275', 'BREO ELLIPTA', 'POWDER', 'INHALATION', ['0.2MG/INH', 'EQ 0.025MG BASE/INH'], 'Prescription', 'RLD', 'RS', 'GLAXO GRP LTD')

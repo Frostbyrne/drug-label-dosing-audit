@@ -1,0 +1,254 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ AVAPRO (NDA-020757) 
+ ( IRBESARTAN )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 08/01/2025 (SUPPL-80) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing 
+Experience 
+ Additions and/or 
+revisions underlined: 
+ . . . 
+ Blood and lymphatic system: Anemia, 
+Thrombocytopenia 
+ Ear and labyrinth: 
+ Tinnitus 
+ Gastrointestinal: Intestinal 
+angioedema 
+ Hepatobiliary: Hepatitis, 
+Jaundice 
+ Immune system: Anaphylactic reaction including anaphylactic shock
+ Investigations: Increased liver function tests , Increased CPK 
+(Creatine Phosphokinase) 
+ Metabolism and 
+nutrition: Hyperkalemia, Hypoglycemia in 
+diabetic patients
+ Skin and 
+subcutaneous tissue: Urticaria, Angioedema (involving swelling 
+of the face, lips, pharynx, and/or tongue) 
+ 09/10/2021 (SUPPL-74) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ (Additions and/or revisions 
+are underlined) 
+ The following 
+adverse reactions have been identified during post approval use of AVAPRO. 
+Because these reactions are reported voluntarily from a population of uncertain 
+size, it is not always possible to estimate reliably their frequency or to 
+establish a causal relationship to drug exposure.
+ Urticaria; angioedema 
+(involving swelling of the face, lips, pharynx, and/or tongue); anaphylactic 
+reaction including anaphylactic shock; increased liver function tests; 
+jaundice; hepatitis; hyperkalemia; anemia; thrombocytopenia; increased 
+cpk; tinnitus ; and hypoglycemia in diabetic patients. 
+ 05/11/2021 (SUPPL-75) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ Addition 
+of ‘anemia’ to list of adverse reactions identified during postapproval use of 
+AVAPRO. 
+ 12/15/2020 (SUPPL-71) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ 5.1 Fetal Toxicity 
+ (Additions and/or 
+revisions underlined) 
+ AVAPRO 
+can cause fetal harm when administered to a pregnant woman. Use of drugs that 
+act on the renin-angiotensin system during the second and third trimesters of 
+pregnancy reduces fetal renal function and increases fetal and neonatal 
+morbidity and death. Resulting oligohydramnios can be associated with fetal 
+lung hypoplasia and skeletal deformations. Potential neonatal adverse effects 
+include skull hypoplasia, anuria, hypotension, renal failure, and death. When 
+pregnancy is detected, discontinue AVAPRO as soon as possible [see Use in Specific Populations (8.1)] .
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ (PLLR conversion; 
+please refer to label) 
+ 8.2 Lactation 
+ (PLLR conversion) 
+ There 
+are no available data on the presence of irbesartan in human milk, effects on 
+milk production, or the breastfed infant. Irbesartan or some metabolite of 
+irbesartan is secreted in the milk of lactating rats [see Clinical Pharmacology (12.3)] . Because of the potential for 
+adverse effects on the nursing infant, the use of AVAPRO in breastfeeding women 
+is not recommended.
+ 07/20/2018 (SUPPL-69) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ (additions 
+underlined) 
+ The following adverse reactions have been identified 
+during postapproval use of AVAPRO. Because these reactions are reported 
+voluntarily from a population of uncertain size, it is not always possible to 
+estimate reliably their frequency or to establish a causal relationship to drug 
+exposure.
+ Urticaria; angioedema (involving swelling of the face, 
+lips, pharynx, and/or tongue); anaphylactic 
+reaction including anaphylactic shock ; increased liver function tests; 
+jaundice; hepatitis; hyperkalemia; thrombocytopenia; increased CPK; tinnitus.
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

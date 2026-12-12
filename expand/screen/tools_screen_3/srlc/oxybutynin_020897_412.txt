@@ -1,0 +1,231 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ DITROPAN XL (NDA-020897) 
+ ( OXYBUTYNIN CHLORIDE )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 03/29/2021 (SUPPL-38) 
+ Approved Drug Label (PDF) 
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ (PLLR conversion) 
+ Risk Summary 
+ There are no adequate data on DITROPAN XL® use in 
+pregnant women to evaluate for a drug- associated risk of major birth defects, 
+miscarriage or adverse maternal or fetal outcomes.
+ In the U.S. general population, the estimated 
+background risk of major birth defects and miscarriage in clinically recognized 
+pregnancies is 2-4% and 15-20%, respectively. The background risk of major 
+birth defects and miscarriage for the indicated population is unknown.
+ 8.2 Lactation 
+ (PLLR conversion) 
+ Risk 
+Summary 
+ There 
+are no data on the presence of oxybutynin in human milk, the effects on the breastfed 
+infant, or the effects of DITROPAN XL® on milk production. The developmental 
+and health benefits of breastfeeding should be considered along with the 
+mother’s clinical need for DITROPAN XL® and any potential adverse effects on 
+the breastfed child from DITROPAN XL® or from the underlying maternal condition.
+ 09/12/2019 (SUPPL-37) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ Postmarketing Experience 
+ Newly added information: 
+ In one reported case, 
+concomitant use of oxybutynin with carbamazepine and dantrolene was associated with adverse events of vomiting, drowsiness, 
+confusion, unsteadiness, slurred speech and nystagmus, suggestive of 
+carbamazepine toxicity.
+ 10/26/2018 (SUPPL-36) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience 
+ Addition of abnormal behavior to Psychiatric Disorders 
+ 09/13/2016 (SUPPL-35) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Experience (subsection revised) 
+ The following additional adverse 
+reactions have been reported from worldwide postmarketing
+ experience with DITROPAN XL®. Because 
+postmarketing reactions are reported voluntarily
+ from a population of uncertain 
+size, it is not always possible to reliably estimate their frequency
+ or establish a causal 
+relationship to drug exposure.
+ Infections 
+and Infestations: Urinary tract 
+infection; 
+ Psychiatric Disorders: psychotic disorder,
+ agitation, confusional 
+state , hallucinations, memory impairment; Nervous System Disorders: 
+ convulsions; Eye Disorders: glaucoma ; Respiratory, Thoracic and Mediastinal 
+Disorders: nasal congestion; 
+ Cardiac Disorders: arrhythmia, tachycardia, palpitations; QT interval prolongation; Vascular Disorders: flushing, 
+hypertension; Skin and Subcutaneous Tissue Disorders: rash; Renal and 
+Urinary Disorders: impotence; General Disorders and Administration Site 
+ Conditions: hypersensitivity reactions, including angioedema with airway 
+obstruction, urticaria, and face edema; anaphylactic reactions requiring 
+hospitalization for emergency treatment; Injury, poisoning and procedural 
+complications: fall.
+ Additional adverse events reported 
+with some other oxybutynin chloride formulations include:
+ Cycloplegia, 
+mydriasis, and suppression of lactation.
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

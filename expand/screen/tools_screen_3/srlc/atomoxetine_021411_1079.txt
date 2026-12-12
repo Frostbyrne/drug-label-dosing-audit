@@ -1,0 +1,769 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ STRATTERA (NDA-021411) 
+ ( ATOMOXETINE HYDROCHLORIDE )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 06/29/2026 (SUPPL-53) 
+ Approved Drug Label (PDF) 
+ Boxed Warning
+ Additions and/or 
+revisions underlined: 
+ WARNING: SUICIDAL THOUGHTS AND BEHAVIORS IN PEDIATRIC PATIENTS 6 YEARS OF AGE AND OLDER 
+ All STRATTERA-treated pediatric patients 6 years 
+of age or older should 
+be monitored and observed closely for suicidal thoughts and behavior, 
+clinical worsening, or unusual 
+changes in behavior, especially during 
+the initial months of therapy 
+or at times of dosage changes. Families and caregivers should be advised of the 
+need for close observation and communication with the health 
+care provider. Consider 
+stopping STRATTERA in patients 
+who experience emergent suicidal thoughts and behavior [see Warnings and Precautions (5.1)]. 
+ STRATTERA increased 
+the risk of suicidal ideation in pediatric patients aged 6 years of age and older with 
+attention-deficit/hyperactivity disorder (ADHD) in short-term studies. 
+ 4
+ Contraindications
+ Additions and/or 
+revisions underlined: 
+ STRATTERA is contraindicated in patients:
+ With known hypersensitivity reaction 
+ to atomoxetine or other constituents of STRATTERA. Hypersensitivity reactions included 
+anaphylaxis, angioneurotic edema, urticaria, and rash [see Warnings and Precautions (5.8)] .
+ Taking, or within 14 days of stopping, a monoamine oxidase 
+inhibitor (MAOI) [see Drug Interactions (7)] . 
+ With narrow 
+angle glaucoma . In clinical trials, 
+STRATTERA use was associated with an increased risk of mydriasis.
+ With pheochromocytoma or a history 
+of pheochromocytoma . Serious 
+reactions, including elevated 
+blood pressure and tachyarrhythmia, have been reported in 
+patients with pheochromocytoma or a history of pheochromocytoma who received STRATTERA.
+ With severe cardiac or 
+vascular disorders whose condition would be expected to deteriorate if they had 
+a clinically important increase in blood pressure 
+or heart rate ( e.g., 15 to 20 mm Hg in blood 
+pressure or 20 beats per minute in heart rate) [ see Warnings 
+and Precautions (5.4) ].
+ 5
+ Warnings and Precautions
+ 5.1 Suicidal 
+Thoughts and Behaviors in Pediatric Patients 6 Years of Age and Older 
+ Subsection title revised 
+ Additions and/or 
+revisions underlined: 
+ All STRATTERA-treated pediatric patients should be monitored and observed closely 
+for clinical worsening, suicidal thoughts and behavior, and unusual changes in 
+behavior, especially during the initial few months of STRATTERA therapy, or at 
+times of dosage changes, either increases or decreases. 
+ Families and caregivers of STRATTERA-treated pediatric 
+patients should be alerted about the need to monitor patients daily for the 
+emergence of agitation, irritability, unusual changes in behavior, and mental 
+health-related symptoms, as well as the emergence of suicidal thoughts 
+and behavior, and to report 
+such symptoms immediately to a health care provider. 
+ Consider changing the therapeutic regimen, 
+including stopping STRATTERA, in patients who experience emergent suicidality or symptoms that 
+might be precursors to emerging suicidal thoughts and behavior, especially if 
+these symptoms are severe or abrupt in onset, or were not part of the patient’s 
+presenting symptoms. 
+ STRATTERA increased the risk of suicidal 
+ideation in pediatric patients 6 years and older with 
+ADHD in pooled placebo-controlled 
+short-term studies (6 to 18 weeks). In 12 studies (11 studies in patients 
+with ADHD and 1 study in another population) with over 2,200 pediatric 
+patients, the mean incidence of suicidal ideation in STRATTERA-treated 
+pediatric patients was 0.4% (5/ 1,357) (including one patient with a suicide 
+attempt) compared to 0% (0/851) in placebo -treated pediatric 
+patients . No suicides 
+occurred in these 
+ studies . All the 
+suicidal ideations occurred in pediatric patients 
+6 to 12 years of age, and all 
+occurred during the first 
+month of STRATTERA treatment . It is unknown whether the risk of suicidal 
+ideation in pediatric patients extends to longer-term use. A similar 
+analysis in adult patients treated 
+with STRATTERA for ADHD did not reveal an 
+increased risk of suicidal ideation or behavior.
+ The following psychiatric symptoms 
+have been reported with STRATTERA: anxiety, agitation, panic attacks, insomnia, 
+irritability, hostility, aggressiveness, impulsivity, akathisia (psychomotor 
+restlessness), hypomania and mania. Although a causal link between the emergence 
+of such symptoms and the emergence 
+of suicidal impulses 
+has not been established, 
+there is a concern that such symptoms may represent precursors to emerging suicidality.
+ 5.2 Severe Liver 
+Injury 
+ Additions and/or 
+revisions underlined: 
+ STRATTERA 
+should be discontinued and not restarted 
+ in patients with jaundice or laboratory evidence 
+of liver injury. Liver enzyme and function tests should be obtained 
+upon the first symptom or sign of liver dysfunction (e.g., pruritus, dark urine, jaundice, right upper quadrant 
+tenderness, or unexplained “flu like” symptoms).
+ Postmarketing reports indicate that STRATTERA can cause severe liver injury.
+ Although 
+no evidence of liver injury was detected 
+in clinical trials of about 
+6,000 patients, there 
+have been rare cases of clinically significant liver injury 
+that were considered probably or possibly related to STRATTERA use during 
+postmarketing use:
+ Rare cases of liver failure have been reported 
+during postmarketing use, including a case that resulted in a liver transplant.
+ Reported cases of 
+liver injury occurred within 120 
+days of initiation of 
+STRATTERA in most cases and some patients presented with markedly 
+elevated liver enzymes (greater than 20 times upper limit of normal (ULN)), and 
+jaundice with significantly elevated bilirubin levels (greater than 2 times ULN), followed 
+by recovery upon STRATTERA discontinuation. In one patient, liver injury, manifested by 
+elevated hepatic enzymes up to 40 times ULN and jaundice with bilirubin up to 
+12 times ULN, recurred upon rechallenge, and was followed by recovery upon 
+STRATTERA discontinuation, providing evidence that STRATTERA likely caused the 
+liver injury. Such reactions may occur several months after STRATTERA is started, but laboratory abnormalities may continue to worsen for several weeks 
+after STRATTERA is stopped.
+ 5.3 Serious 
+Cardiovascular Reactions 
+ Subsection title 
+revised 
+ Additions and/or 
+revisions underlined: 
+ Risk Management Recommendations for Serious Cardiovascular Reactions
+ Prior to STRATTERA treatment, adults or 
+pediatric patients 6 years of age or older should have a careful history (including assessment for a family 
+history of sudden death or ventricular arrhythmia) and physical exam to assess 
+for the presence of cardiovascula r disease, and should receive further cardiac evaluation if findings suggest such disease (e.g., electrocardiogram, echocardiogram).
+ Although some serious 
+heart problems alone carry an increased risk of sudden death, 
+STRATTERA generally should not be 
+used in pediatric patients with known serious structural cardiac abnormalities, 
+cardiomyopathy, serious arrhythmias, or other serious cardiac problems. 
+ Consideration should be given to not treating 
+adults with STRATTERA 
+with clinically significant cardiac abnormalities. 
+ Patients 
+who develop symptoms 
+such as exertional chest pain, unexplained syncope, 
+or other symptoms 
+suggestive of cardiac disease 
+during STRATTERA treatment should stop STRATTERA and undergo a 
+prompt cardiac evaluation.
+ Sudden Death and Pre-existing Structural Cardiac Abnormalities or Other Serious 
+Heart Problems 
+ Pediatric Patients 
+6 Years of Age and Older : Sudden death has been 
+reported in association with STRATTERA treatment at the recommended dosage in 
+pediatric patients 6 years of age and older with structural cardiac 
+abnormalities or other serious heart problems. 
+ Adults: Sudden deaths, 
+stroke, and myocardial infarction have been reported in STRATTERA-treated 
+adults at the recommended ADHD dosage. 
+Although the role of STRATTERA in these adult cases is also unknown, 
+adults have a greater 
+likelihood than pediatric patients of having serious structural cardiac 
+abnormalities, cardiomyopathy, serious arrhythmias, coronary artery disease, 
+ or other serious cardiac problems. 
+ 5.4 Increase in 
+Blood Pressure and Heart Rate 
+ Subsection title 
+revised 
+ Extensive changes; 
+please refer to label for complete information 
+ 5.5 New Psychotic or Manic Symptoms and Activation 
+of Mania 
+ Subsection title 
+revised 
+ Additions and/or 
+revisions underlined: 
+ If psychotic or manic 
+symptoms occur, consider 
+discontinuing STRATTERA. 
+ Psychotic 
+symptoms (e.g., hallucinations, delusional thinking) manic 
+symptoms ( e.g ., mania) 
+in patients without 
+a prior history of psychotic illness or mania can be caused by STRATTERA 
+at the recommended dosage .
+ 5.8 Hypersensitivity Reactions 
+ Subsection title 
+revised 
+ Additions and/or 
+revisions underlined: 
+ STRATTERA 
+is contraindicated in patients with known hypersensitivity reaction to atomoxetine or other constituents of STRATTERA. 
+ Although 
+uncommon, hypersensitivity reactions, including anaphylaxis , angioneurotic edema, urticaria, and rash, have been 
+reported in STRATTERA- treated patients .
+ 5.9 Effects on Urine Outflow 
+ Subsection title 
+revised 
+ Additions and/or 
+revisions underlined: 
+ A complaint of urinary retention or urinary hesitancy 
+should be considered potentially related to STRATTERA. 
+ In adult 
+ADHD controlled studies , the incidence of 
+urinary retention (1.7%, 9/540) and urinary hesitation (5.6%, 30/540) were increased among STRATTERA-treated patients 
+compared with placebo- treated patients (0%, 0/402; 0.5%, 
+2/402, respectively). Two STRATTERA-treated adult patients 
+and no placebo- treated patients discontinued from controlled clinical studies 
+because of urinary retention.
+ 5.10 
+Priapism 
+ Additions and/or 
+revisions underlined: 
+ Prompt medical 
+attention is required 
+in the event of suspected 
+priapism in STRATTERA-treated patients .
+ Rare postmarketing cases of priapism, defined as painful and nonpainful 
+penile erection lasting more than 4 hours, 
+have been reported for pediatric 
+and adult patients treated with STRATTERA. The erections resolved 
+in cases in which follow-up information was available, some 
+following discontinuation of STRATTERA.
+ 5.11 
+Effect on Growth in Pediatric Patients 
+ Subsection title 
+revised 
+ Extensive changes; 
+please refer to label for complete information 
+ 6
+ Adverse Reactions
+ 6.1 Clinical 
+Trials Experience 
+ Extensive changes; 
+please refer to label for complete information 
+ 6.2 Postmarketing 
+Experience 
+ Subsection title 
+revised 
+ Additions and/or 
+revisions underlined: 
+ The following adverse reactions have been identified 
+during post approval use of STRATTERA. Unless otherwise specified, these adverse reactions have occurred in adults and pediatric patients . Because 
+these reactions are reported 
+voluntarily from a population of uncertain size, it is not always 
+possible to reliably estimate their frequency or establish a causal relationship to drug exposure.
+ … 
+ Peripheral vascular effects: 
+Raynaud’s phenomenon. 
+ … 
+ Nervous system 
+disorders: Hypoaesthesia; paraesthesia in pediatric patients ; sensory disturbances; tics.
+ Seizures: 
+Seizures have been reported and included patients with pre-existing 
+seizure disorders, those with identified risk factors 
+for seizures, and patients with neither 
+a history of nor identified risk factors for seizures. The exact relationship between STRATTERA and 
+seizures is difficult to evaluate due to uncertainty about the background risk 
+of seizures in ADHD patients.
+ Skin and subcutaneous tissue 
+disorders: Alopecia, hyperhidrosis.
+ Urogenital system: 
+Male pelvic pain; urinary hesitation in pediatric patients ; urinary retention in pediatric patients .
+ 7
+ Drug Interactions
+ Extensive changes; 
+please refer to label for complete information 
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ Additions and/or 
+revisions underlined: 
+ Risk Summary 
+ Available 
+published studies with STRATTERA use in pregnant 
+women are insufficient to establish a drug-associated risk of major birth defects, miscarriage 
+or adverse maternal or fetal outcomes.
+ Some animal reproduction studies of 
+atomoxetine had adverse developmental outcomes. One of 3 studies in pregnant 
+rabbits dosed during organogenesis resulted in decreased live fetuses and an 
+increase in early resorptions, as well as slight increases in the incidences of 
+atypical origin of carotid artery and absent subclavian artery. These effects 
+were observed at plasma levels (AUC) 3 times and 0.4 times the human plasma levels 
+in other CYP2D6 metabolizer types (ultrarapid, normal , and intermediate) and poor metabolizers receiving the maximum 
+recommended human dose (MRHD), 
+respectively. In rats dosed prior to mating and during organogenesis a decrease 
+in fetal weight (female only) and an increase 
+in the incidence of incomplete ossification of the vertebral arch in fetuses 
+were observed at a dose approximately 
+5 times the MRHD on a mg/m2 basis. In one of 2 
+studies in which rats were dosed prior to mating through the periods of 
+organogenesis and lactation, decreased pup weight and decreased 
+pup survival were observed at doses corresponding to 5-6 times the MRHD on a mg/m2 basis. 
+No adverse fetal effects were seen in pregnant rats dosed during the 
+organogenesis period (see Data) .
+ … 
+ Animal Data: 
+ Pregnant rabbits were treated with up to 
+100 mg/kg/day of atomoxetine by gavage throughout the period of organogenesis. 
+At this dose, in 1 of 3 studies, a decrease in live fetuses and an increase in 
+early resorptions was observed. Slight increases in the incidences of atypical 
+origin of carotid artery and absent subclavian artery were observed. These 
+findings were observed at doses that caused slight maternal toxicity. The 
+no-effect dose for these findings was 30 mg/kg/day. The 100 mg/kg dose is approximately 
+23 times the MRHD on a mg/m2 basis; 
+plasma levels (AUC) of atomoxetine at this dose in rabbits 
+are estimated to be 3.3 times ( other CYP2D6 metabolizer types ) or 0.4 times ( CYP2D6 poor metabolizers) 
+those in humans receiving the MRHD.
+ 8.4 
+Pediatric Use 
+ Additions and/or 
+revisions underlined: 
+ The safety and effectiveness of STRATTERA for the treatment of ADHD have 
+been established in pediatric 
+patients 6 years of age and older . 
+Anyone considering the use of STRATTERA in a pediatric patient should balance the potential 
+risks with the clinical need [see Boxed 
+Warning and Warnings and Precautions (5.1, 5.3, 5.4, 5.10)] .
+ The atomoxetine pharmacokinetics in pediatric patients 
+6 years of age and older were similar to those in adults.
+ The safety and effectiveness of STRATTERA 
+in pediatric patients 
+less than 6 years of age have not been established. 
+ Juvenile Toxicity 
+ Animal Data 
+ … 
+ 8.5 
+Geriatric Use 
+ Additions and/or 
+revisions underlined: 
+ The safety, efficacy 
+and pharmacokinetics of STRATTERA in geriatric patients 
+have not been evaluated. Clinical studies of STRATTERA did not include sufficient numbers of 
+patients 65 years of age and older to determine whether they respond 
+differently from younger adult patients. 
+ 8.6 
+Patients with Hepatic Impairment 
+ Subsection title 
+revised 
+ Additions and/or revisions underlined: 
+ Compared 
+with patients with normal hepatic function atomoxetine exposure (AUC) was 
+ increased in patients with moderate 
+(Child- Pugh Class B) (2-fold 
+increase) and in patients with 
+severe hepatic impairment (Child-Pugh Class C) (4-fold increase). The recommended dosage 
+in patients with moderate or severe hepatic 
+ impairment is lower 
+than in patients with normal hepatic function [see Dosage and Administration (2.4) and Clinical Pharmacology (12.3)] .
+ 8.7 
+Use in Genomic Subgroups 
+ Newly 
+added subsection: 
+ The recommended titration interval (before increasing the STRATTERA dosage) 
+is longer in CYP2D6 poor metabolizers 
+than other CYP2D6 metabolizer types (ultrarapid, normal, and intermediate) [see Dosage and Administration (2.5)] .
+ Atomoxetine plasma concentrations were 
+higher in CYP2D6 poor metabolizers which may increase the risk of 
+STRATTERA-related adverse reactions. In pediatric and adult patients, the mean 
+heart rate was higher in CYP2D6 poor metabolizers compared to other CYP2D6 metabolizer types. In adult 
+patients, the mean change from baseline in diastolic 
+and systolic blood pressure was higher in CYP2D6 poor metabolizers compared 
+to other CYP2D6 
+metabolizer types [see 
+Warnings and Precautions (5.4), Clinical Pharmacology (12.3, 12.5)] .
+ The prevalence of CYP2D6 poor metabolizers is approximately 7% in White populations, 2% in Asian populations, and 2% in Black or African American 
+populations.
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ MEDICATION GUIDE 
+ Extensive 
+changes; please refer to label for complete information 
+ PATIENT COUNSELING INFORMATION 
+ Additions and/or revisions underlined: 
+ Advise the patient to read the FDA-approved patient 
+labeling (Medication Guide). Suicide Risk 
+ Patients, 
+their families, and their caregivers should be alerted about the need to monitor patients daily for the 
+emergence of anxiety, agitation, panic attacks, insomnia, irritability, 
+hostility, aggressiveness, impulsivity, akathisia (psychomotor restlessness), 
+hypomania, mania, other unusual changes in behavior, depression, and suicidal 
+ideation, especially early during STRATTERA treatment and when the dosage is 
+adjusted. Such symptoms should be reported to the patient’s health care 
+provider immediately [see Warnings 
+and Precautions (5.1)] .
+ Severe 
+Liver Injury 
+ Patients 
+initiating STRATTERA should 
+be cautioned that severe liver injury may develop. Patients 
+should be instructed to contact their healthcare provider immediately should they develop 
+pruritus, dark urine, jaundice, right upper quadrant tenderness, or unexplained 
+“flu-like” symptoms [see Warnings and 
+Precautions (5.2)] .
+ Serious 
+Cardiovascular Reactions 
+ Patients 
+who develop symptoms 
+such as exertional chest pain, unexplained syncope, 
+or other symptoms 
+suggestive of cardiac disease 
+during STRATTERA treatment should stop STRATTERA and contact a health care 
+provider [see Warnings and Precautions 
+(5.3)] . 
+ Increased 
+Blood Pressure or Heart Rate 
+ STRATTERA 
+can increase blood pressure and heart rate [see Warnings and Precautions (5.4)]. 
+ Emergence 
+of New Psychotic or Manic Symptoms and Activation of Mania 
+ Instruct patients 
+and their caregivers to look for signs of activation of mania/hypomania and psychosis [see Warnings 
+and Precautions (5.5)] .
+ … 
+ Sexual 
+Dysfunction 
+ Advise patients that STRATTERA may impair sexual 
+function. Advise patients 
+if they experience sexual dysfunction, they should contact their health care provider [see Adverse Reactions (6.1)]. 
+ … 
+ Somnolence 
+ The incidence of somnolence was higher in 
+STRATTERA-treated patients than placebo-treated patients [ see Adverse Reactions (6.1)]. Patients should 
+be instructed to use caution 
+when driving a car or operating hazardous 
+machinery until they are 
+reasonably certain that their performance is not affected by STRATTERA.
+ … 
+ 01/06/2022 (SUPPL-50) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ 5.5 Emergence of New Psychotic or Manic Symptoms 
+ Additions and/or 
+revisions underlined: 
+ Psychotic or manic symptoms (e.g., hallucinations, 
+delusional thinking, or mania) in patients without a prior history of 
+psychotic illness or mania can be caused by STRATTERA at usual doses. If 
+such symptoms occur, consider discontinuing STRATTERA .
+ 5.6 Screening Patients for Bipolar Disorder 
+ Additions and/or 
+revisions underlined: 
+ Patients 
+with bipolar disorder or risk factors for bipolar disorder may 
+be at increased risk of developing mania or mixed episodes during treatment 
+with STRATTERA. It may not be possible to determine whether a manic or mixed 
+episode that appears during treatment with STRATTERA is due to an adverse reaction 
+to STRATTERA or a patient’s underlying bipolar disorder. Before initiating 
+treatment with STRATTERA, patients should be adequately screened for risk 
+ factors for bipolar disorder such as a personal or family 
+history of mania and depression.
+ 5.7 Aggressive Behavior or Hostility 
+ Additions and/or 
+revisions underlined: 
+ Patients 
+beginning treatment with STRATTERA should be monitored for the 
+appearance or worsening of aggressive behavior or hostility. There is evidence 
+that STRATTERA may cause the emergence or worsening of aggressive behavior 
+or hostility. ADHD and other mental illnesses can be associated with 
+irritability, which can make it difficult to determine if the drug or the 
+underlying psychiatric condition is causing the emergence or worsening of aggressive 
+behavior or hostility in specific patients. If such symptoms occur during 
+treatment, consider a possible causal role of STRATTERA .
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ PATIENT COUNSELING INFORMATION 
+ Additions and/or 
+revisions underlined: 
+ Advise 
+the patient to read the FDA-approved patient labeling (Medication Guide).
+ Suicide 
+Risk 
+ Patients, 
+their families, and their caregivers should be encouraged to be alert to the 
+emergence of anxiety, agitation, panic attacks, insomnia, irritability, 
+hostility, aggressiveness, impulsivity, akathisia (psychomotor restlessness), 
+hypomania, mania, other unusual changes in behavior, depression, and suicidal 
+ideation, especially early during STRATTERA treatment and when the dose is 
+adjusted. Families and caregivers of patients should be advised to observe for 
+the emergence of such symptoms on a day-to-day basis, since changes may be 
+abrupt. Such symptoms should be reported to the patient’s prescriber or health 
+professional, especially if they are severe, abrupt in onset, or were not part 
+of the patient’s presenting symptoms. Symptoms such as these may be associated 
+with an increased risk for suicidal thinking and behavior and indicate a need 
+for very close monitoring and possibly changes in the medication [see Warnings and Precautions (5.1)] .
+ Severe 
+Liver Injury 
+ Patients 
+initiating STRATTERA should be cautioned that severe liver injury may develop. 
+Patients should be instructed to contact their healthcare provider 
+immediately should they develop pruritus, dark urine, jaundice, right upper 
+quadrant tenderness, or unexplained “flu-like” symptoms [see Warnings and Precautions (5.2)] .
+ Screening 
+Patients for Bipolar Disorder 
+ Instruct 
+patients and their caregivers to look for signs of activation of 
+mania/hypomania [see Warnings and 
+Precautions (5.6)] . 
+ Aggression 
+or Hostility 
+ Instruct 
+patients and 
+their caregivers to contact their healthcare provider as soon as 
+possible should they notice an increase in aggression or hostility [see Warnings and Precautions (5.7)] .
+ Priapism 
+ Rare 
+postmarketing cases of priapism, defined as painful and nonpainful penile 
+erection lasting more than 4 hours, have been reported for pediatric and adult 
+patients treated with STRATTERA. The parents or guardians of pediatric patients 
+taking STRATTERA and adult patients taking STRATTERA should be instructed that 
+priapism requires prompt medical attention [see 
+Warnings and Precautions (5.10)] .
+ Ocular 
+Irritant 
+ STRATTERA 
+is an ocular irritant. STRATTERA capsules are not intended to be opened. In the 
+event of capsule content coming in contact with the eye, the affected eye 
+should be flushed immediately with water, and medical advice obtained. Hands 
+and any potentially contaminated surfaces should be washed as soon as possible.
+ Drug-Drug 
+Interaction 
+ Patients 
+should be instructed to consult a healthcare provider if they are taking 
+or plan to take any prescription or over-the-counter medicines, dietary 
+supplements, or herbal remedies.
+ Pregnancy 
+Registry 
+ Advise 
+patients that there is a pregnancy registry that monitors pregnancy outcomes in 
+women exposed to atomoxetine during pregnancy [see Use in Specific Populations (8.1)]. 
+ Food 
+ Patients 
+may take STRATTERA with or without food.
+ Missed 
+Dose 
+ If 
+patients miss a dose, they should be instructed to take it as soon as possible, 
+but should not take more than the prescribed total daily amount of STRATTERA in 
+any 24-hour period.
+ Interference 
+with Psychomotor Performance 
+ Patients 
+should be instructed to use caution when driving a car or operating hazardous 
+machinery until they are reasonably certain that their performance is not 
+affected by atomoxetine.
+ 02/25/2020 (SUPPL-49) 
+ Approved Drug Label (PDF) 
+ 8
+ Use in Specific Populations
+ 8.1 Pregnancy 
+ (PLLR conversion, 
+please refer to label for complete information) 
+ 8.2 Lactation 
+ (PLLR conversion) 
+ Risk 
+Summary 
+ There 
+are no data on the presence of atomoxetine or its metabolite in human milk, the 
+effects on the breastfed child, or the effects on milk production. Atomoxetine 
+is present in animal milk. When a drug is present in animal milk, it is likely 
+that the drug will be present in human milk.
+ The 
+developmental and health benefits of breastfeeding should be considered along 
+with the mother’s clinical need for STRATTERA and any potential adverse effects 
+on the breastfed child from STRATTERA or from the underlying maternal condition.
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ MEDICATION GUIDE 
+ (additions 
+underlined) 
+ … 
+ STRATTERA may not be right for you or your child. Before 
+starting STRATTERA tell your doctor or your child’s doctor about all health conditions (or a family 
+history of) including: 
+ … 
+ are pregnant or plan to become pregnant. It is not 
+known if STRATTERA will harm your unborn baby. Talk to your doctor if you 
+ are pregnant or plan to become pregnant. 
+ There is a pregnancy registry for females who are 
+exposed to ADHD medications, including STRATTERA, during pregnancy. The purpose 
+of the registry is to collect information about the health of females exposed 
+to STRATTERA and their baby. If you or your child becomes pregnant during 
+treatment with STRATTERA, talk to your healthcare provider about registering 
+with the National Pregnancy Registry of ADHD Medications at 1-866-961-2388 or visit 
+online at https://womensmentalhealth.org/adhdmedications/ .
+ are breastfeeding or plan to breastfeed. 
+It is not known if STRATTERA passes into your breast milk. Talk to your doctor 
+about the best way to feed your baby if you take STRATTERA. 
+ … 
+ PATIENT COUNSELING INFORMATION 
+ (additions 
+underlined) 
+ … 
+ Pregnancy 
+ Registry 
+ Advise 
+patients that there is a pregnancy registry that monitors pregnancy outcomes in 
+women exposed to atomoxetine during pregnancy. 
+ 05/19/2017 (SUPPL-48) 
+ Approved Drug Label (PDF) 
+ 6
+ Adverse Reactions
+ 6.2 Postmarketing Spontaneous Reports 
+ (Additions and/or revisions 
+are underlined) 
+ Skin and subcutaneous 
+tissue disorders — Alopecia, hyperhidrosis.
+ 17 PCI/PI/MG (Patient Counseling Information/Patient Information/Medication Guide)
+ MEDICATION GUIDE STRATTERA® (Stra-TAIR-a) (atomoxetine) Capsules 
+ (Medication Guide added; 
+please refer to label) 
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

@@ -1,0 +1,205 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ LIORESAL (NDA-020075) 
+ ( BACLOFEN )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ Expand all 
+ 01/16/2019 (SUPPL-37) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ WARNINGS 
+ (Additions and/or revisions are underlined) 
+ Overinfusion : Delivery 
+of more drug volume than the programmed rate (overinfusion) can result in unexpected 
+overdose, or withdrawal caused by early emptying of the pump reservoir. Refer to 
+the manufacturer's pump manual and instructions for refilling the reservoir. 
+ 09/30/2016 (SUPPL-32) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ PRECAUTIONS (addition underlined) 
+ Pr e cautions in special patient populations:… No increase in tumors was seen in rats receiving baclofen orally for two years. Adequate genotoxicity assays of baclofen have not been performed.
+ P REGNANCY 
+ There are no adequate and well-controlled studies in pregnant women. In 
+animal studies, baclofen had adverse effects on embryofetal development when administered orally to pregnant rats. LIORESAL INTRATHECAL should be used during pregnancy only if the potential benefit justifies the potential risk 
+to the fetus.
+ B aclofen given orally increased the incidence of fetal structural abnormalities (omphaloceles) in rats. Reductions in food intake and body weight gain were observed in the dams. Fetal structural abnormalities 
+were not observed in mice or rabbits. 
+ WARNINGS (addition underlined) 
+ W ithdrawal:… All patients receiving intrathecal baclofen therapy are potentially at risk for withdrawal. Early symptoms 
+of baclofen withdrawal may include return of baseline spasticity, pruritus, hypotension, and paresthesias. 
+  Priapism may develop or recur if treatment with intrathecal baclofen is interrupted. 
+ 6
+ Adverse Reactions
+ (addition underlined)
+ S pasticity of Spinal Cord Origin – Clinical Studies: 
+ Commonly Observed in Patients with Spasticity of Spinal Origin — In pre- and post- marketing clinical trials, the most commonly observed adverse events associated with use of LIORESAL
+ INTRATHECAL (baclofen injection) which were not seen at an equivalent incidence among placebo- 
+treated patients were: somnolence, dizziness, nausea, hypotension, headache, convulsions and hypotonia.
+ A ss ociated with Discontinuation of Treatment — 8/474 patients with spasticity of spinal cord origin
+ r eceiving long term infusion of LIORESAL INTRATHECAL in pre- and post- marketing clinical studies in 
+the U. S . discontinued treatment due to adverse events. These include: pump pocket infections (3), 
+meningitis (2), wound dehiscence (1), gynecological fibroids (1) and pump overpressurization (1) with 
+unknown, if any, sequela. Eleven patients who developed coma secondary to overdose had their treatment temporarily suspended, but all were subsequently re-started 
+and were not, therefore, considered to be true discontinuations.
+ Postmarketing Experience: (subsection added) 
+ T he following adverse events have been reported during post-approval use of LIORESAL INTRATHECAL. Because these events are reported voluntarily from a population of uncertain size, it is 
+not 
+possible to reliably estimate their frequency. 
+ M usculoskeletal: T he onset of scoliosis or 
+worsening of a pre-existing scoliosis has been reported. 
+ Urogenital: Sexual dysfunction in men and women, including decreased libido and orgasm dysfunction, have been reported. Erectile dysfunction in men has also been reported. Priapism has been reported following baclofen withdrawal. 
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 

@@ -1,0 +1,243 @@
+
+ Drug Safety-related Labeling Changes (SrLC) 
+ Skip to main content 
+ Skip to FDA Search 
+ Skip to footer links 
+ An official website of the United States government 
+ Here's how you know 
+ The .gov means it's official. 
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you're on a federal government site.
+ The site is secure. 
+ The https:// ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely.
+ U.S. Food and Drug Administration
+ Search 
+ Menu 
+ Search FDA 
+ Submit search 
+ Featured
+ Contact FDA 
+ FDA Guidance Documents 
+ Recalls, Market Withdrawals and Safety Alerts 
+ Press Announcements 
+ Warning Letters 
+ Advisory Committees 
+ En Español 
+ Products
+ Food 
+ Drugs 
+ Medical Devices 
+ Radiation-Emitting Products 
+ Vaccines, Blood, and Biologics 
+ Animal and Veterinary 
+ Cosmetics 
+ Tobacco Products 
+ Topics
+ About FDA 
+ Combination Products 
+ Regulatory Information 
+ Safety 
+ Emergency Preparedness 
+ International Programs 
+ News and Events 
+ Training and Continuing Education 
+ Inspections and Compliance 
+ Science and Research 
+ Information For
+ Consumers 
+ Patients 
+ Industry 
+ Health Professionals 
+ Federal, State and Local Officials 
+ Home 
+ Drug Databases 
+ Drug Safety-related Labeling Changes 
+ Drug Safety-related Labeling Changes (SrLC)
+ Share 
+ Tweet 
+ Linkedin 
+ Email 
+ Print 
+ Get Email Alerts | 
+ Guide 
+ × 
+ Drug Safety-related Labeling Changes (SrLC) Database
+ ANDA 
+ Abbreviated New Drug Application 
+ BLA 
+ Biologics License Application 
+ CDER 
+ Center for Drug Evaluation and Research 
+ MG 
+ Medication Guide 
+ NDA 
+ New Drug Application 
+ PCI 
+ Patient Counseling Information 
+ PI 
+ Patient Information 
+ PLR 
+ Physician Labeling Rule 
+ PLLR 
+ Pregnancy and Lactation Labeling Rule 
+ Italics 
+ For the most part, italics indicate an FDA comment such as:
+ Additions and/or revisions underlined 
+ These italics usually appear at the beginning of the section.
+ In some cases, italics may be an inherent part of the label, and will most often appear in the body of the section.
+ Underlines 
+ Any text that is underlined indicates text that has been added or revised. There are exceptions where underlining occurs in a section subtitle or heading. This is the case when there is just one word underlined in the body of the text. 
+ Sections
+ BW 
+ Box Warning 
+ WP 
+ Warnings and Precautions all in one section (PLR-format)
+ Warnings as one section (pre-PLR format)
+ Precautions as one section (pre-PLR format)
+ AR 
+ Adverse Reactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ DI 
+ Drug Interactions 
+(in pre-PLR format, this may be a subheading under precautions). 
+ USP 
+ Use in Specific Populations
+ (Inclusive on one or more of the following: Pregnancy; Lactation (PLLR- format); Nursing Mothers (pre-PLLR format); Females and Males of Reproductive Potential (PLLR format only); Pediatric Use, Geriatric Use, Renal Impairment, Hepatic Impairment, Sex, Race (these last six may be a subheading of precautions if label in pre-PLLR format.
+ PCI/PI/MG 
+ Patient Counseling Information (PLR format only) - summarizes the information that a health care provider should convey to a patient (or caregiver when applicable) when a counseling discussion is taking place (e.g., a physician prescribing a drug during an office visit, a nurse providing discharge instructions at a hospital, or a pharmacist conveying information at a pharmacy).
+ Patient Information - FDA approved patient labeling.
+ Medication Guide - paper handouts that come with many prescription medicines. The guides address issues that are specific to particular drugs and drug classes, and they contain FDA-approved information that can help patients avoid serious adverse events.
+ Only NDAs and CDER regulated BLAs are included in this database. ANDAs are not included.
+ Applications that remain active, even if the product has been discontinued, undergo safety-related labeling changes.
+ Close 
+ PEDIAPRED (NDA-019157) 
+ ( PREDNISOLONE SODIUM PHOSPHATE )
+ Safety-related Labeling Changes Approved by FDA Center for Drug Evaluation and Research (CDER)
+ Download Data 
+ 06/05/2024 (SUPPL-25) 
+ Approved Drug Label (PDF) 
+ 5
+ Warnings and Precautions
+ WARNINGS 
+ Additions and/or 
+revisions underlined: 
+ Immunosuppression 
+and Increased Risk of Infection 
+ Corticosteroids, 
+including PEDIAPRED , 
+suppress the immune system and increase the risk of infection with any 
+pathogen, including viral, bacterial, fungal, protozoan, or helminthic pathogens. 
+Corticosteroids can: 
+ Reduce resistance to new infections 
+ Exacerbate existing infections 
+ Increase the risk of disseminated infections 
+ Increase the risk of reactivation or exacerbation of 
+latent infections 
+ Mask some signs of infection 
+ Corticosteroid-associated 
+infections can be mild but can be severe, and, with increasing doses of 
+corticosteroids, the and at times fatal. The rate of occurrence of infectious 
+complications increases. Corticosteroids may also mask some signs of infection 
+after it has already started with increasing corticosteroid dosages. 
+ Monitor 
+for the development of infection and consider PEDIAPRED withdrawal or dosage 
+reduction as needed. 
+ Tuberculosis 
+ If 
+PEDIAPRED is used to treat a condition in patients with latent tuberculosis or 
+tuberculin reactivity, reactivation of the disease may occur. Closely monitor 
+such patients for reactivation. During prolonged PEDIAPRED therapy, patients 
+with latent tuberculosis or tuberculin reactivity should receive 
+chemoprophylaxis. 
+ Varicella 
+Zoster and Measles Viral Infections 
+ Varicella and measles can have 
+a serious or even fatal course in non-immune patients taking corticosteroids, including 
+PEDIAPRED . In corticosteroid-treated patients who have not had these 
+diseases or are non-immune , particular care should be taken to avoid exposure 
+ to varicella and measles :
+ If a PEDIAPRED-treated patient is exposed to varicella , 
+prophylaxis with varicella zoster immune globulin (VZIG) may be indicated. If 
+varicella develops, treatment with antiviral agents may be considered .
+ If a PEDIAPRED-treated patient is exposed to 
+measles, prophylaxis with immunoglobulin (IG) may be indicated.
+ Hepatitis B Virus Reactivation 
+ Hepatitis B virus reactivation can occur in patients who are hepatitis 
+B carriers treated with immunosuppressive dosages of corticosteroids, including 
+PEDIAPRED. Reactivation can also occur infrequently in corticosteroid-treated 
+patients who appear to have resolved hepatitis B infection. 
+ Screen patients for hepatitis B infection before initiating 
+immunosuppressive (e.g., prolonged) treatment with PEDIAPRED. For patients who 
+show evidence of hepatitis B infection, recommend consultation with physicians 
+with expertise in managing hepatitis B regarding monitoring and consideration 
+for hepatitis B antiviral therapy. 
+ Fungal Infections 
+ Corticosteroids, including PEDIAPRED, may exacerbate systemic fungal 
+infections; therefore, avoid PEDIAPRED use in the presence of such infections 
+unless PEDIAPRED is needed to control drug reactions. For patients on chronic 
+PEDIAPRED therapy who develop systemic fungal infections, PEDIAPRED withdrawal 
+or dosage reduction is recommended. 
+ Amebiasis 
+ Corticosteroids, including PEDIAPRED, may activate latent amebiasis. 
+Therefore, it is recommended that latent amebiasis or active amebiasis be ruled 
+out before initiating PEDIAPRED in patients who have spent time in the tropics 
+or patients with unexplained diarrhea. 
+ Strongyloides 
+Infestation 
+ Corticosteroids, including PEDIAPRED, should be 
+used with great care in patients with known or suspected Strongyloides 
+(threadworm) infestation. In such patients, corticosteroid-induced 
+immunosuppression may lead to Strongyloides hyperinfection and dissemination 
+with widespread larval migration, often accompanied by severe enterocolitis and 
+potentially fatal gram-negative septicemia.
+ Cerebral Malaria 
+ Avoid corticosteroids, including PEDIAPRED, in patients with cerebral 
+malaria. 
+ … 
+ Kaposi’s Sarcoma 
+ Kaposi’s sarcoma has been reported to occur in 
+patients receiving corticosteroid therapy, most often for chronic conditions. 
+Discontinuation of corticosteroids may result in clinical improvement of 
+Kaposi’s sarcoma. 
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
+ Questions related to the drug data in these files should be directed to the Center for 
+Drug Evaluation and Research, Division of Drug Information
+ druginfo@fda.hhs.gov .
+ Footer Links
+ FDA Archive 
+ About FDA 
+ Accessibility 
+ Visitor Information 
+ Website Policies / Privacy 
+ No FEAR Act 
+ Vulnerability Disclosure Policy 
+ FOIA 
+ HHS.gov 
+ USA.gov 
+ Contact FDA 
+ Follow FDA on Facebook 
+ Follow FDA on Twitter 
+ View FDA videos on YouTube 
+ Subscribe to FDA RSS feeds 
+ FDA Homepage 
+ Contact Number 
+ 1-888-INFO-FDA (1-888-463-6332)
+ Back to Top 
