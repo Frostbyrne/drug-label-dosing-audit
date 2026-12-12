@@ -1,0 +1,7 @@
+[
+{"id":"dapa-ci30","appls":["NDA202293"],"from":"2014","cur":"eGFR less than 25","sup":"Severe renal impairment \\(eGFR less than 30","setids":["72ad22ae-efe6-4cd6-a302-98aaee423d69","3aba33aa-f8c6-4b10-85c8-dfa14578d07c"]},
+{"id":"dapa-45","appls":["NDA202293"],"from":"2014","cur":"eGFR (?:less than|<) ?45[^.]{0,80}not recommended|not recommended[^.]{0,80}eGFR (?:less than|<) ?45","sup":"eGFR (?:less than|<) ?60[^.]{0,80}(?:not recommended|should not be initiated)|(?:not recommended|should not be initiated)[^.]{0,80}eGFR (?:less than|<) ?60","setids":["72ad22ae-efe6-4cd6-a302-98aaee423d69"]},
+{"id":"ezetimibe-1b","appls":[],"cur":"contraindicated in patients for whom a statin","sup":"with a statin is contraindicated in patients with active liver disease","setids":["174e45e0-45bb-48b7-9e60-8f6cfc1d22bb:1","174e45e0-45bb-48b7-9e60-8f6cfc1d22bb:2","174e45e0-45bb-48b7-9e60-8f6cfc1d22bb:4","174e45e0-45bb-48b7-9e60-8f6cfc1d22bb"]},
+{"id":"tiz","appls":["NDA020397"],"from":"2015","cur":"(?:use with|taking) strong CYP1A2 inhibitors","sup":"potent inhibitors of CYP1A2","setids":["60c27d35-7349-4fc6-86ad-70fffdbe3e08","043d9e51-bfa2-4add-9058-5ece332f7e99"]},
+{"id":"eene-breast2","appls":["NDA017354","NDA017875"],"from":"2010","cur":"Current diagnosis of,? or history of,? breast cancer","sup":"(?:known or suspected )?carcinoma of the breast","setids":[]}
+]

@@ -17,3 +17,16 @@
 5. **Classification, headline rule (≥ 2 years after the change), MIXED handling and guards:** unchanged from PROTOCOL §3–4. The 2-year threshold is measured from the change approval date to the snapshot date.
 6. **Verification:** PROTOCOL §4 per drug, plus a pooled seeded random sample of 200 Stage 2 STALE labels hand-checked against the rendered DailyMed PDF. The pooled precision and its 95% CI are published, and the headline is reported as N with that precision. A drug below 90% sample precision is excluded from the headline, and its exclusion is listed.
 7. **Every named label** (paper, site, outreach) is hand-verified against the PDF, without exception.
+
+## A2, 2026-12-12: rulings on change materiality (made before any current-label classification)
+
+These rulings were prompted by the ranks 51–100 screen and apply to all slices and to Stage 2.
+1. **Relaxations are excluded from the headline.** A change that makes the label *less* restrictive (e.g. a contraindication removed or narrowed: pravastatin 2022, ezetimibe 2023, dapagliflozin 2021 eGFR < 30) cannot make a stale label unsafe. Stale labels for relaxations are counted and reported in a separate "over-restrictive" table.
+2. **Headline tier (H) = material tightening.** The change adds or tightens a dose limit, renal or hepatic adjustment, contraindication, or boxed-warning content that a prescriber would act on (e.g. citalopram 40 mg / 20 mg caps; zolpidem dose for women; benzodiazepine–opioid co-use box; NSAID box content; aliskiren and neprilysin-inhibitor contraindications).
+3. **Secondary tier (S) = borderline materiality, reported but not in the headline N:**
+   - boxed warnings that were mainly restructured or retitled with little new restriction (e.g. the 2023 opioid box);
+   - section renames whose scope change is modest (the "USE IN PREGNANCY" → "FETAL TOXICITY" box);
+   - changes approved within 2 years + 60 days of the snapshot (e.g. tizanidine 2024-11-22).
+4. **Excluded entirely:** pure PLR reformatting, terminology-only edits, and retitles whose old text already carried the same instruction (valsartan/olmesartan 2012 box retitles).
+5. **Tier assignment** is recorded per change in `expand/drugs.csv` (column `tier`: H, S, RELAX or EXCLUDED, with a reason) and committed before classification. When the tier is disputed, a second agent that did not build the marker reviews it, and the more conservative tier wins.
+6. **Coverage note:** the SrLC database covers 2016 onward and NDA-held references only. Changes from 2012 to 2015 are taken from Drugs@FDA labeling-supplement letters and Drug Safety Communications. Drugs whose reference is an ANDA are screened against their RS label history. Any "no qualifying change" result is labelled with the window it actually covers.

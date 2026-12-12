@@ -1,0 +1,44 @@
+oxycodone	264	3
+estradiol	692	7
+glipizide	196	2
+zolpidem	173	2
+lamotrigine	152	2
+alprazolam	159	2
+citalopram	160	2
+pregabalin	286	3
+clonazepam	148	2
+azithromycin	268	3
+pravastatin	152	2
+valsartan	227	3
+ezetimibe	61	1
+diclofenac	632	7
+norethindrone and ethinyl estradiol	137	2
+propranolol	198	2
+latanoprost	34	1
+atenolol	190	2
+lisdexamfetamine	33	1
+doxycycline	392	4
+amoxicillin and clavulanate potassium	274	3
+lisinopril and hydrochlorothiazide	107	2
+lorazepam	173	2
+fluticasone propionate and salmeterol	39	1
+celecoxib	204	3
+finasteride	96	1
+quetiapine	213	3
+clonidine	193	2
+aripiprazole	160	2
+cephalexin	261	3
+alendronate	49	1
+topiramate	241	3
+tizanidine	168	2
+dapagliflozin	49	1
+oxycodone and acetaminophen	126	2
+losartan potassium and hydrochlorothiazide	101	2
+olmesartan	162	2
+testosterone	158	2
+amitriptyline	198	2
+folic acid	432	5
+rivaroxaban	29	1
+fenofibrate	161	2
+triamcinolone	378	4
+paroxetine	146	2

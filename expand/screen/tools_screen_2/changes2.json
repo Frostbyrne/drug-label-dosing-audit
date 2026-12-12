@@ -1,0 +1,9 @@
+[
+{"id":"zolpidem-2","appls":["NDA019908"],"from":"2013","cur":"severe hepatic impairment","setids":["747949c5-2c91-4909-8a07-71b6826f8e97"]},
+{"id":"nsaid-2016b","appls":["NDA020998","NDA019201","NDA020142"],"from":"2008","cur":"(?:may|can) occur early in (?:the )?treatment","sup":"This risk may increase with duration of use","setids":["2d6675e4-5859-4be2-8037-a20ce9f707aa"]},
+{"id":"arb-fetal2","appls":["NDA021283","NDA021286","NDA020387","NDA019888"],"from":"2009","cur":"WARNING:?\\s*FETAL TOXICITY","sup":"WARNING:?\\s*(?:AVOID )?USE IN PREGNANCY|^.{0,3000}USE IN PREGNANCY When used in pregnancy","setids":["5ddba454-f3e6-43c2-a7a6-58365d297213","dc3f1fd4-5578-4c5d-be7b-12e3f8f3e7df","4116ccde-2e23-45f4-b12f-6337df877744","0d3a966f-f937-05a8-a90f-5aa52ebbd613"]},
+{"id":"ezetimibe-1","appls":["NDA021445"],"from":"2008","cur":"contraindicated in patients for whom a statin","sup":"(?:combination|coadministered|used) with a statin[^.]{0,60}contraindicated in patients with active liver disease|active liver disease or unexplained persistent elevations","setids":["174e45e0-45bb-48b7-9e60-8f6cfc1d22bb"]},
+{"id":"tizanidine-1","appls":["NDA020397"],"from":"2015","cur":"strong CYP1A2 inhibitors","sup":"potent inhibitors of CYP1A2","setids":["60c27d35-7349-4fc6-86ad-70fffdbe3e08","043d9e51-bfa2-4add-9058-5ece332f7e99"]},
+{"id":"eene-hcv","appls":["NDA017354","NDA017875"],"from":"2010","cur":"ombitasvir","setids":[]},
+{"id":"eene-breast","appls":["NDA017354","NDA017875"],"from":"2010","cur":"history of,? breast cancer","sup":"(?:known or suspected )?carcinoma of the breast","setids":[]}
+]
