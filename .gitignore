@@ -5,3 +5,6 @@ __pycache__/
 targets/cache/
 expand/cache/
 expand/screen/**/*.lock
+expand/screen/**/fda_apps.json
+expand/screen/**/*.gov
+expand/screen/**/__pycache__/
