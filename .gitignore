@@ -4,3 +4,4 @@ __pycache__/
 *.jsonl.gz
 targets/cache/
 expand/cache/
+expand/screen/**/*.lock
