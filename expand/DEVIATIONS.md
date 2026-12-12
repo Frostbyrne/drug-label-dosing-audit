@@ -38,3 +38,7 @@ These rulings were prompted by the ranks 51–100 screen and apply to all slices
 - **Tamsulosin:** **S**. "Should not be used" is not a formal contraindication.
 - **Hydrocodone/APAP:** has no NDA RLD in the Orange Book. Under PROTOCOL §1.1 the reference standard (ANDA) is used, because no RLD is marketed. Accepted.
 - **Bracketed change dates** (tamsulosin-1, ondansetron-1): lag is computed from the *later* bracket bound, which is conservative.
+
+## A4, 2026-12-12: lisdexamfetamine tier
+- **lisdexamfetamine-1 (2023 stimulant box): S**, consistent with dexmethylphenidate-1, amphetamine-1 and methylphenidate-1 from the same class rewrite. The old box already carried the abuse and dependence warning and the pre-prescribing assessment.
+- **Stage 1 has no lower date bound** (PROTOCOL §1.2), so the 2011 changes azithromycin-1 and paroxetine-1 are included in Stage 1. Stage 2's change universe starts 2012-01-01 (A1.1).

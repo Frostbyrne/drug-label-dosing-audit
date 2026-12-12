@@ -1,6 +1,6 @@
 # Screening notes: ranks 51–100 (screen_2)
 
-Screened 2026-12-10/12. Nothing was committed, pushed or sent. Cache: `expand/cache/screen_2/` (PDF text in `txt/`). Rate limits held: DailyMed ≤0.5 req/s and openFDA ≤1 req/s, through a per-host lock; accessdata.fda.gov ~1 req/s.
+Screened 2026-12-10/12; A2 tiers and the 2012–2015 window check added 2026-12-12. Nothing was committed, pushed or sent. Cache: `expand/cache/screen_2/` (PDF text in `txt/`). Rate limits held: DailyMed ≤0.5 req/s and openFDA ≤1 req/s, through a per-host lock; accessdata.fda.gov ~1 req/s.
 
 ## Method
 - **Eligibility, RLD/RS, supplements:** openFDA `drugsfda` (search on `products.active_ingredients.name`, the ingredient set matched exactly, `reference_drug` / `reference_standard` flags, `submissions[].application_docs` label URLs).
@@ -118,6 +118,77 @@ Screened 2026-12-10/12. Nothing was committed, pushed or sent. Cache: `expand/ca
 
 ### Rivaroxaban (96): NOT MARKABLE
 The 2019-11-15 renal change (S-027: DVT/PE with CrCl <30 moved from "avoid" to permitted) is indication-specific. Generic ANDAs (mostly 2.5 mg, from 2025) carve out indications, so no validated marker was attempted.
+
+## A2 tiers (DEVIATIONS.md A2, committed af1fbed)
+
+Every change row in the CSV now has `tier` and `tier_reason`. A `screen_window` column gives the window each row actually covers.
+
+**Tier counts:** 24 H, 7 S, 4 RELAX, 5 EXCLUDED (40 change rows).
+
+- **H (headline, 24):**
+  - oxycodone-1
+  - zolpidem-1, -2, -3
+  - alprazolam/clonazepam/lorazepam -1 and -2
+  - citalopram-1, -2, -3 (new)
+  - valsartan-1, olmesartan-1, losartanhctz-1
+  - lisinoprilhctz-2 (NOT MARKABLE) and lisinoprilhctz-3
+  - diclofenac-1, celecoxib-1
+  - eene-1, eene-2
+  - azithromycin-1 (new), paroxetine-1 (new)
+  - Markable H changes: 23.
+- **S (7):**
+  - oxycodone-2 and oxyapap-1 (2023 opioid box restructure)
+  - lisdexamfetamine-1: the 2023 stimulant box was mainly reworded. "Abuse/dependence" and the pre-prescribing risk assessment were already in the box, so I took the conservative tier. Reviewer may upgrade.
+  - lisinoprilhctz-1 and losartanhctz-2 (USE IN PREGNANCY → FETAL TOXICITY)
+  - tizanidine-1 (approved 2024-11-22, within 2 years + 60 days of the snapshot; also largely terminology)
+  - quetiapine-1 (new): a hypersensitivity-only contraindication replaced "None known".
+- **RELAX (4):** pravastatin-1, ezetimibe-1, dapagliflozin-1, rivaroxaban-1 (also NOT MARKABLE).
+- **EXCLUDED (5), each listed as its own row:**
+  - valsartan-x1 (2012-01-18) and olmesartan-x1 (2012-03-29): fetal box retitles whose old text already said discontinue.
+  - quetiapine-x1 (2013-10-29): box subtitle terminology only.
+  - citalopram-x1 (2022) and paroxetine-x1 (2021): PLR reformatting.
+
+## A2 window check, 2012–2015
+
+**Method.** For each no-change drug I listed the RLD's Drugs@FDA label PDFs. Where the reference is an ANDA without PDFs, I used the RS DailyMed archives instead.
+- The sequence was: last label before 2012, every 2012–2015 label, and the first label after 2015.
+- Each consecutive pair was compared on three things (`/tmp/s2tools/focus.py`):
+  - CONTRAINDICATIONS text (similarity < 0.9 flagged);
+  - boxed-warning titles;
+  - new sentences mentioning renal or hepatic function together with dose, contraindication or avoid wording.
+- Every flag was read by hand, and candidates were confirmed by a regex across all versions.
+- Text came from `pdftotext` in reading order (cache `txt2/`; PDFs not kept).
+
+**New qualifying changes found and validated:**
+- **azithromycin-1 (2011-01-28, Zithromax NDA050711 S-031), H.** New contraindication: "Patients with a history of cholestatic jaundice/hepatic dysfunction associated with prior use of azithromycin."
+  - Absent in S24 (2009) and S30 (2010-08); present in S31 onward and in current Pfizer DailyMed db52b91e v49.
+  - This one falls just before the 2012 window. It was caught by the baseline pair.
+- **paroxetine-1 (2011-03-21, Paxil S-062/065/069), H.**
+  - Pre (S63, 2010-10): no linezolid or methylene blue text.
+  - Post: "… monoamine oxidase inhibitors (MAOIs), including linezolid (an antibiotic which is a reversible non-selective MAOI) and methylthioninium chloride (methylene blue) … is contraindicated".
+  - Reworded on 2012-12-18 (S-067): "Starting PAXIL in a patient who is being treated with MAOIs such as linezolid or intravenous methylene blue is also contraindicated".
+  - Current Apotex Paxil ef3b5cbe: "MAOIs (including the MAOIs linezolid and intravenous methylene blue)".
+- **citalopram-3 (2012-12-03, Celexa S-043), H.** Found while checking the same class change.
+  - Post: "Starting Celexa in a patient who is being treated with MAOIs such as linezolid or intravenous methylene blue is also contraindicated".
+  - Absent in S35–S42; present in S43 onward and in current DailyMed v40.
+- **quetiapine-1 (2013-04-30, Seroquel S-053/057/058/059), S.**
+  - Pre (S54, 2011-07): "CONTRAINDICATIONS None known".
+  - Post: "4 CONTRAINDICATIONS Hypersensitivity to quetiapine or to any excipients in the SEROQUEL formulation. Anaphylactic reactions have been reported".
+  - SUPERSEDED marker: `CONTRAINDICATIONS\s*None known`.
+
+**Checked and not qualifying:**
+- Augmentin 2013 PLR conversion: the GFR <30 / no 875-mg rule and the cholestatic-jaundice contraindication were present before and after.
+- Tenormin 2012: the renal maximum-dose table was unchanged.
+- Fosamax 2012: the aspiration contraindication was present throughout.
+- AndroGel, Proscar, Keflex, Abilify, Advair: contraindication rewording only.
+- Lamictal: hypersensitivity examples only.
+- Tricor 2013: formatting.
+
+**Windows actually covered.** Per-row detail is in `screen_window`. The coverage gaps are:
+- **Propranolol, 2012–2020 not covered.** Inderal's last label PDF is 2011-03, and the RS Amneal DailyMed history starts in 2021.
+- **Amitriptyline, only 2014-07 to 2016-04 covered.** The RLD is ANDA085968. Its 2025 label mentions linezolid/IV methylene blue in Warnings; that addition is undated and is not a contraindication.
+- **Estradiol and folic acid.** Covered through RS DailyMed archives from 2011 and 2010; the estradiol boxed text was not diffed.
+- **Clonidine.** Covered through Catapres 2010/2012 and RS Unichem archives for 2010, 2013 and 2016.
 
 ## Access problems
 - None blocking: SrLC, Drugs@FDA PDFs, openFDA and DailyMed (history, archives, SPL XML) all responded. The DailyMed history.json payload is `data.history[]`.
